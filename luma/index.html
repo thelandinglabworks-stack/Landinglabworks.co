@@ -1,0 +1,125 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LUMA · Sunglasses with lenses made for Indian sun</title><meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#ececec;--ink:#111;--mut:#777;--lens:#c7862a;--card:#f7f7f7}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;overflow-x:clip}body{background:var(--bg);color:var(--ink);font:400 15px/1.55 Archivo,sans-serif;overflow-x:clip}a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+.stage3d{position:fixed;inset:0;width:100vw;height:100vh;z-index:3;pointer-events:none;opacity:0;transition:opacity 1s}.stage3d.ready{opacity:1}
+.w{width:min(1280px,92vw);margin:auto;position:relative}
+.strip{background:#111;color:#ddd;font-size:12px;text-align:center;padding:7px 10px;position:relative;z-index:10}.strip a{color:#fff;font-weight:700}
+.promo{background:#fff;text-align:center;font-size:12px;padding:8px;border-bottom:1px solid #ddd;position:relative;z-index:10}
+nav{position:sticky;top:0;z-index:20;background:#ecececcc;backdrop-filter:blur(12px)}
+nav .w{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:64px}
+.lg{font:900 24px Archivo;letter-spacing:.04em}.lg sup{font-size:10px;font-weight:500}
+.nl{display:flex;gap:30px;font-size:13px;justify-self:center;text-transform:uppercase;letter-spacing:.06em}.nl a:hover{text-decoration:underline}
+.nr{justify-self:end}.bag{background:none;border:0;font:500 13px Archivo;cursor:pointer;text-transform:uppercase;letter-spacing:.06em}
+section{position:relative;min-height:100vh;display:flex;align-items:center}
+.lab{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--mut)}
+/* hero */
+.hero{overflow:hidden;min-height:calc(100vh - 130px)}
+.hero .w{height:100%;min-height:calc(100vh - 130px);display:grid;grid-template-rows:1fr 1fr;z-index:4}
+.t1,.t2{font:300 clamp(64px,11vw,176px)/.88 Archivo;letter-spacing:-.05em}
+.t1 b{font-weight:900}.t2{color:#9b9b9b;text-align:right;align-self:end}.t2 b{color:var(--ink);font-weight:900}
+.side-note{position:absolute;right:0;top:44%;max-width:220px;text-align:right;font-size:14px}.side-note i{display:block;color:var(--mut)}
+.cta{position:absolute;left:0;bottom:30px;display:flex;align-items:center;gap:0}.cta i{width:14px;height:52px;background:var(--ink);margin-right:8px}
+.btn{display:inline-flex;align-items:center;gap:14px;background:var(--ink);color:#fff;padding:16px 24px;font:500 14px Archivo;border:0;cursor:pointer;transition:.25s}.btn:hover{background:var(--lens)}
+.btn.o{background:none;color:var(--ink);border:1.5px solid var(--ink)}
+/* features */
+.ft .w{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.ft.r .tx{grid-column:1}
+.ft h2{font:900 clamp(44px,6vw,96px)/.9 Archivo;letter-spacing:-.05em;margin:14px 0 20px}.ft h2 span{font-weight:300;color:#9b9b9b}
+.ft p{color:var(--mut);font-size:16px;max-width:420px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:24px}.chips span{background:#fff;padding:8px 14px;font-size:13px;border-radius:999px}
+.uv{display:flex;gap:4px;margin-top:26px;max-width:420px}.uv i{flex:1;height:44px;background:linear-gradient(180deg,#7a3cff,#2a6cff);opacity:.85;position:relative}.uv i:nth-child(n+5){background:#ddd}.uv i:nth-child(n+5):after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(45deg,transparent 0 4px,#bbb 4px 5px)}
+/* lens lab */
+.lensl{flex-direction:column;justify-content:space-between;padding:90px 0 60px;text-align:center}
+.lensl h2{font:900 clamp(44px,6vw,96px)/.9 Archivo;letter-spacing:-.05em}
+.picker{display:grid;gap:14px;justify-items:center;position:relative;z-index:5}
+.pr{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;background:#fffc;backdrop-filter:blur(8px);padding:8px;border-radius:999px}
+.pr button{border:0;background:none;padding:8px 14px 8px 8px;border-radius:999px;display:flex;gap:8px;align-items:center;font:500 13px Archivo;cursor:pointer}.pr button i{width:24px;height:24px;border-radius:50%;box-shadow:inset 0 0 0 1px #0002}.pr button.on{background:var(--ink);color:#fff}
+.tint{position:absolute;inset:0;background:radial-gradient(40% 40% at 50% 45%,color-mix(in srgb,var(--lens) 30%,transparent),transparent 70%);pointer-events:none;transition:background .6s}
+/* face guide */
+.face{display:block;min-height:0;padding:110px 0;background:var(--bg);z-index:5}
+.fg{display:grid;grid-template-columns:1fr 1.2fr;gap:50px;align-items:center}
+.shapes{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:24px 0}
+.shapes button{background:#fff;border:1.5px solid transparent;padding:18px 8px;cursor:pointer;font:500 13px Archivo;display:grid;justify-items:center;gap:10px}.shapes button.on{border-color:var(--ink)}
+.shapes svg{width:44px;height:54px;fill:none;stroke:#111;stroke-width:2}
+.rec{background:#fff;padding:30px;display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:center}.rec img{width:100%}
+/* shop */
+.grid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:40px}
+.pc{background:var(--card);padding:14px;cursor:pointer;transition:.3s;position:relative}.pc:hover{background:#fff}
+.pc .im{aspect-ratio:4/3;display:grid;place-items:center;position:relative}.pc img{width:94%;transition:.6s}.pc img.b{position:absolute;opacity:0}.pc:hover img.a{opacity:0}.pc:hover img.b{opacity:1}
+.pc b{display:block;margin-top:10px;font-weight:700}.pc small{color:var(--mut)}.pc .r{display:flex;justify-content:space-between;align-items:center;margin-top:8px}
+.add{background:var(--ink);color:#fff;border:0;padding:7px 12px;font:500 12px Archivo;cursor:pointer}
+.home{display:grid;grid-template-columns:1.2fr 1fr;gap:30px;align-items:center;background:var(--ink);color:#fff;padding:50px;margin-top:90px}
+.home h3{font:900 clamp(32px,4vw,58px)/.92 Archivo;letter-spacing:-.04em}
+footer{padding:40px 0 70px;color:var(--mut);font-size:12px;background:var(--bg);position:relative;z-index:5}footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:1px solid #ccc;padding-top:20px}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,160%);background:var(--ink);color:#fff;padding:12px 22px;z-index:60;transition:.4s;visibility:hidden}.toast.s{transform:translate(-50%,0);visibility:visible}
+.rv{opacity:0;transform:translateY(40px);transition:opacity 1s,transform 1s cubic-bezier(.2,.7,.2,1)}.rv.in{opacity:1;transform:none}
+.loader{position:fixed;inset:0;z-index:100;background:var(--bg);display:grid;place-items:center;transition:opacity .8s,visibility .8s}.loader.done{opacity:0;visibility:hidden}.loader div{font:900 30px Archivo}
+@media(max-width:860px){.nl{display:none}nav .w{grid-template-columns:1fr auto}.ft .w,.fg,.home,.rec{grid-template-columns:1fr}.ft.r .tx{grid-column:1}.ft{align-items:flex-end;padding-bottom:40px}.ft .tx{margin-top:42vh;background:#ecececd9;padding:16px}.grid{grid-template-columns:1fr 1fr}.side-note{display:none}.shapes{grid-template-columns:repeat(2,1fr)}.home{padding:28px}}
+</style></head><body>
+<script>setTimeout(function(){var l=document.getElementById("loader");if(l)l.classList.add("done")},4500)</script><div class="loader" id="loader"><div>LUMA</div></div>
+<div class="promo">Free home try-on in Chennai, Bengaluru and Mumbai</div>
+<nav><div class="w"><a class="lg" href="#">LUMA<sup>®</sup></a><div class="nl"><a href="#lenses">Lenses</a><a href="#lab">Lens lab</a><a href="#face">Face guide</a><a href="#shop">Shop</a></div><div class="nr"><button class="bag" id="bagb">Bag (<span id="bc">0</span>)</button></div></div></nav>
+
+<section class="hero" data-k="0.06 -0.08 15 6 0.82"><div class="w">
+<div class="t1 rv">Summer<br><b>Light</b></div>
+<div class="side-note rv"><b>See more. Squint less.</b><i>Polarised lenses for bright Indian sun.</i></div>
+<div class="t2 rv"><b>2026</b><br>Edition</div>
+<div class="cta rv"><i></i><a class="btn" href="#lab">Open the lens lab →</a></div></div></section>
+
+<section class="ft" id="lenses" data-k="-0.46 0 -40 6 0.72" data-km="0 0.42 -40 6 0.8"><div class="w"><div></div><div class="tx rv"><div class="lab">01 · Lenses</div><h2>Block 100% <span>of UV.</span></h2><p>UV400 polarised lenses cut road glare and harsh midday light, so your eyes stay relaxed all day.</p>
+<div class="uv"><i></i><i></i><i></i><i></i><i></i><i></i></div><p style="font-size:12px;margin-top:8px">Purple = blocked UV light</p></div></div></section>
+
+<section class="ft r" data-k="0.46 0.02 88 4 0.72" data-km="0 0.42 88 4 0.8"><div class="w"><div class="tx rv"><div class="lab">02 · Frame</div><h2>18 grams. <span>All day.</span></h2><p>A thin metal frame with soft nose pads and flexible arms. You'll forget you're wearing them.</p>
+<div class="chips"><span>Stainless steel</span><span>Spring hinges</span><span>Soft nose pads</span><span>Case included</span></div></div><div></div></div></section>
+
+<section class="lensl" id="lab" data-k="0 0.16 0 0 0.9"><div class="tint" id="tint"></div>
+<div class="rv"><div class="lab">03 · Lens lab</div><h2>Build your pair.</h2></div>
+<div class="picker"><div class="pr" id="lp"></div><div class="pr" id="fp"></div><div style="font-weight:700;font-size:18px" id="combo">Amber lens · Silver frame · ₹3,490</div><button class="btn" id="addc">Add this pair</button></div></section>
+
+<section class="face" id="face" data-k="1.4 -1.6 200 0 0.35"><div class="w">
+<div class="fg"><div class="rv"><div class="lab">04 · Face guide</div><h2 style="font:900 clamp(40px,5vw,80px)/.9 Archivo;letter-spacing:-.05em;margin:14px 0">Which shape suits you?</h2><p style="color:var(--mut)">Tap your face shape. We suggest a lens and frame.</p>
+<div class="shapes" id="shapes">
+<button data-s="round"><svg viewBox="0 0 44 54"><ellipse cx="22" cy="27" rx="18" ry="22"/></svg>Round</button>
+<button data-s="oval" class="on"><svg viewBox="0 0 44 54"><ellipse cx="22" cy="27" rx="15" ry="25"/></svg>Oval</button>
+<button data-s="square"><svg viewBox="0 0 44 54"><rect x="5" y="6" width="34" height="42" rx="8"/></svg>Square</button>
+<button data-s="heart"><svg viewBox="0 0 44 54"><path d="M4 10 Q22 2 40 10 Q40 34 22 50 Q4 34 4 10Z"/></svg>Heart</button></div></div>
+<div class="rec rv"><img id="recimg" src="img/ocean-34.webp" alt="Suggested sunglasses"><div><div class="lab">Our pick</div><h3 style="font:900 30px Archivo;margin:6px 0" id="rect">Ocean lens</h3><p style="color:var(--mut)" id="recd">Oval faces suit almost any frame. Try a cool blue lens for beach days.</p><button class="btn" style="margin-top:16px" id="recadd">Add to bag</button></div></div></div>
+<div id="shop" style="padding-top:100px"><div class="lab rv">05 · Shop</div><h2 class="rv" style="font:900 clamp(40px,5vw,80px)/.9 Archivo;letter-spacing:-.05em;margin-top:10px">Five lenses. <span style="font-weight:300;color:#9b9b9b">One frame.</span></h2>
+<div class="grid" id="grid"></div><div class="film rv" style="margin-top:60px;border-radius:28px;overflow:hidden;position:relative;background:#f7f7f7;aspect-ratio:21/9;display:flex;align-items:center;justify-content:center"><video src="video/turntable.mp4" autoplay muted loop playsinline style="height:100%;aspect-ratio:1"></video><span style="position:absolute;left:24px;bottom:20px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;opacity:.7">360° product film · 3D render</span></div>
+<div class="home rv"><div><div class="lab" style="color:#aaa">Home try-on</div><h3>Try 3 pairs at home. Pay for the one you keep.</h3></div><div style="display:grid;gap:10px;justify-items:start"><a class="btn" style="background:#fff;color:#111" href="#" data-wa="I want a free home try-on.">Book home try-on</a><a class="btn o" style="color:#fff;border-color:#fff" href="#" data-wa="Hi LUMA, question about lenses.">Ask on WhatsApp</a></div></div></div>
+</div></section>
+<footer><div class="w"><span>© 2026 LUMA Eyewear · Website by <a href="https://www.instagram.com/thelandinglab.works/" target="_blank" rel="noopener" style="text-decoration:underline">The Landing Lab Works</a></span><span>3D model: "Sunglasses Khronos" © Darmstadt Graphics Group, CC BY 4.0, via Khronos glTF assets</span></div></footer>
+<div class="toast" id="toast"></div>
+<script src="../shared/stage.bundle.js"></script>
+<script>
+(function(){const {createStage}=window.Stage||{};
+const L=[['amber','Amber','#c7862a'],['smoke','Smoke','#2a2a2a'],['ocean','Ocean','#1e5aa8'],['rose','Rose','#c76b7e'],['sage','Sage','#5d7a5a']];
+const FR=[['Silver','#f0f0f0'],['Gold','#d9b46a'],['Black','#262626']];
+let lens=0,frame=0,stage=null;
+document.getElementById('lp').innerHTML=L.map((l,i)=>`<button data-i="${i}" class="${i==0?'on':''}"><i style="background:${l[2]}"></i>${l[1]}</button>`).join('');
+document.getElementById('fp').innerHTML=FR.map((f,i)=>`<button data-i="${i}" class="${i==0?'on':''}"><i style="background:${f[1]}"></i>${f[0]} frame</button>`).join('');
+const price=()=>3490+(frame==1?600:0);
+function apply(spin){document.querySelectorAll('#lp button').forEach((b,k)=>b.classList.toggle('on',k==lens));document.querySelectorAll('#fp button').forEach((b,k)=>b.classList.toggle('on',k==frame));
+document.documentElement.style.setProperty('--lens',L[lens][2]);document.getElementById('combo').textContent=`${L[lens][1]} lens · ${FR[frame][0]} frame · ₹${price().toLocaleString('en-IN')}`;
+if(stage){stage.tint(m=>/lens/i.test(m.name),L[lens][2]);stage.tint(m=>/temples|earhooks/i.test(m.name),FR[frame][1],{metalness:frame==2?.3:1,roughness:frame==2?.5:.25});if(spin)stage.spin(360,1300)}}
+document.querySelectorAll('#lp button').forEach(b=>b.onclick=()=>{lens=+b.dataset.i;apply(true)});document.querySelectorAll('#fp button').forEach(b=>b.onclick=()=>{frame=+b.dataset.i;apply(true)});
+let bag=0;const toast=document.getElementById('toast');function add(n){bag++;document.getElementById('bc').textContent=bag;toast.textContent='Added · '+n;toast.classList.add('s');clearTimeout(toast.t);toast.t=setTimeout(()=>toast.classList.remove('s'),1800)}
+document.getElementById('addc').onclick=()=>add(document.getElementById('combo').textContent);
+const S={round:['rose','Rose lens','Angular frames balance a round face. A soft rose lens adds warmth.'],oval:['ocean','Ocean lens','Oval faces suit almost any frame. Try a cool blue lens for beach days.'],square:['amber','Amber lens','Rounded lenses soften strong jaws. Amber boosts contrast on drives.'],heart:['sage','Sage lens','Light frames suit heart shapes. Sage keeps colours natural.']};
+document.querySelectorAll('#shapes button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#shapes button').forEach(x=>x.classList.toggle('on',x==b));const s=S[b.dataset.s];document.getElementById('recimg').src=`img/${s[0]}-34.webp`;document.getElementById('rect').textContent=s[1];document.getElementById('recd').textContent=s[2]});
+document.getElementById('recadd').onclick=()=>add(document.getElementById('rect').textContent+' sunglasses');
+document.getElementById('grid').innerHTML=L.map((l,i)=>`<div class="pc rv" data-i="${i}"><div class="im"><img class="a" src="img/${l[0]}.webp" alt="${l[1]} lens sunglasses" loading="lazy"><img class="b" src="img/${l[0]}-34.webp" alt="" loading="lazy"></div><b>Aviator 01</b><small>${l[1]} lens</small><div class="r"><span>₹3,490</span><button class="add" data-n="Aviator 01 ${l[1]}">Add</button></div></div>`).join('');
+document.querySelectorAll('.add').forEach(b=>b.onclick=e=>{e.stopPropagation();add(b.dataset.n)});
+document.querySelectorAll('.pc').forEach(c=>c.onclick=()=>{lens=+c.dataset.i;apply(true);document.getElementById('lab').scrollIntoView({behavior:'smooth'})});
+document.getElementById('bagb').onclick=()=>window.open('https://wa.me/919344771089?text='+encodeURIComponent(`LUMA: ${bag} item(s) in bag.`),'_blank','noopener');
+document.addEventListener('click',e=>{const a=e.target.closest('[data-wa]');if(!a)return;e.preventDefault();window.open('https://wa.me/919344771089?text='+encodeURIComponent(''+a.dataset.wa),'_blank','noopener')});
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});document.querySelectorAll('.rv').forEach(e=>io.observe(e));
+const hide=()=>document.getElementById('loader').classList.add('done');setTimeout(hide,6000);
+createStage({model:'../models/SunglassesKhronos.glb',size:2.6,onReady:s=>{stage=s;apply(false);hide()}}).catch(hide);
+apply(false);
+})();
+</script></body></html>
