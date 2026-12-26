@@ -1,0 +1,558 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- This site is hosted on Netlify. Anyone can build and deploy a site
+     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=7bfa7ee9-66be-45f3-b403-5e490a852608
+     Netlify hosting facts for this site: static/SSR served via Netlify Edge. -->
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ledgr — GST Billing, Invoices &amp; UPI Payments App</title>
+<meta name="description" content="Ledgr lets small businesses create GST invoices in seconds, collect UPI payments, send WhatsApp reminders and get GST-ready reports. Free forever plan.">
+<meta name="theme-color" content="#F5F7FB">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F5F7FB;--white:#FFFFFF;--ink:#0F172A;--muted:#64748B;--line:rgba(15,23,42,.09);
+  --ind:#4F46E5;--ind2:#4338CA;--ind-l:#EEF0FF;--mint:#10B981;--mint-l:#E3F8EF;--amber:#F59E0B;--amber-l:#FFF4DE;--rose:#F43F5E;
+  --r:22px;--ease:cubic-bezier(.2,.8,.2,1);
+  --shadow:0 1px 2px rgba(15,23,42,.05),0 18px 40px -22px rgba(15,23,42,.25);
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;font-size:16px;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+a{color:inherit}button,input,select{font:inherit;color:inherit}
+.wrap{width:min(1160px,100% - 36px);margin-inline:auto}
+h1,h2,h3{font-family:'Outfit',sans-serif;font-weight:600;line-height:1.04;letter-spacing:-.035em}
+h2{font-size:clamp(34px,7vw,58px)}
+h3{font-size:21px;letter-spacing:-.02em;line-height:1.2}
+.ind{color:var(--ind)}
+.grad{background:linear-gradient(100deg,var(--ind),#8B5CF6 60%,var(--mint));-webkit-background-clip:text;background-clip:text;color:transparent}
+section{padding:84px 0;position:relative}
+@media(min-width:960px){section{padding:116px 0}}
+.kick{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:var(--ind);margin-bottom:14px}
+.kick::before{content:"";width:18px;height:18px;border-radius:6px;background:var(--ind-l) url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%234F46E5' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 12.5l4 4 8-9'/></svg>") center/11px no-repeat}
+.sec-head{max-width:680px;margin-bottom:46px}
+.sec-head p{color:var(--muted);margin-top:14px;font-size:17px}
+.center{text-align:center;margin-inline:auto}
+.center .kick{justify-content:center}
+.tiny{font-size:12.5px;color:var(--muted)}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:54px;padding:0 24px;border-radius:14px;font-weight:600;font-size:15.5px;text-decoration:none;border:0;cursor:pointer;transition:transform .2s var(--ease),box-shadow .2s,background .2s;white-space:nowrap}
+.btn-ind{background:var(--ind);color:#fff;box-shadow:0 10px 24px -10px rgba(79,70,229,.7),inset 0 1px 0 rgba(255,255,255,.2)}
+.btn-ind:hover{background:var(--ind2);transform:translateY(-2px)}
+.btn-white{background:var(--white);box-shadow:var(--shadow)}
+.btn-white:hover{transform:translateY(-2px)}
+.btn .arr{transition:transform .3s var(--ease)}.btn:hover .arr{transform:translateX(4px)}
+
+.hdr{position:fixed;top:0;left:0;right:0;z-index:60}
+.announce{height:34px;display:flex;align-items:center;justify-content:center;gap:8px;background:var(--ind);color:#fff;font-size:12.5px;font-weight:500;overflow:hidden;transition:height .3s,opacity .3s;text-align:center;padding:0 10px}
+.announce .lg{display:none}@media(min-width:700px){.announce .lg{display:inline}.announce .sm{display:none}}
+.hdr.scrolled .announce{height:0;opacity:0}
+.bar{transition:background .3s}
+.hdr.scrolled .bar{background:rgba(245,247,251,.86);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);box-shadow:0 1px 0 var(--line)}
+.bar-in{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{display:inline-flex;align-items:center;gap:9px;font-family:'Outfit',sans-serif;font-weight:700;font-size:23px;letter-spacing:-.04em;text-decoration:none}
+.logo i{width:28px;height:28px;border-radius:9px;background:linear-gradient(135deg,var(--ind),#8B5CF6);position:relative}
+.logo i::before,.logo i::after{content:"";position:absolute;left:7px;right:7px;height:3px;border-radius:2px;background:#fff}
+.logo i::before{top:9px}.logo i::after{top:15px;right:11px;background:var(--mint)}
+.nav{display:none;gap:28px;font-size:14.5px;font-weight:500;color:var(--muted)}
+.nav a{text-decoration:none}.nav a:hover{color:var(--ink)}
+.hdr-cta{height:42px;padding:0 16px;font-size:14px}
+@media(min-width:960px){.nav{display:flex}}
+
+/* hero */
+.hero{position:relative;isolation:isolate;overflow:hidden;padding:116px 0 30px;background:radial-gradient(ellipse 60% 50% at 78% 40%,rgba(139,92,246,.16),transparent 70%),radial-gradient(ellipse 50% 40% at 90% 90%,rgba(16,185,129,.14),transparent 70%)}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background-image:radial-gradient(rgba(15,23,42,.08) 1px,transparent 1.2px);background-size:24px 24px;-webkit-mask:radial-gradient(ellipse 70% 60% at 50% 30%,#000,transparent);mask:radial-gradient(ellipse 70% 60% at 50% 30%,#000,transparent)}
+.hero-grid{display:grid;grid-template-areas:"head" "visual" "body"}
+@media(min-width:960px){.hero{padding:150px 0 80px}.hero-grid{grid-template-columns:1.05fr .95fr;grid-template-areas:"head visual" "body visual";column-gap:30px;align-items:center}.hero-head{align-self:end}.hero-body{align-self:start}}
+.hero-head{grid-area:head}.hero-body{grid-area:body}.stage{grid-area:visual}
+.chip{display:inline-flex;align-items:center;gap:8px;padding:6px 14px 6px 6px;border-radius:999px;background:var(--white);box-shadow:var(--shadow);font-size:13px;font-weight:500;margin-bottom:20px}
+.chip b{background:var(--mint-l);color:#047857;border-radius:999px;padding:2px 9px;font-size:11.5px}
+.hero h1{font-size:clamp(42px,10.6vw,82px)}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.06em}
+.hero h1 .ln>span{display:inline-block;transform:translateY(105%);animation:rise .9s var(--ease) forwards}
+.hero h1 .ln:nth-child(2)>span{animation-delay:.1s}.hero h1 .ln:nth-child(3)>span{animation-delay:.2s}
+@keyframes rise{to{transform:none}}
+.fu{opacity:0;transform:translateY(16px);animation:fu .8s var(--ease) forwards}
+@keyframes fu{to{opacity:1;transform:none}}
+.sub{font-size:17.5px;color:var(--muted);max-width:500px}
+.rating{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin-top:18px;font-size:14px;color:var(--muted)}
+.rating strong{color:var(--ink)}
+.stars{color:var(--amber);letter-spacing:1px}
+.price{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 20px}
+.price div{padding:10px 16px;border-radius:14px;background:var(--white);box-shadow:var(--shadow);line-height:1.2}
+.price small{display:block;font-size:11.5px;color:var(--muted);font-weight:500}
+.price b{font-family:'Outfit',sans-serif;font-size:24px;font-weight:600}
+.price b span{font-size:14px;color:var(--muted);font-weight:500}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px}
+.cta-row .btn-ind{flex:1 1 200px}
+@media(min-width:960px){.cta-row .btn-ind{flex:0 0 auto;min-width:210px}}
+.trust{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:22px;font-size:13.5px;font-weight:500;color:var(--muted)}
+.trust span{display:inline-flex;align-items:center;gap:7px}
+.trust svg{width:16px;height:16px;color:var(--mint)}
+
+/* 3D phone */
+.stage{position:relative;height:500px;perspective:1200px;display:grid;place-items:center;margin:4px 0}
+@media(min-width:960px){.stage{height:640px}}
+.tilt{position:relative;width:0;height:0;transform-style:preserve-3d;transform:rotateX(var(--rx,8deg)) rotateY(var(--ry,-22deg))}
+.flt{position:absolute;left:0;top:0;transform-style:preserve-3d;animation:flt 6s ease-in-out infinite}
+@keyframes flt{0%,100%{transform:translateY(-8px)}50%{transform:translateY(8px)}}
+#phone{position:absolute;left:0;top:0;transform-style:preserve-3d}
+.pl-l{position:absolute;border-radius:40px;background:linear-gradient(90deg,#1E2235,#3A3F57 50%,#1E2235)}
+.pl-l.back{background:linear-gradient(160deg,#2B2F45,#15182A)}
+.pl-l.back::before{content:"";position:absolute;left:18px;top:18px;width:70px;height:70px;border-radius:20px;background:#0E1020;box-shadow:inset 0 0 0 2px #2F344D}
+.pl-l.back::after{content:"";position:absolute;left:30px;top:30px;width:22px;height:22px;border-radius:50%;background:radial-gradient(circle,#3B4A8A 20%,#0A0C18 60%);box-shadow:24px 24px 0 -2px #0A0C18}
+.pl-l.front{background:#0B0D18;padding:9px}
+.screen{position:relative;width:100%;height:100%;border-radius:32px;background:var(--bg);overflow:hidden;font-size:11px;display:flex;flex-direction:column}
+.notch{position:absolute;left:50%;top:8px;width:86px;height:24px;margin-left:-43px;border-radius:14px;background:#0B0D18;z-index:3}
+.sbar{display:flex;justify-content:space-between;padding:10px 20px 0;font-size:10.5px;font-weight:600;height:34px}
+.scr-in{padding:6px 14px 0;flex:1}
+.hi{font-size:10.5px;color:var(--muted)}
+.hi b{display:block;font-family:'Outfit',sans-serif;font-size:16px;color:var(--ink)}
+.bal{margin:10px 0;padding:14px;border-radius:18px;background:linear-gradient(135deg,var(--ind),#7C3AED);color:#fff}
+.bal small{opacity:.8;font-size:10px}
+.bal b{display:block;font-family:'Outfit',sans-serif;font-size:23px;letter-spacing:-.02em}
+.bal .up{display:inline-block;margin-top:2px;font-size:9.5px;padding:2px 7px;border-radius:999px;background:rgba(255,255,255,.2)}
+.chart{display:flex;align-items:flex-end;gap:5px;height:52px;margin-top:10px}
+.chart i{flex:1;border-radius:4px 4px 2px 2px;background:rgba(255,255,255,.35);animation:bar 2.6s var(--ease) infinite alternate}
+.chart i:last-child{background:#6EE7B7}
+@keyframes bar{from{transform:scaleY(.5)}}
+.chart i{transform-origin:bottom}
+.qa2{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-bottom:10px}
+.qa2 span{display:grid;place-items:center;gap:3px;padding:8px 0;border-radius:12px;background:var(--white);font-size:9px;font-weight:600;box-shadow:0 1px 2px rgba(15,23,42,.06)}
+.qa2 span i{width:22px;height:22px;border-radius:8px;display:block}
+.txh{display:flex;justify-content:space-between;font-weight:600;font-size:11px;margin-bottom:6px}
+.txh span{color:var(--ind);font-weight:500}
+.tx{display:flex;align-items:center;gap:8px;padding:8px;border-radius:12px;background:var(--white);margin-bottom:6px}
+.tx .ic{width:28px;height:28px;border-radius:9px;display:grid;place-items:center;font-size:12px;font-weight:700;flex:none}
+.tx b{display:block;font-size:10.5px}.tx small{font-size:9px;color:var(--muted)}
+.tx .amt{margin-left:auto;text-align:right;font-weight:600;font-size:10.5px}
+.tx .amt small{display:block;font-weight:500}
+.tabbar{display:flex;justify-content:space-around;padding:8px 0 14px;background:var(--white);border-top:1px solid var(--line)}
+.tabbar i{width:20px;height:4px;border-radius:2px;background:#CBD5E1}
+.tabbar i:first-child{background:var(--ind);width:28px}
+.fcard{position:absolute;left:0;top:0;padding:12px 14px;border-radius:16px;background:var(--white);box-shadow:0 24px 40px -18px rgba(15,23,42,.35),0 0 0 1px var(--line);display:flex;align-items:center;gap:10px;white-space:nowrap;font-size:12.5px;-webkit-backface-visibility:hidden;backface-visibility:hidden}
+.fcard b{display:block;font-family:'Outfit',sans-serif;font-size:15px;line-height:1.2}
+.fcard small{color:var(--muted);font-size:11.5px}
+.fcard .ic{width:34px;height:34px;border-radius:11px;display:grid;place-items:center;flex:none;font-weight:700}
+.fcard .in{animation:cardin 7s var(--ease) infinite;display:flex;align-items:center;gap:10px}
+@keyframes cardin{0%{opacity:0;transform:translateY(14px) scale(.9)}8%,88%{opacity:1;transform:none}100%{opacity:0;transform:translateY(-8px)}}
+.pshadow{position:absolute;left:50%;bottom:20px;width:240px;height:30px;margin-left:-120px;border-radius:50%;background:radial-gradient(closest-side,rgba(15,23,42,.25),transparent);filter:blur(4px);animation:psh 6s ease-in-out infinite}
+@keyframes psh{50%{transform:scale(.85);opacity:.7}}
+@media(min-width:960px){.pshadow{bottom:40px}}
+
+/* logos */
+.logos{padding:30px 0;border-block:1px solid var(--line);background:var(--white);overflow:hidden}
+.logos p{text-align:center;font-size:13px;color:var(--muted);margin-bottom:16px}
+.lq{display:flex;width:max-content;animation:mq 30s linear infinite}
+.lq span{padding:0 28px;font-family:'Outfit',sans-serif;font-weight:600;font-size:20px;color:#94A3B8;white-space:nowrap;letter-spacing:-.02em}
+.lq span:nth-child(3n+1){font-style:italic}.lq span:nth-child(3n+2){letter-spacing:.12em;text-transform:uppercase;font-size:16px}
+@keyframes mq{to{transform:translateX(-50%)}}
+.js .reveal{opacity:0;transform:translateY(28px);transition:opacity .8s var(--ease),transform .8s var(--ease);transition-delay:var(--d,0s)}
+.js .reveal.in{opacity:1;transform:none}
+
+/* bento */
+.bento{display:grid;gap:14px}
+@media(min-width:900px){.bento{grid-template-columns:repeat(3,1fr);gap:16px}.b2{grid-column:span 2}}
+.bc{position:relative;background:var(--white);border-radius:var(--r);padding:24px;box-shadow:var(--shadow);overflow:hidden;min-height:250px;display:flex;flex-direction:column;justify-content:flex-end;transition:transform .35s var(--ease)}
+.bc:hover{transform:translateY(-5px)}
+.bc p{color:var(--muted);margin-top:8px;font-size:15px}
+.bv{position:absolute;left:24px;right:24px;top:24px;height:120px}
+.minv{width:200px;max-width:100%;padding:12px;border-radius:14px;background:var(--bg);box-shadow:0 0 0 1px var(--line);font-size:10px}
+.minv i{display:block;height:6px;border-radius:3px;background:#CBD5E1;margin-bottom:6px;width:0;animation:typew 3s var(--ease) infinite}
+.minv i:nth-child(2){animation-delay:.3s}.minv i:nth-child(3){animation-delay:.6s}
+@keyframes typew{0%{width:0}40%,100%{width:var(--w)}}
+.minv b{display:flex;justify-content:space-between;margin-top:8px;font-family:'Outfit',sans-serif;font-size:13px}
+.stamp{position:absolute;left:150px;top:46px;padding:4px 10px;border:2px solid var(--mint);color:var(--mint);font-weight:700;font-size:12px;border-radius:8px;transform:rotate(-12deg);animation:stamp 3s var(--ease) infinite}
+@keyframes stamp{0%,50%{opacity:0;transform:rotate(-12deg) scale(1.6)}62%,100%{opacity:1;transform:rotate(-12deg) scale(1)}}
+.qr{width:96px;height:96px;border-radius:14px;background:conic-gradient(from 90deg at 18% 18%,#0F172A 25%,transparent 0) 0 0/24px 24px,#fff;box-shadow:0 0 0 1px var(--line),inset 0 0 0 8px #fff;position:relative}
+.qr::after{content:"";position:absolute;left:0;right:0;height:2px;background:var(--mint);box-shadow:0 0 10px var(--mint);animation:scan 2s ease-in-out infinite alternate}
+@keyframes scan{from{top:8px}to{top:86px}}
+.chat{display:grid;gap:6px;max-width:220px}
+.chat span{padding:8px 12px;border-radius:14px 14px 14px 4px;background:var(--mint-l);font-size:12px;opacity:0;animation:msg 4s var(--ease) infinite}
+.chat span:nth-child(2){justify-self:end;border-radius:14px 14px 4px 14px;background:var(--ind-l);animation-delay:.7s}
+.chat span:nth-child(3){animation-delay:1.4s}
+@keyframes msg{0%{opacity:0;transform:translateY(8px)}15%,85%{opacity:1;transform:none}100%{opacity:0}}
+.pie{width:100px;height:100px;border-radius:50%;background:conic-gradient(var(--ind) 0 45%,var(--mint) 45% 72%,var(--amber) 72% 88%,#CBD5E1 88%);-webkit-mask:radial-gradient(circle,transparent 42%,#000 43%);mask:radial-gradient(circle,transparent 42%,#000 43%);animation:spin 12s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.stock{display:grid;gap:8px;max-width:240px}
+.stock div{font-size:11.5px;color:var(--muted);display:grid;grid-template-columns:70px 1fr;align-items:center;gap:8px}
+.stock i{height:8px;border-radius:4px;background:var(--bg);position:relative;overflow:hidden}
+.stock i::after{content:"";position:absolute;inset:0;width:var(--w);background:var(--c,var(--ind));border-radius:4px}
+.devs{display:flex;align-items:flex-end;gap:10px}
+.devs .lap{width:130px;height:80px;border-radius:8px 8px 0 0;border:5px solid #1E2235;border-bottom:0;background:linear-gradient(var(--ind-l),#fff);position:relative}
+.devs .lap::after{content:"";position:absolute;left:-16px;right:-16px;bottom:-8px;height:8px;border-radius:0 0 8px 8px;background:#1E2235}
+.devs .ph{width:40px;height:74px;border-radius:9px;border:4px solid #1E2235;background:linear-gradient(var(--mint-l),#fff)}
+.sync{width:26px;height:26px;border-radius:50%;border:3px solid var(--ind);border-right-color:transparent;animation:spin 1.2s linear infinite;margin-bottom:24px}
+
+/* invoice demo */
+.demo-wrap{display:grid;gap:22px;align-items:start}
+@media(min-width:900px){.demo-wrap{grid-template-columns:.9fr 1.1fr;gap:40px}}
+.form{background:var(--white);border-radius:var(--r);padding:24px;box-shadow:var(--shadow)}
+.fld{display:block;margin-bottom:14px}
+.fld span{display:block;font-size:13px;font-weight:600;margin-bottom:6px}
+.fld input,.fld select{width:100%;height:48px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);padding:0 14px;font-size:16px}
+.fld input:focus,.fld select:focus{outline:none;border-color:var(--ind);background:#fff}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.inv-area{position:relative}
+.inv{background:var(--white);border-radius:var(--r);padding:24px;box-shadow:0 30px 60px -30px rgba(15,23,42,.35);font-size:14px;transition:transform .7s var(--ease),opacity .5s}
+.inv.fly{transform:translate(40px,-30px) scale(.4) rotate(6deg);opacity:0}
+.inv-h{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;padding-bottom:16px;border-bottom:1px dashed var(--line)}
+.inv-h b{font-family:'Outfit',sans-serif;font-size:20px;display:block}
+.inv-h small{color:var(--muted);font-size:12px;display:block}
+.inv-h .no{text-align:right}
+.inv-h .tagp{display:inline-block;margin-top:6px;font-size:11px;font-weight:700;padding:3px 8px;border-radius:6px;background:var(--amber-l);color:#B45309}
+.bill{padding:14px 0;font-size:13px;color:var(--muted)}
+.bill b{color:var(--ink);font-size:15px;display:block}
+.inv table{width:100%;border-collapse:collapse;font-size:13.5px}
+.inv th{text-align:left;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:600;padding:8px 0;border-bottom:1px solid var(--line)}
+.inv td{padding:10px 0;border-bottom:1px solid var(--line)}
+.inv th:last-child,.inv td:last-child{text-align:right}
+.tots{margin-top:12px;display:grid;gap:6px;font-size:13.5px}
+.tots div{display:flex;justify-content:space-between;color:var(--muted)}
+.tots .grand{color:var(--ink);font-family:'Outfit',sans-serif;font-size:22px;font-weight:600;padding-top:10px;border-top:2px solid var(--ink);margin-top:4px}
+.words{font-size:12px;color:var(--muted);margin-top:8px;font-style:italic}
+.sendrow{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
+.sendrow .btn{flex:1}
+.wa{background:#25D366;color:#fff;box-shadow:0 10px 24px -10px rgba(37,211,102,.7)}
+.wa:hover{transform:translateY(-2px)}
+.sent{position:absolute;right:10px;top:-14px;display:flex;align-items:center;gap:8px;padding:10px 14px;border-radius:14px;background:#DCF8C6;font-size:13px;font-weight:600;box-shadow:var(--shadow);opacity:0;transform:translateY(10px);transition:all .5s var(--ease);pointer-events:none}
+.sent.show{opacity:1;transform:none}
+.sent i{color:#34B7F1;font-style:normal}
+
+/* steps */
+.steps{display:grid;gap:14px}
+@media(min-width:800px){.steps{grid-template-columns:repeat(3,1fr);gap:18px}}
+.step{background:var(--white);border-radius:var(--r);padding:24px;box-shadow:var(--shadow);position:relative}
+.step .n{width:40px;height:40px;border-radius:12px;background:var(--ind-l);color:var(--ind);display:grid;place-items:center;font-family:'Outfit',sans-serif;font-weight:700;margin-bottom:16px}
+.step p{color:var(--muted);margin-top:6px;font-size:15px}
+
+/* pricing */
+.toggle{display:inline-flex;padding:5px;border-radius:999px;background:var(--white);box-shadow:var(--shadow);margin:0 auto 34px}
+.toggle button{height:40px;padding:0 18px;border-radius:999px;border:0;background:none;cursor:pointer;font-weight:600;font-size:14px}
+.toggle button[aria-pressed="true"]{background:var(--ink);color:#fff}
+.toggle em{font-style:normal;font-size:11px;font-weight:700;color:var(--mint);margin-left:6px}
+.toggle button[aria-pressed="true"] em{color:#6EE7B7}
+.pricing{display:grid;gap:16px}
+@media(min-width:900px){.pricing{grid-template-columns:repeat(3,1fr);gap:20px}}
+.pc{position:relative;background:var(--white);border-radius:24px;padding:28px 24px;box-shadow:var(--shadow);display:flex;flex-direction:column}
+.pc.pop{background:linear-gradient(160deg,var(--ind),#6D28D9);color:#fff}
+.pc .badge{position:absolute;top:22px;right:22px;font-size:11px;font-weight:700;padding:4px 10px;border-radius:999px;background:rgba(255,255,255,.2)}
+.pc h3{font-size:20px}
+.pc .pdesc{font-size:14px;opacity:.7;margin-top:4px}
+.pc .pp{font-family:'Outfit',sans-serif;font-size:46px;font-weight:600;letter-spacing:-.04em;margin:18px 0 0;line-height:1}
+.pc .pp small{font-size:15px;font-weight:500;opacity:.6;letter-spacing:0}
+.pc .bill2{font-size:12.5px;opacity:.65;min-height:20px;margin:6px 0 20px}
+.pc ul{list-style:none;display:grid;gap:10px;margin-bottom:24px;flex:1}
+.pc li{display:flex;gap:10px;font-size:14.5px}
+.pc li::before{content:"✓";font-weight:700;color:var(--mint)}
+.pc.pop li::before{color:#A7F3D0}
+.pc .btn{width:100%}
+.pc.pop .btn{background:#fff;color:var(--ind)}
+
+/* reviews */
+.rv{display:grid;gap:16px}
+@media(min-width:900px){.rv{grid-template-columns:repeat(3,1fr);gap:20px}}
+.rc{background:var(--white);border-radius:var(--r);padding:24px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:14px}
+.rc .metric{align-self:flex-start;font-family:'Outfit',sans-serif;font-weight:600;font-size:13px;padding:5px 10px;border-radius:8px;background:var(--mint-l);color:#047857}
+.rc blockquote{font-size:16.5px;line-height:1.55;flex:1}
+.who{display:flex;align-items:center;gap:12px;padding-top:14px;border-top:1px solid var(--line)}
+.av{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;font-weight:700;background:var(--ind-l);color:var(--ind)}
+.who b{display:block;font-size:15px}.who small{color:var(--muted);font-size:12.5px}
+
+.faq{max-width:800px;margin:0 auto;display:grid;gap:12px}
+.qa{background:var(--white);border-radius:16px;box-shadow:var(--shadow)}
+.qa button{width:100%;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 22px;background:none;border:0;text-align:left;font-weight:600;font-size:16px;cursor:pointer}
+.pl{flex:none;width:30px;height:30px;border-radius:9px;background:var(--bg);position:relative;transition:transform .35s var(--ease),background .3s}
+.pl::before,.pl::after{content:"";position:absolute;left:50%;top:50%;width:11px;height:2px;margin:-1px 0 0 -5.5px;background:var(--ink);border-radius:2px}
+.pl::after{transform:rotate(90deg)}
+.qa.open .pl{transform:rotate(135deg);background:var(--ind-l)}
+.ans{display:grid;grid-template-rows:0fr;transition:grid-template-rows .4s var(--ease)}
+.qa.open .ans{grid-template-rows:1fr}
+.ans>div{overflow:hidden}
+.ans p{padding:0 22px 20px;color:var(--muted)}
+
+.final{position:relative;isolation:isolate;overflow:hidden;border-radius:32px;padding:62px 22px 54px;text-align:center;background:#0F172A;color:#fff}
+.final::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse 60% 70% at 20% 0%,rgba(79,70,229,.55),transparent 70%),radial-gradient(ellipse 50% 60% at 90% 100%,rgba(16,185,129,.35),transparent 70%)}
+.final h2{font-size:clamp(36px,7.6vw,64px)}
+.final p{color:#CBD5E1;margin:16px auto 26px;max-width:520px;font-size:17px}
+.final .btn{min-width:min(280px,100%)}
+.final .fine{font-size:12.5px;color:#94A3B8;margin-top:16px}
+
+.ftr{background:var(--white);border-top:1px solid var(--line);margin-top:80px;padding:56px 0 120px;font-size:14.5px}
+@media(min-width:960px){.ftr{padding-bottom:40px}}
+.fgrid{display:grid;gap:30px}
+@media(min-width:780px){.fgrid{grid-template-columns:1.4fr 1fr 1fr 1.3fr}}
+.ftr h4{font-family:'Outfit',sans-serif;font-size:14px;margin-bottom:12px}
+.ftr ul{list-style:none;display:grid;gap:8px}
+.ftr a{text-decoration:none;color:var(--muted)}.ftr a:hover{color:var(--ind)}
+.ftr p,.ftr li{color:var(--muted)}
+.fbot{margin-top:40px;padding-top:20px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;font-size:12.5px;color:var(--muted)}
+
+.sticky{position:fixed;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:70;display:flex;align-items:center;gap:12px;padding:10px 10px 10px 16px;background:var(--white);border-radius:18px;box-shadow:0 18px 40px -14px rgba(15,23,42,.4),0 0 0 1px var(--line);transform:translateY(160%);transition:transform .5s var(--ease)}
+.sticky.show{transform:none}
+.sticky .sp{line-height:1.15}
+.sticky .sp b{font-family:'Outfit',sans-serif;font-size:18px}
+.sticky .sp small{display:block;font-size:11.5px;color:var(--muted)}
+.sticky .btn{flex:1;height:48px}
+@media(min-width:960px){.sticky{display:none}}
+.backdrop{position:fixed;inset:0;background:rgba(15,23,42,.45);opacity:0;pointer-events:none;transition:opacity .3s;z-index:90}
+.backdrop.open{opacity:1;pointer-events:auto}
+.sheet{position:fixed;z-index:95;left:0;right:0;bottom:0;max-width:440px;margin:0 auto;background:var(--white);border-radius:24px 24px 0 0;padding:14px 22px calc(26px + env(safe-area-inset-bottom));transform:translateY(105%);transition:transform .5s var(--ease)}
+@media(min-width:760px){.sheet{bottom:50%;border-radius:24px;transform:translateY(60%) scale(.95);opacity:0;pointer-events:none;transition:transform .45s var(--ease),opacity .25s}.sheet.open{transform:translateY(50%);opacity:1;pointer-events:auto}}
+.sheet.open{transform:none}
+@media(min-width:760px){.sheet.open{transform:translateY(50%)}}
+.handle{width:42px;height:4px;border-radius:4px;background:var(--line);margin:0 auto 16px}
+.sh{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:6px}
+.sh h3{font-size:24px}
+.x{width:36px;height:36px;border-radius:10px;border:0;background:var(--bg);cursor:pointer;font-size:18px;flex:none}
+.lead{color:var(--muted);font-size:14.5px;margin-bottom:18px}
+.err{color:var(--rose);font-size:13px;min-height:18px;margin:-4px 0 8px}
+.sheet .btn{width:100%}
+.ok{text-align:center;padding:16px 0 4px}
+.ok .tick{width:64px;height:64px;border-radius:20px;background:var(--mint-l);color:var(--mint);display:grid;place-items:center;margin:0 auto 16px;font-size:30px;font-weight:700}
+.demo{text-align:center;margin-top:12px}
+.toast{position:fixed;left:50%;bottom:96px;z-index:120;transform:translate(-50%,20px);opacity:0;background:var(--ink);color:#fff;padding:12px 20px;border-radius:12px;font-weight:500;font-size:14px;transition:all .35s var(--ease);pointer-events:none;white-space:nowrap}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}.hero h1 .ln>span{transform:none}.fu{opacity:1;transform:none}.fcard .in{opacity:1}}
+</style>
+</head>
+<body>
+<header class="hdr" id="hdr">
+  <div class="announce"><span class="lg">🎉 New: Send GST invoices on WhatsApp in one tap · Free forever for small shops</span><span class="sm">🎉 WhatsApp invoices · Free forever plan</span></div>
+  <div class="bar"><div class="wrap bar-in">
+    <a href="ledgr-app.html#top" class="logo" aria-label="Ledgr home"><i></i>ledgr</a>
+    <nav class="nav" aria-label="Main"><a href="ledgr-app.html#features">Features</a><a href="ledgr-app.html#demo">Try it</a><a href="ledgr-app.html#pricing">Pricing</a><a href="ledgr-app.html#faq">FAQ</a></nav>
+    <button class="btn btn-ind hdr-cta" data-lead="free">Start free</button>
+  </div></div>
+</header>
+
+<main id="top" style="overflow-x:clip">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-head">
+      <div class="chip fu"><b>GST-ready</b>Made for Indian small businesses</div>
+      <h1><span class="ln"><span>Billing, GST</span></span><span class="ln"><span>&amp; payments —</span></span><span class="ln"><span class="grad">sorted.</span></span></h1>
+    </div>
+    <div class="stage" id="stage" aria-hidden="true">
+      <div class="pshadow"></div>
+      <div class="tilt" id="tilt"><div class="flt"><div id="phone"></div></div></div>
+    </div>
+    <div class="hero-body">
+      <p class="sub fu" style="animation-delay:.3s">Create GST invoices in 10 seconds, collect payments by UPI, send automatic WhatsApp reminders and hand your CA clean reports. All from one app on your phone or laptop.</p>
+      <div class="rating fu" style="animation-delay:.36s"><span class="stars">★★★★★</span><strong>4.7</strong> from 3,000+ businesses</div>
+      <div class="price fu" style="animation-delay:.42s"><div><small>Starter</small><b>Free <span>forever</span></b></div><div><small>Pro</small><b>₹199<span>/month</span></b></div></div>
+      <div class="cta-row fu" style="animation-delay:.48s" id="heroCta">
+        <button class="btn btn-ind" data-lead="free">Start free <span class="arr">→</span></button>
+        <a href="ledgr-app.html#demo" class="btn btn-white">Try a live invoice</a>
+      </div>
+      <div class="trust fu" style="animation-delay:.54s"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>256-bit encryption</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 12.5l4 4 8-9"/></svg>No credit card</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12.5a7 7 0 0 1 14 0M8.5 15.5a3.5 3.5 0 0 1 7 0M12 19h.01"/></svg>Works offline</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="logos" aria-hidden="true"><p>Trusted by 3,000+ shops, traders and service businesses</p><div class="lq"><span>Sharma Traders</span><span>Kaur Boutique</span><span>Mehta Medicos</span><span>Gupta Hardware</span><span>Bliss Bakery</span><span>Singh Auto Parts</span><span>Sharma Traders</span><span>Kaur Boutique</span><span>Mehta Medicos</span><span>Gupta Hardware</span><span>Bliss Bakery</span><span>Singh Auto Parts</span></div></div>
+
+<section id="features">
+  <div class="wrap">
+    <div class="sec-head reveal"><div class="kick">Features</div><h2>Everything your <span class="grad">counter</span> needs.</h2><p>Replace the register, the calculator and five different apps with one.</p></div>
+    <div class="bento">
+      <article class="bc b2 reveal"><div class="bv"><div class="minv"><i style="--w:70%"></i><i style="--w:50%"></i><i style="--w:85%"></i><b><span>Total</span><span>₹18,880</span></b></div><span class="stamp">PAID</span></div><h3>GST invoices in 10 seconds</h3><p>Pick a customer, add items, done. HSN codes, CGST/SGST/IGST and your logo added automatically.</p></article>
+      <article class="bc reveal" style="--d:.08s"><div class="bv"><div class="qr"></div></div><h3>UPI payment links</h3><p>Every invoice gets a UPI QR and link. Payments are matched automatically.</p></article>
+      <article class="bc reveal"><div class="bv"><div class="chat"><span>Reminder: ₹4,200 due today 🙏</span><span>Paid via UPI ✓</span><span>Thank you! Receipt sent.</span></div></div><h3>Auto WhatsApp reminders</h3><p>Polite reminders go out on their own until the payment lands.</p></article>
+      <article class="bc reveal" style="--d:.08s"><div class="bv"><div class="pie"></div></div><h3>GST-ready reports</h3><p>GSTR-1 and GSTR-3B summaries your CA can use straight away.</p></article>
+      <article class="bc reveal" style="--d:.16s"><div class="bv"><div class="stock"><div>Rice 25kg<i style="--w:80%"></i></div><div>Atta 10kg<i style="--w:35%;--c:var(--amber)"></i></div><div>Oil 1L<i style="--w:12%;--c:var(--rose)"></i></div></div></div><h3>Stock alerts</h3><p>Know what's running low before your customer does.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="demo" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head reveal"><div class="kick">Try it — no signup</div><h2>Make an invoice <span class="grad">right now.</span></h2><p>Type below and watch the GST invoice build itself.</p></div>
+    <div class="demo-wrap">
+      <div class="form reveal">
+        <label class="fld"><span>Customer name</span><input id="iCust" value="Rohit Electricals" maxlength="40"></label>
+        <label class="fld"><span>Item</span><input id="iItem" value="LED panel light 18W" maxlength="40"></label>
+        <div class="row2"><label class="fld"><span>Qty</span><input id="iQty" type="number" min="1" max="9999" value="20"></label><label class="fld"><span>Rate (₹)</span><input id="iRate" type="number" min="0" max="10000000" value="800"></label></div>
+        <label class="fld" style="margin-bottom:0"><span>GST rate</span><select id="iGst"><option>0</option><option>5</option><option>12</option><option selected>18</option><option>28</option></select></label>
+      </div>
+      <div class="inv-area reveal" style="--d:.1s">
+        <div class="sent" id="sent">Invoice delivered on WhatsApp <i>✓✓</i></div>
+        <div class="inv" id="inv">
+          <div class="inv-h"><div><b>Sharma Traders</b><small>GSTIN 03ABCDE1234F1Z5 · Ludhiana, Punjab</small></div><div class="no"><b>#1043</b><small id="iDate"></small><span class="tagp">Payment pending</span></div></div>
+          <div class="bill">Bill to<b id="oCust">Rohit Electricals</b></div>
+          <table><thead><tr><th>Item</th><th>Qty</th><th>Amount</th></tr></thead><tbody><tr><td id="oItem">LED panel light 18W</td><td id="oQty">20</td><td id="oAmt">₹16,000</td></tr></tbody></table>
+          <div class="tots"><div><span>Taxable value</span><span id="oTax">₹16,000</span></div><div><span id="oCl">CGST 9%</span><span id="oC">₹1,440</span></div><div><span id="oSl">SGST 9%</span><span id="oS">₹1,440</span></div><div class="grand"><span>Total</span><span id="oTot">₹18,880</span></div></div>
+          <p class="words" id="oWords"></p>
+          <div class="sendrow"><button class="btn wa" id="send">Send on WhatsApp</button><button class="btn btn-white" id="dl">Download PDF</button></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head reveal"><div class="kick">How it works</div><h2>Up and running <span class="grad">in 2 minutes.</span></h2></div>
+    <div class="steps">
+      <article class="step reveal"><span class="n">1</span><h3>Sign up with your number</h3><p>No forms, no paperwork. Just your mobile number and business name.</p></article>
+      <article class="step reveal" style="--d:.1s"><span class="n">2</span><h3>Add your GSTIN &amp; items</h3><p>Import items from Excel or add them as you bill. Ledgr remembers prices.</p></article>
+      <article class="step reveal" style="--d:.2s"><span class="n">3</span><h3>Bill, share &amp; get paid</h3><p>Send invoices on WhatsApp with a UPI link. Track who's paid at a glance.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="pricing" style="padding-top:0">
+  <div class="wrap" style="text-align:center">
+    <div class="sec-head center reveal"><div class="kick">Pricing</div><h2>Simple pricing. <span class="grad">No surprises.</span></h2><p>Start free. Upgrade when your business grows.</p></div>
+    <div class="toggle reveal" role="group" aria-label="Billing period"><button aria-pressed="true" data-b="m">Monthly</button><button aria-pressed="false" data-b="y">Yearly <em>2 months free</em></button></div>
+    <div class="pricing" style="text-align:left">
+      <article class="pc reveal"><h3>Starter</h3><p class="pdesc">For new &amp; small shops</p><div class="pp">₹0</div><p class="bill2">Free forever</p><ul><li>50 invoices / month</li><li>UPI payment links</li><li>1 user, 1 device</li><li>Basic reports</li></ul><button class="btn btn-white" data-lead="free">Start free</button></article>
+      <article class="pc pop reveal" style="--d:.1s"><span class="badge">Most popular</span><h3>Pro</h3><p class="pdesc">For growing businesses</p><div class="pp" data-m="199" data-y="1,999">₹199<small>/mo</small></div><p class="bill2" data-m="Billed monthly" data-y="₹1,999 billed yearly">Billed monthly</p><ul><li>Unlimited invoices</li><li>Auto WhatsApp reminders</li><li>GST reports (GSTR-1 &amp; 3B)</li><li>Stock alerts</li><li>3 users, all devices</li></ul><button class="btn" data-lead="pro">Try Pro free for 14 days</button></article>
+      <article class="pc reveal" style="--d:.2s"><h3>Business</h3><p class="pdesc">For multiple outlets</p><div class="pp" data-m="499" data-y="4,999">₹499<small>/mo</small></div><p class="bill2" data-m="Billed monthly" data-y="₹4,999 billed yearly">Billed monthly</p><ul><li>Everything in Pro</li><li>Up to 5 businesses</li><li>Unlimited users</li><li>Staff roles &amp; permissions</li><li>Priority phone support</li></ul><button class="btn btn-white" data-lead="business">Talk to sales</button></article>
+    </div>
+    <p class="tiny" style="margin-top:16px">Prices exclusive of 18% GST.</p>
+  </div>
+</section>
+
+<section id="reviews" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head reveal"><div class="kick">Customers</div><h2>Loved by <span class="grad">shop owners.</span></h2></div>
+    <div class="rv">
+      <article class="rc reveal" style="--d:.05s"><span class="metric">Payments 2× faster</span><blockquote>“The WhatsApp reminders do the chasing for me. My pending payments have come down a lot since we started.”</blockquote><div class="who"><span class="av">VS</span><div><b>Vikas Sharma</b><small>Sharma Traders, Ludhiana</small></div></div></article>
+      <article class="rc reveal" style="--d:.15s"><span class="metric">Saves 5 hrs / week</span><blockquote>“My CA used to spend days sorting my bills. Now I just send him the GST report from the app.”</blockquote><div class="who"><span class="av" style="background:var(--mint-l);color:#047857">JK</span><div><b>Jaspreet Kaur</b><small>Kaur Boutique, Patiala</small></div></div></article>
+      <article class="rc reveal" style="--d:.25s"><span class="metric">3 outlets, 1 app</span><blockquote>“I can see sales from all three bakeries on my phone. Setup took less time than making chai.”</blockquote><div class="who"><span class="av" style="background:var(--amber-l);color:#B45309">AM</span><div><b>Arvind Mehta</b><small>Bliss Bakery, Chandigarh</small></div></div></article>
+    </div>
+  </div>
+</section>
+
+<section id="faq" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head center reveal" style="text-align:center"><div class="kick">FAQ</div><h2>Questions? <span class="grad">Answers.</span></h2></div>
+    <div class="faq reveal">
+      <div class="qa"><button aria-expanded="false">Is my business data safe?<span class="pl"></span></button><div class="ans"><div><p>Yes. Your data is encrypted in transit and at rest, backed up daily and stored on servers in India. Only you and the users you add can see it.</p></div></div></div>
+      <div class="qa"><button aria-expanded="false">Does Ledgr file my GST returns?<span class="pl"></span></button><div class="ans"><div><p>Ledgr prepares GST-ready summaries and exports that you or your CA can use to file returns. Filing itself is done on the GST portal.</p></div></div></div>
+      <div class="qa"><button aria-expanded="false">Can I use it without internet?<span class="pl"></span></button><div class="ans"><div><p>Yes. You can create invoices offline and everything syncs automatically when you're back online.</p></div></div></div>
+      <div class="qa"><button aria-expanded="false">Can I switch from my current billing software?<span class="pl"></span></button><div class="ans"><div><p>Yes. Import customers and items from Excel in a few clicks. Our team helps Pro and Business users migrate for free.</p></div></div></div>
+      <div class="qa"><button aria-expanded="false">Can I cancel anytime?<span class="pl"></span></button><div class="ans"><div><p>Of course. There are no contracts. You can downgrade to the free plan anytime and keep your data.</p></div></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="buy" style="padding-top:0;padding-bottom:0">
+  <div class="wrap">
+    <div class="final reveal">
+      <h2>Close the register.<br>Open Ledgr.</h2>
+      <p>Join 3,000+ businesses that bill faster and get paid sooner. Free forever plan — no credit card needed.</p>
+      <button class="btn btn-ind" data-lead="free">Start free in 2 minutes <span class="arr">→</span></button>
+      <p class="fine">Available on Android, iOS and the web.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="ftr">
+  <div class="wrap">
+    <div class="fgrid">
+      <div><a href="ledgr-app.html#top" class="logo"><i></i>ledgr</a><p style="margin-top:12px;max-width:300px">Simple billing and payments for India's small businesses.</p></div>
+      <div><h4>Product</h4><ul><li><a href="ledgr-app.html#features">Features</a></li><li><a href="ledgr-app.html#demo">Live demo</a></li><li><a href="ledgr-app.html#pricing">Pricing</a></li></ul></div>
+      <div><h4>Company</h4><ul><li><a href="ledgr-app.html#faq">FAQ</a></li><li><a href="ledgr-app.html#faq">Security</a></li><li><a href="ledgr-app.html#faq">Privacy</a></li></ul></div>
+      <div><h4>Contact</h4><ul><li><a href="mailto:hello@ledgr.in">hello@ledgr.in</a></li><li>+91 98765 77889 (Mon–Sat, 9–8)</li><li>Ledgr Technologies, 5th Floor, Sector 44, Gurugram 122003</li></ul></div>
+    </div>
+    <div class="fbot"><span>© 2026 Ledgr. A fictional brand created for portfolio purposes.</span><span>Business names and data shown are illustrative</span></div>
+  </div>
+</footer>
+
+<div class="sticky" id="sticky"><div class="sp"><b>Free forever</b><small>No credit card · 2-min setup</small></div><button class="btn btn-ind" data-lead="free">Start free</button></div>
+<div class="backdrop" id="backdrop"></div>
+<aside class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle" aria-hidden="true">
+  <div class="handle"></div>
+  <div id="formView">
+    <div class="sh"><h3 id="sheetTitle">Create your free account</h3><button class="x" data-close aria-label="Close">×</button></div>
+    <p class="lead" id="sheetLead">Start billing in 2 minutes. No credit card needed.</p>
+    <form id="leadForm" novalidate>
+      <label class="fld"><span>Business name</span><input id="fBiz" autocomplete="organization"></label>
+      <label class="fld"><span>Mobile number</span><input id="fPhone" inputmode="numeric" maxlength="10" placeholder="10-digit mobile"></label>
+      <p class="err" id="fErr" aria-live="polite"></p>
+      <button class="btn btn-ind" type="submit">Get OTP</button>
+    </form>
+  </div>
+  <div id="okView" class="ok" hidden><div class="tick">✓</div><h3>You're all set!</h3><p class="lead" style="margin-top:8px">In the real app, you'd receive an OTP now and land on your dashboard.</p><button class="btn btn-white" data-close>Close</button></div>
+  <p class="tiny demo">Portfolio demo — no data is sent anywhere.</p>
+</aside>
+<div class="toast" id="toast"></div>
+
+<script>
+(()=>{
+const d=document;d.documentElement.classList.add('js');
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const $=s=>d.querySelector(s),$$=s=>d.querySelectorAll(s);
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.14,rootMargin:'0px 0px -40px 0px'});
+$$('.reveal').forEach(el=>io.observe(el));
+const hdr=$('#hdr');addEventListener('scroll',()=>hdr.classList.toggle('scrolled',scrollY>20),{passive:true});
+const inr=v=>'₹'+Math.round(v).toLocaleString('en-IN');
+
+/* ===== 3D phone ===== */
+const phone=$('#phone'),tilt=$('#tilt'),stage=$('#stage');
+const mk=(t,c)=>{const e=d.createElement(t);if(c)e.className=c;return e};
+const W=220,H=450,D=18,N=10;
+const SCREEN=`<div class="screen"><span class="notch"></span><div class="sbar"><span>9:41</span><span>●●● 5G ▮</span></div><div class="scr-in"><div class="hi">Good morning 👋<b>Sharma Traders</b></div><div class="bal"><small>Received this month</small><b>₹2,48,560</b><span class="up">▲ 18% vs last month</span><div class="chart"><i style="height:40%"></i><i style="height:55%;animation-delay:-.4s"></i><i style="height:45%;animation-delay:-.8s"></i><i style="height:70%;animation-delay:-1.2s"></i><i style="height:60%;animation-delay:-1.6s"></i><i style="height:85%;animation-delay:-2s"></i><i style="height:100%;animation-delay:-2.4s"></i></div></div><div class="qa2"><span><i style="background:var(--ind-l)"></i>Invoice</span><span><i style="background:var(--mint-l)"></i>Collect</span><span><i style="background:var(--amber-l)"></i>Stock</span><span><i style="background:#FFE4E8"></i>Reports</span></div><div class="txh">Recent <span>See all</span></div><div class="tx"><span class="ic" style="background:var(--mint-l);color:#047857">₹</span><div><b>Rohit Electricals</b><small>UPI · 2 min ago</small></div><div class="amt" style="color:#047857">+₹12,400<small>Paid</small></div></div><div class="tx"><span class="ic" style="background:var(--amber-l);color:#B45309">#</span><div><b>Invoice #1042</b><small>Gupta Hardware</small></div><div class="amt">₹18,880<small style="color:#B45309">Due today</small></div></div><div class="tx"><span class="ic" style="background:var(--ind-l);color:var(--ind)">G</span><div><b>GST report · Nov</b><small>Ready to share</small></div><div class="amt">PDF<small>2.1 MB</small></div></div></div><div class="tabbar"><i></i><i></i><i></i><i></i></div></div>`;
+for(let i=0;i<N;i++){const z=-D/2+D*i/(N-1),l=mk('div','pl-l'+(i===N-1?' front':i===0?' back':''));l.style.cssText=`width:${W}px;height:${H}px;left:${-W/2}px;top:${-H/2}px;transform:translateZ(${z}px)${i===0?' rotateY(180deg)':''}`;if(i===N-1)l.innerHTML=SCREEN;phone.append(l)}
+const CARDS=[
+ {x:-150,y:-150,z:90,d:0,html:'<span class="ic" style="background:var(--mint-l);color:#047857">✓</span><span><b>₹12,400 received</b><small>UPI · Rohit Electricals</small></span>'},
+ {x:30,y:-20,z:130,d:1.2,html:'<span class="ic" style="background:#DCF8C6;color:#128C7E">✉</span><span><b>Invoice sent</b><small>on WhatsApp · ✓✓ read</small></span>'},
+ {x:-170,y:120,z:70,d:2.4,html:'<span class="ic" style="background:var(--ind-l);color:var(--ind)">%</span><span><b>GST report ready</b><small>November · GSTR-1</small></span>'}
+];
+const cards=CARDS.map(c=>{const el=mk('div','fcard');el.style.transform=`translate3d(${c.x}px,${c.y}px,${c.z}px)`;el.innerHTML=`<span class="in" style="animation-delay:${c.d}s">${c.html}</span>`;phone.append(el);return el});
+cards.forEach(c=>{c.style.padding='0';c.style.background='none';c.style.boxShadow='none';const inner=c.firstElementChild;inner.style.cssText+=';padding:12px 14px;border-radius:16px;background:#fff;box-shadow:0 24px 40px -18px rgba(15,23,42,.35),0 0 0 1px rgba(15,23,42,.09)'});
+let S=1;const scale=()=>{S=innerWidth>=960?1.12:.86};scale();addEventListener('resize',scale);
+let tx=8,ty=-22,cx=8,cy=-22,last=-1e5,vis=true,raf;
+addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;tx=8+(e.clientY/innerHeight-.5)*-14;ty=-22+(e.clientX/innerWidth-.5)*40;last=performance.now()},{passive:true});
+function frame(t){if(!vis)return;if(t-last>2500){tx=8+Math.sin(t/2800)*4;ty=-22+Math.sin(t/2200)*16}
+  cx+=(tx-cx)*.06;cy+=(ty-cy)*.06;tilt.style.setProperty('--rx',cx.toFixed(2)+'deg');tilt.style.setProperty('--ry',cy.toFixed(2)+'deg');
+  phone.style.transform=`scale(${S})`;raf=requestAnimationFrame(frame)}
+if(reduce){phone.style.transform=`scale(${S})`}else new IntersectionObserver(([e])=>{vis=e.isIntersecting;cancelAnimationFrame(raf);if(vis)raf=requestAnimationFrame(frame)}).observe(stage);
+
+/* ===== invoice demo ===== */
+const ones=['','One','Two','Three','Four','Five','Six','Seven','Eight','Nine','Ten','Eleven','Twelve','Thirteen','Fourteen','Fifteen','Sixteen','Seventeen','Eighteen','Nineteen'],tens=['','','Twenty','Thirty','Forty','Fifty','Sixty','Seventy','Eighty','Ninety'];
+function two(n){return n<20?ones[n]:tens[Math.floor(n/10)]+(n%10?' '+ones[n%10]:'')}
+function three(n){return (n>=100?ones[Math.floor(n/100)]+' Hundred'+(n%100?' ':''):'')+(n%100?two(n%100):'')}
+function words(n){n=Math.round(n);if(!n)return'Zero';const parts=[];const cr=Math.floor(n/1e7);n%=1e7;const lk=Math.floor(n/1e5);n%=1e5;const th=Math.floor(n/1e3);n%=1e3;if(cr)parts.push(words(cr)+' Crore');if(lk)parts.push(two(lk)+' Lakh');if(th)parts.push(two(th)+' Thousand');if(n)parts.push(three(n));return parts.join(' ')}
+$('#iDate').textContent=new Date().toLocaleDateString('en-IN',{day:'numeric',month:'short',year:'numeric'});
+function inv(){const cust=$('#iCust').value.trim()||'Customer name',item=$('#iItem').value.trim()||'Item',q=Math.max(0,+$('#iQty').value||0),r=Math.max(0,+$('#iRate').value||0),g=+$('#iGst').value;
+  const amt=q*r,tax=amt*g/100,tot=amt+tax;
+  $('#oCust').textContent=cust;$('#oItem').textContent=item;$('#oQty').textContent=q;$('#oAmt').textContent=inr(amt);$('#oTax').textContent=inr(amt);
+  $('#oCl').textContent='CGST '+(g/2)+'%';$('#oSl').textContent='SGST '+(g/2)+'%';$('#oC').textContent=inr(tax/2);$('#oS').textContent=inr(tax/2);$('#oTot').textContent=inr(tot);$('#oWords').textContent='Rupees '+words(tot)+' only'}
+['iCust','iItem','iQty','iRate','iGst'].forEach(id=>$('#'+id).addEventListener('input',inv));inv();
+$('#send').addEventListener('click',()=>{const v=$('#inv'),s=$('#sent');v.classList.add('fly');setTimeout(()=>{s.classList.add('show');v.classList.remove('fly')},650);setTimeout(()=>s.classList.remove('show'),3200)});
+const toast=$('#toast');let tt;const say=m=>{toast.textContent=m;toast.classList.add('show');clearTimeout(tt);tt=setTimeout(()=>toast.classList.remove('show'),2200)};
+$('#dl').addEventListener('click',()=>say('PDF download is disabled in this demo'));
+
+/* pricing toggle */
+$$('.toggle button').forEach(b=>b.addEventListener('click',()=>{$$('.toggle button').forEach(x=>x.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed','true');const y=b.dataset.b==='y';$$('.pp[data-m]').forEach(p=>{p.innerHTML='₹'+(y?p.dataset.y:p.dataset.m)+`<small>/${y?'yr':'mo'}</small>`});$$('.bill2[data-m]').forEach(p=>p.textContent=y?p.dataset.y:p.dataset.m)}));
+
+/* FAQ */
+$$('.qa button').forEach(b=>b.addEventListener('click',()=>{const q=b.parentElement,open=!q.classList.contains('open');$$('.qa.open').forEach(o=>{o.classList.remove('open');o.querySelector('button').setAttribute('aria-expanded','false')});if(open){q.classList.add('open');b.setAttribute('aria-expanded','true')}}));
+
+/* sticky */
+const sticky=$('#sticky');let hv=true,fv=false;const up=()=>sticky.classList.toggle('show',!hv&&!fv);
+new IntersectionObserver(([e])=>{hv=e.isIntersecting||e.boundingClientRect.top>0;up()}).observe($('#heroCta'));
+new IntersectionObserver(([e])=>{fv=e.isIntersecting;up()},{threshold:.15}).observe($('#buy'));
+
+/* lead sheet */
+const sheet=$('#sheet'),bd=$('#backdrop');
+const COPY={free:['Create your free account','Start billing in 2 minutes. No credit card needed.'],pro:['Try Pro free for 14 days','All Pro features unlocked. No credit card needed.'],business:['Talk to our team','We\'ll call you to understand your outlets and set things up.']};
+const open=k=>{const c=COPY[k]||COPY.free;$('#sheetTitle').textContent=c[0];$('#sheetLead').textContent=c[1];$('#formView').hidden=false;$('#okView').hidden=true;$('#fErr').textContent='';sheet.classList.add('open');bd.classList.add('open');sheet.setAttribute('aria-hidden','false');setTimeout(()=>$('#fBiz').focus(),350)};
+const close=()=>{sheet.classList.remove('open');bd.classList.remove('open');sheet.setAttribute('aria-hidden','true')};
+$$('[data-lead]').forEach(b=>b.addEventListener('click',()=>open(b.dataset.lead)));
+$$('[data-close]').forEach(b=>b.addEventListener('click',close));bd.addEventListener('click',close);addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+$('#fPhone').addEventListener('input',e=>{e.target.value=e.target.value.replace(/\D/g,'').slice(0,10)});
+$('#leadForm').addEventListener('submit',e=>{e.preventDefault();if($('#fBiz').value.trim().length<2){$('#fErr').textContent='Please enter your business name.';return}if(!/^[6-9]\d{9}$/.test($('#fPhone').value)){$('#fErr').textContent='Please enter a valid 10-digit mobile number.';return}$('#formView').hidden=true;$('#okView').hidden=false});
+})();
+</script>
+</body>
+</html>
+<script async id="netlify-rum-container" src="../.netlify/scripts/rum" data-netlify-rum-site-id="7bfa7ee9-66be-45f3-b403-5e490a852608" data-netlify-deploy-branch="" data-netlify-deploy-context="deploy-preview" data-netlify-cwv-token="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzaXRlX2lkIjoiN2JmYTdlZTktNjZiZS00NWYzLWI0MDMtNWU0OTBhODUyNjA4IiwiYWNjb3VudF9pZCI6IjZiMGEwZWU4YWI1ZWY3YWE4ZTdkZWFiNiIsImRlcGxveV9pZCI6IjZiMTM1MmNhN2I4ZWVhMTBjNTU5M2I5OSIsImlzcyI6Im5ldGxpZnkifQ.eTcDOEpGP90CVZ7lVZZyJi2MJZGIOG2QH6gQRuqC1uk"></script>
+<script async src="../.netlify/scripts/hud@variant=public" data-nf-variant="public" data-netlify-site-id="7bfa7ee9-66be-45f3-b403-5e490a852608" data-app-host="app.netlify.com" data-account-tier="free"></script>

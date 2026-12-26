@@ -1,0 +1,69 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ledgerly · Money dashboard for small businesses (sample)</title><meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#e9e9f3;--ink:#16162a;--v:#6366f1;--mut:#6b6b85;--dk:#141428}
+*{box-sizing:border-box;margin:0}body{background:#3a3a48;color:var(--ink);font:15px/1.6 "Plus Jakarta Sans",sans-serif;overflow-x:hidden}a{color:inherit;text-decoration:none}
+.page{width:min(1160px,94vw);margin:30px auto;border-radius:34px;background:radial-gradient(60% 40% at 90% 0%,#c7c9ff,transparent 70%),linear-gradient(180deg,#f4f4fa,#e6e6f0);overflow:hidden;padding:0 44px 50px;position:relative}
+nav{display:flex;justify-content:space-between;align-items:center;padding:26px 0}
+.lg{display:flex;gap:8px;align-items:center;font-weight:700}.lg i{width:22px;height:22px;border-radius:7px;background:linear-gradient(135deg,#6366f1,#a78bfa)}
+.nl{display:flex;gap:26px;font-size:14px;color:#3d3d55}
+.btn{display:inline-flex;gap:8px;align-items:center;border-radius:999px;padding:12px 20px;font:600 14px "Plus Jakarta Sans";border:0;cursor:pointer;transition:.25s}
+.btn.dk{background:var(--dk);color:#fff}.btn.v{background:var(--v);color:#fff;box-shadow:0 10px 24px -8px #6366f1}.btn.gl{background:#ffffffaa;border:1px solid #fff;color:var(--ink)}.btn:hover{transform:translateY(-2px)}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:20px;align-items:center;min-height:420px;position:relative}
+h1{font-weight:600;font-size:clamp(40px,5vw,62px);line-height:1.05;letter-spacing:-.03em}
+.hero p{color:var(--mut);max-width:440px;margin:18px 0 26px;font-size:16px}
+.glassy{position:relative;height:400px}
+.gb{position:absolute;border-radius:24px;background:linear-gradient(145deg,#ffffffcc,#ffffff44);border:1px solid #fff;backdrop-filter:blur(10px);box-shadow:0 30px 50px -20px #4b4b8a66;display:grid;place-items:center;animation:fl 7s ease-in-out infinite}
+.gb i{width:54%;height:54%;border-radius:12px;background:linear-gradient(135deg,var(--a),var(--b))}
+.g1{width:120px;height:120px;left:10%;top:20px;--a:#6366f1;--b:#34d399;transform:rotate(-10deg)}.g2{width:90px;height:90px;left:52%;top:0;--a:#a78bfa;--b:#f472b6;animation-delay:-2s}.g3{width:130px;height:130px;right:0;top:80px;--a:#f472b6;--b:#facc15;animation-delay:-4s;transform:rotate(12deg)}
+.tubes{position:absolute;left:18%;bottom:20px;display:flex;gap:16px;align-items:flex-end;padding:0 30px 26px;border-radius:50%/0 0 40px 40px}
+.tubes span{width:56px;border-radius:30px 30px 10px 10px;background:linear-gradient(90deg,#ffffff88,#a5b4fc99 40%,#ffffff55);border:1px solid #fff;box-shadow:inset 0 0 18px #6366f155}
+.dish{position:absolute;left:8%;right:2%;bottom:0;height:60px;border-radius:50%;background:radial-gradient(closest-side,#ffffff66,#c7c9ff55 70%,transparent);border:1px solid #ffffffaa}
+@keyframes fl{50%{translate:0 -14px}}
+.dash{background:var(--dk);color:#fff;border-radius:26px;padding:26px;display:grid;grid-template-columns:1fr 1.2fr 1fr;gap:20px;align-items:center;margin-top:10px;position:relative;z-index:2}
+.dash small{color:#a3a3c2}.dash .big{font-size:34px;font-weight:600}
+.donut{width:120px;height:120px;border-radius:50%;background:conic-gradient(#6366f1 0 62%,#34d399 62% 84%,#f472b6 84% 100%);display:grid;place-items:center;margin:auto}.donut b{width:76px;height:76px;border-radius:50%;background:var(--dk);display:grid;place-items:center;font-size:18px}
+.dash svg{width:100%;height:110px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:20px}
+.st{background:#ffffffb3;border:1px solid #fff;border-radius:20px;padding:18px;display:flex;justify-content:space-between;align-items:flex-end}.st small{color:var(--mut);font-size:12px}.st b{display:block;font-size:24px;letter-spacing:-.02em}.st em{font-style:normal;font-size:12px;background:var(--v);color:#fff;border-radius:999px;padding:4px 10px}
+.bento{display:grid;grid-template-columns:1fr 1.5fr 1.2fr;gap:14px;margin-top:40px}
+.bx{border-radius:24px;padding:24px;background:#ffffffb3;border:1px solid #fff}.bx.d{background:var(--dk);color:#fff}.bx h3{font-size:22px;letter-spacing:-.02em;line-height:1.15;margin-bottom:8px}.bx p{color:var(--mut);font-size:14px}.bx.d p{color:#b5b5d0}
+.inv{display:flex;flex-direction:column;gap:8px;margin-top:14px}.inv div{display:flex;justify-content:space-between;background:#fff;border-radius:12px;padding:10px 12px;font-size:13px}.inv b{font-weight:600}.inv .ok{color:#059669}.inv .due{color:#dc2626}
+.toggle{display:inline-flex;background:#fff;border-radius:999px;padding:4px;margin-top:14px}.toggle button{border:0;background:transparent;padding:8px 14px;border-radius:999px;font:600 13px "Plus Jakarta Sans";cursor:pointer}.toggle .on{background:var(--v);color:#fff}
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:40px}
+.pl{background:#ffffffb3;border:1px solid #fff;border-radius:24px;padding:24px;text-align:center}.pl.hl{background:linear-gradient(180deg,#e0e1ff,#fff)}.pl .pr{font-size:36px;font-weight:700;letter-spacing:-.03em;margin:8px 0}
+.pl ul{list-style:none;padding:0;color:var(--mut);font-size:14px;margin:10px 0 18px;display:grid;gap:4px}
+h2{font-size:clamp(30px,3.6vw,44px);letter-spacing:-.03em;line-height:1.1;font-weight:600;margin-top:70px}
+footer{display:flex;justify-content:space-between;color:var(--mut);font-size:13px;margin-top:50px;flex-wrap:wrap;gap:10px}
+@media(max-width:900px){.page{padding:0 20px 40px;border-radius:24px}.nl{display:none}.hero,.dash,.bento,.plans{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}.glassy{height:300px}}
+</style></head><body>
+<!--LLW-BANNER--><div style="position:relative;z-index:9999;background:#111;color:#eee;font:500 12.5px/1.4 system-ui,sans-serif;text-align:center;padding:8px 12px">Sample website by <b>The Landing Lab Works</b> · fake brand, made to show this style · <a style="color:#ffd27a;font-weight:700" href="https://wa.me/919344771089?text=Hi%20Priya%2C%20I%20saw%20your%20sample%20website%20and%20want%20one%20like%20it." target="_blank" rel="noopener">Want one like this? →</a></div>
+<div class="page">
+<nav><a class="lg" href="#"><i></i>Ledgerly</a><div class="nl"><a href="#why">Product</a><a href="#bento">Invoices</a><a href="#plans">Pricing</a><a href="#plans">Support</a></div><a class="btn dk" href="#" data-wa="Hi, I want a Ledgerly demo (sample).">Get started</a></nav>
+<div class="hero"><div><h1>Know your money.<br>Every single day.</h1><p>Ledgerly connects your bank, UPI and invoices so you always know what came in, what's due and what's left.</p><div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn v" href="#" data-wa="Hi, start Ledgerly free trial (sample).">◎ Start free</a><a class="btn gl" href="#why">⌕ See how it works</a></div></div>
+<div class="glassy"><div class="gb g1"><i></i></div><div class="gb g2"><i></i></div><div class="gb g3"><i></i></div><div class="dish"></div><div class="tubes"><span style="height:150px"></span><span style="height:210px"></span><span style="height:120px"></span><span style="height:180px"></span></div></div></div>
+<div class="dash" id="why"><div><small>Cash in bank · example</small><div class="big" id="cash">₹0</div><small>Updated 2 min ago</small></div>
+<svg viewBox="0 0 300 110" preserveAspectRatio="none"><defs><linearGradient id="gg" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#6366f1" stop-opacity=".6"/><stop offset="1" stop-color="#6366f1" stop-opacity="0"/></linearGradient></defs><path d="M0 90 C40 80 60 60 90 66 S150 30 180 40 S240 10 300 18 L300 110 L0 110Z" fill="url(#gg)"/><path d="M0 90 C40 80 60 60 90 66 S150 30 180 40 S240 10 300 18" fill="none" stroke="#a5b4fc" stroke-width="2.5"/></svg>
+<div style="display:flex;gap:16px;align-items:center"><div class="donut"><b>62%</b></div><small>62% UPI<br>22% card<br>16% cash</small></div></div>
+<div class="stats"><div class="st"><div><small>Received</small><b>₹4.2L</b></div><em>+12%</em></div><div class="st"><div><small>Spent</small><b>₹2.9L</b></div><em>-4%</em></div><div class="st"><div><small>Invoices due</small><b>7</b></div><em>View</em></div><div class="st"><div><small>GST set aside</small><b>₹38K</b></div><em>Ready</em></div></div>
+<p style="font-size:12px;color:var(--mut);margin-top:8px">All numbers are example data.</p>
+<h2>Built for shop owners,<br>not accountants.</h2>
+<div class="bento" id="bento"><div class="bx d"><h3>Auto-reminders</h3><p>Late invoice? Ledgerly sends a polite WhatsApp reminder for you.</p><a class="btn v" href="#" data-wa="Tell me about Ledgerly reminders (sample)." style="margin-top:16px">See an example</a></div>
+<div class="bx"><h3>Invoices at a glance</h3><p>Tap an invoice to mark it paid.</p><div class="inv" id="inv"></div></div>
+<div class="bx"><h3>GST ready</h3><p>Every sale is tagged, so filing takes minutes, not a weekend.</p><div class="toggle"><button class="on">This month</button><button>Last month</button></div></div></div>
+<h2 id="plans">Simple plans</h2>
+<div class="plans"><div class="pl"><b>Starter</b><div class="pr">₹0</div><ul><li>1 bank account</li><li>20 invoices / month</li></ul><a class="btn gl" href="#" data-wa="Ledgerly Starter (sample).">Choose</a></div><div class="pl hl"><b>Business</b><div class="pr">₹499<small style="font-size:14px">/mo</small></div><ul><li>Unlimited invoices</li><li>WhatsApp reminders</li><li>GST reports</li></ul><a class="btn v" href="#" data-wa="Ledgerly Business (sample).">Choose</a></div><div class="pl"><b>Multi-store</b><div class="pr">₹1,299<small style="font-size:14px">/mo</small></div><ul><li>Up to 5 outlets</li><li>Staff logins</li></ul><a class="btn gl" href="#" data-wa="Ledgerly Multi-store (sample).">Choose</a></div></div>
+<footer><span>© 2026 Ledgerly (example brand) · example prices</span><span>Privacy · Terms · Security</span></footer>
+</div>
+<script>
+const I=[['INV-204 · Sri Traders','₹18,400',1],['INV-205 · Nila Cafe','₹6,250',0],['INV-206 · Kavi Prints','₹12,900',0]];
+const inv=document.getElementById('inv');function d(){inv.innerHTML=I.map((x,i)=>`<div data-i="${i}" style="cursor:pointer"><span>${x[0]}</span><b class="${x[2]?'ok':'due'}">${x[1]} · ${x[2]?'Paid':'Due'}</b></div>`).join('')}d();inv.onclick=e=>{const r=e.target.closest('[data-i]');if(!r)return;I[r.dataset.i][2]^=1;d()};
+let c=0;const t=284650;const iv=setInterval(()=>{c+=Math.ceil(t/40);if(c>=t){c=t;clearInterval(iv)}document.getElementById('cash').textContent='₹'+c.toLocaleString('en-IN')},30);
+</script>
+<style>html,body{overflow-x:clip}.rv{opacity:0;transform:translateY(28px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}.rv.in{opacity:1;transform:none}</style>
+<script>
+document.querySelectorAll('[data-wa]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();window.open('https://wa.me/919344771089?text='+encodeURIComponent('[Sample site test] '+a.dataset.wa),'_blank','noopener')}));
+(()=>{const els=document.querySelectorAll('.rv');if(!('IntersectionObserver' in window)){els.forEach(e=>e.classList.add('in'));return}const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.1});els.forEach(el=>io.observe(el))})();
+</script></body></html>

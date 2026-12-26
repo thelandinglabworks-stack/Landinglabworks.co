@@ -1,0 +1,598 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- This site is hosted on Netlify. Anyone can build and deploy a site
+     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=7bfa7ee9-66be-45f3-b403-5e490a852608
+     Netlify hosting facts for this site: static/SSR served via Netlify Edge. -->
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kiro — Daily Sun Gel SPF 50 PA++++</title>
+<meta name="description" content="Kiro Daily Sun Gel SPF 50 PA++++ — a water-light, no-white-cast sunscreen that helps protect skin from UVA and UVB rays. ₹499.">
+<meta name="theme-color" content="#FFE6A8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#FFF7E8;--sun:#FFC83D;--sun2:#FFE08A;--coral:#FF6B4A;--coral2:#FF9A6B;--pink:#FFC2B4;--sky:#A9D6FF;--mint:#BDF0D2;--lilac:#D9CCFF;
+  --ink:#1D1B3A;--muted:#55526F;--white:#FFFFFF;
+  --b:2px solid var(--ink);--sh:5px 5px 0 var(--ink);--sh-s:3px 3px 0 var(--ink);
+  --r:22px;--ease:cubic-bezier(.2,.8,.2,1);--bounce:cubic-bezier(.34,1.56,.64,1);
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;font-size:16px;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+a{color:inherit}button{font:inherit;color:inherit}
+.wrap{width:min(1160px,100% - 36px);margin-inline:auto}
+h1,h2,h3{font-family:'Unbounded',sans-serif;font-weight:700;line-height:1.02;letter-spacing:-.03em}
+h2{font-size:clamp(32px,7.4vw,60px)}
+h3{font-size:20px;letter-spacing:-.02em;line-height:1.15}
+section{padding:80px 0;position:relative}
+@media(min-width:960px){section{padding:112px 0}}
+.hl{position:relative;display:inline-block;z-index:0;white-space:nowrap}
+.hl::before{content:"";position:absolute;left:-.08em;right:-.08em;bottom:.06em;height:.42em;background:var(--sun);z-index:-1;border-radius:6px;transform:skewX(-8deg) scaleX(0);transform-origin:left;transition:transform .8s var(--ease) .3s}
+.in .hl::before,.hero .hl::before{transform:skewX(-8deg) scaleX(1)}
+.hl.c::before{background:var(--pink)}.hl.s::before{background:var(--sky)}.hl.m::before{background:var(--mint)}
+.label{display:inline-flex;align-items:center;gap:8px;font-family:'Unbounded',sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:7px 14px;border:var(--b);border-radius:999px;background:var(--white);box-shadow:var(--sh-s);margin-bottom:20px}
+.label i{width:10px;height:10px;border-radius:50%;background:var(--coral);border:1.5px solid var(--ink)}
+.sec-head{max-width:700px;margin-bottom:44px}
+.sec-head p{color:var(--muted);margin-top:14px;font-size:17px;font-weight:500}
+.center{text-align:center;margin-inline:auto}
+.tiny{font-size:12.5px;color:var(--muted);font-weight:500}
+
+.btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:10px;height:58px;padding:0 28px;border-radius:16px;font-family:'Unbounded',sans-serif;font-weight:700;font-size:15px;text-decoration:none;border:var(--b);cursor:pointer;box-shadow:var(--sh);transition:transform .18s var(--ease),box-shadow .18s var(--ease),background .2s;white-space:nowrap}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 var(--ink)}
+.btn:active{transform:translate(4px,4px);box-shadow:1px 1px 0 var(--ink)}
+.btn-coral{background:var(--coral);color:#fff}
+.btn-sun{background:var(--sun);color:var(--ink)}
+.btn-white{background:var(--white)}
+.btn .arr{display:inline-block;transition:transform .3s var(--bounce)}.btn:hover .arr{transform:translateX(4px) rotate(-10deg)}
+
+/* header */
+.hdr{position:fixed;top:0;left:0;right:0;z-index:60}
+.announce{height:34px;display:flex;align-items:center;justify-content:center;background:var(--ink);color:var(--sun);font-size:12.5px;font-weight:700;letter-spacing:.02em;overflow:hidden;transition:height .3s,opacity .3s;text-align:center;padding:0 10px}
+.announce .lg{display:none}@media(min-width:700px){.announce .lg{display:inline}.announce .sm{display:none}}
+.hdr.scrolled .announce{height:0;opacity:0}
+.bar{transition:background .3s,box-shadow .3s}
+.hdr.scrolled .bar{background:rgba(255,247,232,.9);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);box-shadow:0 2px 0 var(--ink)}
+.bar-in{display:flex;align-items:center;justify-content:space-between;height:66px}
+.logo{display:inline-flex;align-items:center;gap:8px;font-family:'Unbounded',sans-serif;font-weight:800;font-size:28px;letter-spacing:-.05em;text-decoration:none}
+.logo .dot{width:24px;height:24px;border-radius:50%;background:var(--sun);border:var(--b);position:relative;animation:spin 12s linear infinite}
+.logo .dot::after{content:"";position:absolute;inset:-7px;border-radius:50%;background:repeating-conic-gradient(var(--ink) 0 6deg,transparent 6deg 45deg);-webkit-mask:radial-gradient(circle,transparent 62%,#000 63%);mask:radial-gradient(circle,transparent 62%,#000 63%)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.nav{display:none;gap:8px}
+.nav a{text-decoration:none;font-weight:700;font-size:14px;padding:8px 14px;border-radius:999px;border:2px solid transparent;transition:border-color .2s,background .2s}
+.nav a:hover{border-color:var(--ink);background:var(--white)}
+.hdr-buy{height:44px;padding:0 16px;font-size:13px;border-radius:12px;box-shadow:var(--sh-s)}
+@media(min-width:960px){.nav{display:flex}}
+
+/* hero */
+.hero{position:relative;isolation:isolate;overflow:hidden;padding:120px 0 40px;background:linear-gradient(180deg,#FFE3A0 0%,#FFEFC9 45%,var(--bg) 100%)}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background-image:radial-gradient(rgba(29,27,58,.12) 1.4px,transparent 1.6px);background-size:22px 22px;-webkit-mask:linear-gradient(180deg,#000,transparent 85%);mask:linear-gradient(180deg,#000,transparent 85%)}
+.hero-grid{display:grid;grid-template-areas:"head" "visual" "body"}
+@media(min-width:960px){.hero{padding:150px 0 80px}.hero-grid{grid-template-columns:1.05fr .95fr;grid-template-areas:"head visual" "body visual";column-gap:40px;align-items:center}.hero-head{align-self:end}.hero-body{align-self:start}}
+.hero-head{grid-area:head}.hero-body{grid-area:body}.tstage{grid-area:visual}
+.hero h1{font-size:clamp(42px,11.4vw,86px);font-weight:800}
+.hero h1 .w{display:inline-block;opacity:0;transform:translateY(40px) rotate(4deg);animation:pop .8s var(--bounce) forwards}
+@keyframes pop{to{opacity:1;transform:none}}
+.fu{opacity:0;transform:translateY(16px);animation:fu .8s var(--ease) forwards}
+@keyframes fu{to{opacity:1;transform:none}}
+.sub{font-size:17.5px;color:var(--muted);font-weight:500;max-width:520px}
+.rating{display:flex;align-items:center;flex-wrap:wrap;gap:8px 10px;margin-top:18px;font-size:14px;font-weight:600;color:var(--muted)}
+.rating strong{color:var(--ink);font-weight:800}
+.stars{--p:90%;font-size:18px;letter-spacing:1px;background:linear-gradient(90deg,var(--coral) var(--p),rgba(29,27,58,.2) var(--p));-webkit-background-clip:text;background-clip:text;color:transparent;line-height:1}
+.price{display:flex;align-items:center;flex-wrap:wrap;gap:8px 12px;margin:22px 0 20px}
+.now{font-family:'Unbounded',sans-serif;font-size:44px;font-weight:800;letter-spacing:-.04em;line-height:1}
+.mrp{color:var(--muted);text-decoration:line-through;font-weight:600;font-size:17px}
+.save{font-family:'Unbounded',sans-serif;font-size:11px;font-weight:700;padding:6px 10px;border:var(--b);border-radius:10px;background:var(--mint);transform:rotate(-4deg);box-shadow:var(--sh-s)}
+.tax{width:100%;font-size:12.5px;color:var(--muted);font-weight:500}
+.cta-row{display:flex;flex-wrap:wrap;gap:14px}
+.cta-row .btn-coral{flex:1 1 220px}
+@media(min-width:960px){.cta-row .btn-coral{flex:0 0 auto;min-width:230px}}
+.trust{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.trust span{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:700;padding:7px 12px;border:var(--b);border-radius:999px;background:var(--white)}
+.trust span:nth-child(1){background:var(--sky)}.trust span:nth-child(2){background:var(--pink)}.trust span:nth-child(3){background:var(--mint)}
+
+/* 3D stage */
+.tstage{position:relative;height:440px;perspective:1000px;display:grid;place-items:center;margin:8px 0}
+@media(min-width:960px){.tstage{height:620px}}
+.tscene{position:relative;width:0;height:0;transform-style:preserve-3d;transform:rotateX(var(--rx,-6deg)) rotateY(var(--ry,0deg));--s:.82}
+@media(min-width:960px){.tscene{--s:1.08}}
+.sun{position:absolute;left:-150px;top:-170px;width:300px;height:300px;border-radius:50%;background:radial-gradient(circle at 36% 34%,#FFF6CC,#FFD34D 40%,#FFAE2E 75%,#FF8A2A);border:2.5px solid var(--ink);transform:translateZ(-90px) scale(var(--s));box-shadow:0 0 0 14px rgba(255,200,61,.25),0 0 0 30px rgba(255,200,61,.12)}
+.rays{position:absolute;left:-230px;top:-250px;width:460px;height:460px;border-radius:50%;transform:translateZ(-100px) scale(var(--s))}
+.rays::before{content:"";position:absolute;inset:0;border-radius:50%;background:repeating-conic-gradient(var(--ink) 0 2deg,transparent 2deg 15deg);-webkit-mask:radial-gradient(circle,transparent 70%,#000 71%,#000 88%,transparent 89%);mask:radial-gradient(circle,transparent 70%,#000 71%,#000 88%,transparent 89%);animation:spin 40s linear infinite;opacity:.85}
+.tfloat{position:absolute;left:0;top:0;transform-style:preserve-3d;animation:tfloat 5s ease-in-out infinite}
+@keyframes tfloat{0%,100%{transform:translateY(-10px) rotateZ(-2deg)}50%{transform:translateY(12px) rotateZ(2deg)}}
+#tube{position:absolute;left:0;top:0;transform-style:preserve-3d;transform:scale(var(--s)) rotateZ(-8deg)}
+.layer{position:absolute;width:156px;height:250px;left:-78px;top:-150px;clip-path:polygon(0 0,100% 0,100% 6%,97% 8%,87% 90%,73% 100%,27% 100%,13% 90%,3% 8%,0 6%);background:linear-gradient(90deg,#E04F35,#FF7650 50%,#D94830)}
+.layer.edge{background:var(--ink)}
+.layer.front,.layer.back{background:linear-gradient(180deg,#FFD866 0%,#FFB257 50%,#FF7A59 100%);overflow:hidden}
+.crimp{position:absolute;left:0;right:0;top:0;height:7%;background:repeating-linear-gradient(90deg,#fff 0 3px,#FFE9B0 3px 6px);border-bottom:2px solid var(--ink)}
+.tf{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;padding-top:34px;text-align:center}
+.tf .tbrand{font-family:'Unbounded',sans-serif;font-weight:800;font-size:44px;letter-spacing:-.06em;line-height:1}
+.tf .tsun{width:34px;height:34px;border-radius:50%;background:#fff;border:2px solid var(--ink);margin:12px 0 10px;box-shadow:0 0 0 5px rgba(255,255,255,.4)}
+.tf .tname{font-family:'Unbounded',sans-serif;font-size:10px;font-weight:700;letter-spacing:.06em}
+.tf .tspf{margin-top:10px;font-family:'Unbounded',sans-serif;font-weight:800;font-size:22px;line-height:1;background:var(--ink);color:var(--sun);padding:6px 10px;border-radius:8px}
+.tf .tspf small{display:block;font-size:9px;color:#fff;letter-spacing:.1em;margin-top:3px}
+.tf .tsm{margin-top:12px;font-size:8.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+.tb{position:absolute;inset:0;padding:38px 26px 0;font-size:7.5px;font-weight:700;line-height:1.5;text-align:center}
+.tb b{display:block;font-family:'Unbounded',sans-serif;font-size:11px;margin-bottom:6px}
+.tshine{position:absolute;top:0;bottom:0;left:24%;width:16%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.65),transparent);transform:translateX(var(--sx,0px)) skewX(-6deg)}
+#cap{position:absolute;left:0;top:0;transform-style:preserve-3d}
+.cface{position:absolute;left:0;-webkit-backface-visibility:hidden;backface-visibility:hidden;background:linear-gradient(180deg,#3A3766,#1D1B3A);overflow:hidden}
+.cface::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.08) 0 2px,transparent 2px 6px)}
+.cface>i{position:absolute;inset:0;background:#000;opacity:0;z-index:1}
+.bub{position:absolute;left:0;top:0;width:var(--z1,40px);height:var(--z1,40px);border-radius:50%;border:2px solid var(--ink);background:radial-gradient(circle at 32% 30%,#fff 0 18%,var(--c,#A9D6FF) 20%);transform:translate3d(var(--x),var(--y),var(--z)) scale(var(--s));animation:bob 6s ease-in-out infinite;animation-delay:var(--dl,0s)}
+@keyframes bob{50%{translate:0 -16px}}
+.stk{position:absolute;left:0;top:0;font-family:'Unbounded',sans-serif;font-weight:700;font-size:12px;padding:9px 13px;border:var(--b);border-radius:12px;box-shadow:var(--sh-s);white-space:nowrap;transform:translate3d(var(--x),var(--y),90px) rotate(var(--rt));animation:bob 5s ease-in-out infinite;animation-delay:var(--dl,0s)}
+.stk.k1{--x:-170px;--y:-150px;--rt:-8deg;background:var(--mint)}
+.stk.k2{--x:58px;--y:40px;--rt:6deg;background:var(--white);--dl:-2s}
+.stk.k3{--x:-150px;--y:110px;--rt:-4deg;background:var(--lilac);--dl:-3.4s}
+@media(min-width:960px){.stk{font-size:13px}.stk.k1{--x:-240px;--y:-190px}.stk.k2{--x:100px;--y:60px}.stk.k3{--x:-230px;--y:150px}}
+.tshadow{position:absolute;left:50%;bottom:24px;width:180px;height:24px;margin-left:-90px;border-radius:50%;background:rgba(29,27,58,.22);filter:blur(4px);animation:tsh 5s ease-in-out infinite}
+@media(min-width:960px){.tshadow{bottom:60px}}
+@keyframes tsh{50%{transform:scale(.8);opacity:.6}}
+
+/* ticker */
+.ticker{background:var(--ink);color:var(--sun);border-block:2px solid var(--ink);overflow:hidden;padding:16px 0;transform:rotate(-1.4deg);margin:10px -10px 0;position:relative;z-index:2}
+.tk{display:flex;width:max-content;animation:mq 26s linear infinite}
+.tk span{display:inline-flex;align-items:center;gap:24px;padding-right:24px;font-family:'Unbounded',sans-serif;font-weight:700;font-size:18px;text-transform:uppercase;white-space:nowrap}
+.tk span::after{content:"";width:18px;height:18px;border-radius:50%;background:var(--sun);box-shadow:0 0 0 4px rgba(255,200,61,.3)}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* reveal */
+.js .reveal{opacity:0;transform:translateY(36px) scale(.98);transition:opacity .7s var(--ease),transform .8s var(--bounce);transition-delay:var(--d,0s)}
+.js .reveal.in{opacity:1;transform:none}
+
+/* cards */
+.grid3{display:grid;gap:18px}
+@media(min-width:780px){.grid3{grid-template-columns:repeat(3,1fr);gap:22px}}
+.card{position:relative;border:var(--b);border-radius:var(--r);background:var(--white);box-shadow:var(--sh);padding:28px 26px;transition:transform .25s var(--ease),box-shadow .25s var(--ease)}
+.card:hover{transform:translate(-3px,-3px) rotate(-.6deg);box-shadow:8px 8px 0 var(--ink)}
+.card p{color:var(--muted);font-weight:500;margin-top:10px}
+.ico{width:62px;height:62px;border-radius:18px;border:var(--b);display:grid;place-items:center;margin-bottom:22px;box-shadow:var(--sh-s)}
+.ico svg{width:30px;height:30px}
+.p1 .ico{background:var(--lilac)}.p2 .ico{background:var(--sky)}.p3 .ico{background:var(--pink)}
+.cross{position:absolute;top:20px;right:20px;font-family:'Unbounded',sans-serif;font-size:11px;font-weight:700;padding:5px 10px;border:var(--b);border-radius:999px;background:#FFE1DA;color:var(--coral);transform:rotate(6deg)}
+.fix{margin-top:44px;display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;text-align:center}
+.fix p{font-family:'Unbounded',sans-serif;font-weight:700;font-size:clamp(20px,4vw,28px);letter-spacing:-.02em}
+.arrow-d{width:46px;height:46px;border-radius:50%;border:var(--b);background:var(--sun);display:grid;place-items:center;animation:bob 2s ease-in-out infinite;box-shadow:var(--sh-s)}
+
+/* inside */
+.inside{background:var(--ink);color:#fff;border-radius:36px;margin:0 12px}
+@media(min-width:960px){.inside{margin:0 28px;border-radius:48px}}
+.inside .label{color:var(--ink)}
+.inside .sec-head p{color:rgba(255,255,255,.7)}
+.igrid{display:grid;gap:16px}
+@media(min-width:700px){.igrid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1060px){.igrid{grid-template-columns:repeat(4,1fr)}}
+.icard{border:2px solid #fff;border-radius:var(--r);padding:26px 24px;color:var(--ink);box-shadow:5px 5px 0 rgba(255,255,255,.95);transition:transform .25s var(--ease)}
+.icard:hover{transform:translate(-3px,-3px) rotate(.6deg)}
+.icard:nth-child(1){background:var(--sun)}.icard:nth-child(2){background:var(--pink)}.icard:nth-child(3){background:var(--mint)}.icard:nth-child(4){background:var(--sky)}
+.icard .big{font-family:'Unbounded',sans-serif;font-weight:800;font-size:40px;letter-spacing:-.05em;line-height:1}
+.icard .big small{font-size:16px;letter-spacing:0;margin-left:4px}
+.icard h3{margin:14px 0 8px;font-size:18px}
+.icard p{font-weight:500;font-size:15px;opacity:.85}
+
+/* sun-o-meter */
+.uv{display:grid;border:var(--b);border-radius:28px;overflow:hidden;box-shadow:8px 8px 0 var(--ink);background:var(--white)}
+@media(min-width:900px){.uv{grid-template-columns:1.3fr 1fr}}
+.sky{position:relative;height:300px;background:linear-gradient(180deg,var(--s1,#5AA9FF),var(--s2,#CDE8FF));overflow:hidden;border-bottom:var(--b);transition:background .2s}
+@media(min-width:900px){.sky{height:auto;min-height:380px;border-bottom:0;border-right:var(--b)}}
+.arc{position:absolute;left:6%;right:6%;top:14%;height:150%;border:2px dashed rgba(29,27,58,.35);border-radius:50%}
+.sunball{position:absolute;width:62px;height:62px;margin:-31px 0 0 -31px;border-radius:50%;border:2.5px solid var(--ink);background:radial-gradient(circle at 35% 32%,#FFF6CC,#FFD34D 50%,#FFA12E);box-shadow:0 0 0 10px rgba(255,211,77,.35),0 0 0 22px rgba(255,211,77,.15);left:var(--sxp,50%);top:var(--syp,20%);transition:box-shadow .3s}
+.hills{position:absolute;left:-5%;right:-5%;bottom:-30px;height:120px;background:radial-gradient(ellipse 40% 60% at 20% 100%,#7FD6A4 98%,transparent 100%),radial-gradient(ellipse 50% 70% at 75% 100%,#5DBE8A 98%,transparent 100%);}
+.hills::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 40% 60% at 20% 100%,transparent 97%,var(--ink) 97.5%,transparent 99%),radial-gradient(ellipse 50% 70% at 75% 100%,transparent 97%,var(--ink) 97.5%,transparent 99%)}
+.uvread{position:absolute;left:18px;top:18px;background:var(--white);border:var(--b);border-radius:18px;padding:10px 16px;box-shadow:var(--sh-s);text-align:center;min-width:96px}
+.uvread b{display:block;font-family:'Unbounded',sans-serif;font-size:40px;font-weight:800;line-height:1}
+.uvread small{font-size:10.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+.uvctl{padding:28px 24px 30px;display:flex;flex-direction:column;gap:14px;justify-content:center}
+.uvctl label{display:flex;justify-content:space-between;align-items:baseline;font-weight:700}
+.uvctl label b{font-family:'Unbounded',sans-serif;font-size:22px}
+input[type=range].slide{-webkit-appearance:none;appearance:none;width:100%;height:16px;border-radius:999px;border:var(--b);background:linear-gradient(90deg,#BDF0D2,#FFE08A 30%,#FF9A6B 50%,#C38BFF 55%,#FF9A6B 65%,#FFE08A 80%,#BDF0D2);cursor:pointer}
+input[type=range].slide::-webkit-slider-thumb{-webkit-appearance:none;width:34px;height:34px;border-radius:50%;background:var(--white);border:2.5px solid var(--ink);box-shadow:var(--sh-s)}
+input[type=range].slide::-moz-range-thumb{width:30px;height:30px;border-radius:50%;background:var(--white);border:2.5px solid var(--ink)}
+.ticks{display:flex;justify-content:space-between;font-size:11.5px;font-weight:700;color:var(--muted)}
+.lvl{align-self:flex-start;font-family:'Unbounded',sans-serif;font-weight:700;font-size:15px;padding:8px 14px;border:var(--b);border-radius:12px;box-shadow:var(--sh-s);background:var(--lc,#C38BFF);transition:background .3s}
+.uvctl p{font-weight:600;color:var(--muted);min-height:3.2em}
+
+/* how */
+.steps{display:grid;gap:18px}
+@media(min-width:780px){.steps{grid-template-columns:repeat(3,1fr);gap:22px}}
+.step{position:relative;border:var(--b);border-radius:var(--r);padding:28px 26px;box-shadow:var(--sh);overflow:hidden}
+.step:nth-child(1){background:var(--sun2)}.step:nth-child(2){background:#FFE1DA}.step:nth-child(3){background:#DDF1FF}
+.sn{font-family:'Unbounded',sans-serif;font-weight:800;font-size:64px;line-height:.9;color:var(--white);-webkit-text-stroke:2px var(--ink);margin-bottom:16px}
+.step p{color:var(--muted);font-weight:500;margin-top:8px}
+.fingers{position:absolute;right:22px;top:24px;display:flex;gap:6px}
+.fingers i{width:18px;height:58px;border-radius:9px 9px 4px 4px;border:2px solid var(--ink);background:#F4C7A6;position:relative;overflow:hidden}
+.fingers i::after{content:"";position:absolute;left:0;right:0;top:0;height:0;background:#fff;border-bottom:2px solid var(--ink);transition:height 1.2s var(--ease) .4s}
+.step.in .fingers i::after{height:82%}
+.fingers i:nth-child(2){height:64px}
+.clock{position:absolute;right:22px;top:24px;width:58px;height:58px;border-radius:50%;border:var(--b);background:var(--white)}
+.clock::before,.clock::after{content:"";position:absolute;left:50%;bottom:50%;width:3px;margin-left:-1.5px;background:var(--ink);border-radius:2px;transform-origin:bottom}
+.clock::before{height:18px;animation:spin 4s linear infinite}
+.clock::after{height:12px;transform:rotate(90deg)}
+.again{position:absolute;right:22px;top:24px;width:58px;height:58px;border-radius:50%;border:var(--b);background:var(--white);display:grid;place-items:center;font-family:'Unbounded',sans-serif;font-weight:800;font-size:20px}
+.again::after{content:"";position:absolute;inset:6px;border-radius:50%;border:3px solid transparent;border-top-color:var(--coral);border-right-color:var(--coral);animation:spin 1.8s linear infinite}
+
+/* reviews */
+.rv{display:grid;gap:22px}
+@media(min-width:900px){.rv{grid-template-columns:repeat(3,1fr)}}
+.rc{border:var(--b);border-radius:var(--r);padding:26px 24px;box-shadow:var(--sh);display:flex;flex-direction:column;gap:14px;background:var(--white)}
+.rc:nth-child(1){transform:rotate(-1.2deg)}.rc:nth-child(2){transform:rotate(1deg);background:#FFFBEF}.rc:nth-child(3){transform:rotate(-.6deg)}
+.rc.in:hover{transform:rotate(0) translate(-3px,-3px);box-shadow:8px 8px 0 var(--ink)}
+.rc .stars{--p:100%}
+.rc blockquote{font-weight:600;font-size:17px;line-height:1.5;flex:1}
+.who{display:flex;align-items:center;gap:12px;border-top:2px dashed rgba(29,27,58,.2);padding-top:14px}
+.av{width:44px;height:44px;border-radius:14px;border:var(--b);display:grid;place-items:center;font-family:'Unbounded',sans-serif;font-weight:700;font-size:14px}
+.who b{display:block;font-size:15px}.who small{color:var(--muted);font-weight:600;font-size:12.5px}
+.vb{margin-left:auto;font-size:10.5px;font-weight:800;padding:4px 8px;border:1.5px solid var(--ink);border-radius:8px;background:var(--mint);white-space:nowrap}
+.rsum{display:inline-flex;align-items:center;gap:14px;flex-wrap:wrap;padding:14px 20px;border:var(--b);border-radius:18px;background:var(--white);box-shadow:var(--sh-s);margin-bottom:36px}
+.rsum b{font-family:'Unbounded',sans-serif;font-size:34px;font-weight:800;line-height:1}
+
+/* compare */
+.cmp{max-width:920px;margin:0 auto;border:var(--b);border-radius:24px;overflow:hidden;box-shadow:8px 8px 0 var(--ink);background:var(--white)}
+.cmp table{width:100%;border-collapse:collapse;font-size:14px}
+.cmp th,.cmp td{padding:15px 12px;text-align:left;border-bottom:2px solid var(--ink)}
+.cmp tr:last-child td{border-bottom:0}
+.cmp thead th{font-family:'Unbounded',sans-serif;font-size:12px;font-weight:700;background:#FFF3D6}
+.cmp thead th.us{background:var(--sun);font-size:16px}
+.cmp td.us{background:#FFF8E0;font-weight:800}
+.cmp td{font-weight:500;color:var(--muted)}
+.cmp td:first-child{font-weight:700;color:var(--ink);width:36%}
+.cmp td.us{color:var(--ink)}
+.cmp th+th,.cmp td+td{border-left:2px solid var(--ink)}
+.y,.n{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:8px;border:2px solid var(--ink);font-weight:800;font-size:13px;margin-right:8px;vertical-align:middle}
+.y{background:var(--mint)}.n{background:#FFE1DA;color:var(--coral)}
+.cmp.in .y{animation:jelly .6s var(--bounce) backwards;animation-delay:calc(var(--i) * .1s + .2s)}
+@keyframes jelly{from{transform:scale(0) rotate(-30deg)}}
+@media(min-width:760px){.cmp th,.cmp td{padding:18px 24px;font-size:15px}}
+
+/* faq */
+.faq{max-width:820px;margin:0 auto;display:grid;gap:14px}
+.qa{border:var(--b);border-radius:18px;background:var(--white);box-shadow:var(--sh-s);transition:background .3s}
+.qa.open{background:#FFF8E0}
+.qa button{width:100%;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 20px;background:none;border:0;text-align:left;font-weight:800;font-size:16.5px;cursor:pointer;line-height:1.35}
+.pl{flex:none;width:34px;height:34px;border-radius:10px;border:var(--b);background:var(--sun);position:relative;transition:transform .45s var(--bounce),background .3s}
+.pl::before,.pl::after{content:"";position:absolute;left:50%;top:50%;width:12px;height:2.5px;margin:-1.25px 0 0 -6px;background:var(--ink);border-radius:2px}
+.pl::after{transform:rotate(90deg)}
+.qa.open .pl{transform:rotate(135deg);background:var(--coral)}
+.ans{display:grid;grid-template-rows:0fr;transition:grid-template-rows .4s var(--ease)}
+.qa.open .ans{grid-template-rows:1fr}
+.ans>div{overflow:hidden}
+.ans p{padding:0 20px 20px;color:var(--muted);font-weight:500}
+
+/* final */
+.final-card{position:relative;isolation:isolate;overflow:hidden;border:var(--b);border-radius:36px;background:var(--sun);box-shadow:10px 10px 0 var(--ink);padding:60px 22px 48px;text-align:center}
+.final-card::before{content:"";position:absolute;left:50%;top:50%;width:1400px;height:1400px;margin:-700px 0 0 -700px;z-index:-1;background:repeating-conic-gradient(rgba(255,255,255,.35) 0 8deg,transparent 8deg 20deg);animation:spin 60s linear infinite}
+.final-card h2{font-size:clamp(34px,8vw,68px)}
+.offer{display:inline-block;margin:20px 0 6px;font-family:'Unbounded',sans-serif;font-weight:700;font-size:clamp(15px,3.4vw,19px);background:var(--white);border:var(--b);border-radius:14px;padding:12px 18px;box-shadow:var(--sh-s);transform:rotate(-1.5deg)}
+.code{display:inline-flex;align-items:center;gap:10px;margin:18px 0 22px;padding:10px 18px;border:2px dashed var(--ink);border-radius:12px;background:rgba(255,255,255,.55);font-family:'Unbounded',sans-serif;font-weight:800;letter-spacing:.1em;cursor:pointer}
+.code small{font-family:'Plus Jakarta Sans',sans-serif;letter-spacing:0;font-weight:700;color:var(--muted)}
+.fprice{display:flex;justify-content:center;align-items:baseline;gap:12px;margin-bottom:24px}
+.final-card .btn{min-width:min(300px,100%)}
+.patch{margin-top:22px;font-size:13px;font-weight:700}
+
+/* footer */
+.ftr{background:var(--ink);color:#fff;padding:64px 0 120px;margin-top:20px;font-size:14.5px}
+@media(min-width:960px){.ftr{padding-bottom:40px}}
+.ftr .logo .dot::after{background:repeating-conic-gradient(var(--sun) 0 6deg,transparent 6deg 45deg)}
+.fgrid{display:grid;gap:32px}
+@media(min-width:780px){.fgrid{grid-template-columns:1.4fr 1fr 1fr 1.3fr}}
+.ftr h4{font-family:'Unbounded',sans-serif;font-size:13px;color:var(--sun);margin-bottom:14px}
+.ftr ul{list-style:none;display:grid;gap:9px}
+.ftr a{text-decoration:none;color:rgba(255,255,255,.75)}.ftr a:hover{color:var(--sun)}
+.ftr p,.ftr li{color:rgba(255,255,255,.75)}
+.fbot{margin-top:44px;padding-top:22px;border-top:1px solid rgba(255,255,255,.15);display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;font-size:12.5px;color:rgba(255,255,255,.6)}
+
+/* sticky + sheet */
+.sticky{position:fixed;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:70;display:flex;align-items:center;gap:12px;padding:10px 10px 10px 14px;background:var(--white);border:var(--b);border-radius:20px;box-shadow:var(--sh);transform:translateY(160%);transition:transform .5s var(--bounce)}
+.sticky.show{transform:none}
+.sticky .sp{line-height:1.1}
+.sticky .sp b{font-family:'Unbounded',sans-serif;font-size:20px;font-weight:800}
+.sticky .sp s{color:var(--muted);font-size:12.5px;margin-left:4px;font-weight:600}
+.sticky .sp small{display:block;font-size:11.5px;color:var(--muted);font-weight:700}
+.sticky .btn{flex:1;height:50px;padding:0 14px;font-size:14px;box-shadow:var(--sh-s)}
+@media(min-width:960px){.sticky{display:none}}
+.mtube{width:24px;height:46px;flex:none;position:relative}
+.mtube::before{content:"";position:absolute;inset:0 0 10px;background:linear-gradient(180deg,#FFD866,#FF7A59);border:2px solid var(--ink);clip-path:polygon(0 0,100% 0,85% 100%,15% 100%);border-radius:2px}
+.mtube::after{content:"";position:absolute;left:6px;right:6px;bottom:0;height:11px;background:var(--ink);border-radius:2px}
+.backdrop{position:fixed;inset:0;background:rgba(29,27,58,.45);opacity:0;pointer-events:none;transition:opacity .3s;z-index:90}
+.backdrop.open{opacity:1;pointer-events:auto}
+.sheet{position:fixed;z-index:95;left:0;right:0;bottom:0;max-width:480px;margin:0 auto;background:var(--bg);border:var(--b);border-bottom:0;border-radius:28px 28px 0 0;padding:14px 20px calc(24px + env(safe-area-inset-bottom));transform:translateY(105%);transition:transform .5s var(--bounce)}
+@media(min-width:760px){.sheet{bottom:50%;border-bottom:var(--b);border-radius:28px;box-shadow:10px 10px 0 var(--ink);transform:translateY(60%) scale(.9);opacity:0;pointer-events:none;transition:transform .45s var(--bounce),opacity .25s}.sheet.open{transform:translateY(50%);opacity:1;pointer-events:auto}}
+.sheet.open{transform:none}
+@media(min-width:760px){.sheet.open{transform:translateY(50%)}}
+.handle{width:44px;height:5px;border-radius:5px;background:var(--ink);opacity:.2;margin:0 auto 16px}
+.sh{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px}
+.sh h3{font-size:22px}
+.x{width:38px;height:38px;border-radius:12px;border:var(--b);background:var(--white);cursor:pointer;font-size:18px;font-weight:800}
+.item{display:flex;align-items:center;gap:14px;padding:14px;border:var(--b);border-radius:18px;background:var(--white)}
+.item b{display:block;font-size:14.5px}.item small{color:var(--muted);font-weight:600;font-size:12.5px}
+.qty{margin-left:auto;display:flex;align-items:center;border:var(--b);border-radius:12px;overflow:hidden}
+.qty button{width:32px;height:34px;border:0;background:var(--sun);cursor:pointer;font-weight:800;font-size:16px}
+.qty span{min-width:26px;text-align:center;font-weight:800}
+.sum{display:flex;justify-content:space-between;align-items:baseline;margin:18px 4px 6px;font-weight:800}
+.sum span:last-child{font-family:'Unbounded',sans-serif;font-size:24px}
+.ship{font-size:13px;font-weight:700;color:#1E8A5A;margin:0 4px 18px}
+.sheet .btn{width:100%}
+.demo{text-align:center;margin-top:14px}
+.toast{position:fixed;left:50%;bottom:100px;z-index:120;transform:translate(-50%,20px);opacity:0;background:var(--ink);color:var(--sun);border:2px solid var(--ink);padding:12px 20px;border-radius:14px;font-weight:800;font-size:14px;transition:all .35s var(--bounce);pointer-events:none;white-space:nowrap}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+  .hero h1 .w,.fu{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<header class="hdr" id="hdr">
+  <div class="announce"><span class="lg">☀ Free shipping + 10% off your first order · Code SUNNY10</span><span class="sm">☀ Free shipping + 10% off · SUNNY10</span></div>
+  <div class="bar"><div class="wrap bar-in">
+    <a href="kiro-sun-gel.html#top" class="logo" aria-label="Kiro home"><span class="dot"></span>kiro</a>
+    <nav class="nav" aria-label="Main"><a href="kiro-sun-gel.html#inside">Inside</a><a href="kiro-sun-gel.html#uv">UV check</a><a href="kiro-sun-gel.html#reviews">Reviews</a><a href="kiro-sun-gel.html#faq">FAQ</a></nav>
+    <a href="kiro-sun-gel.html#buy" class="btn btn-coral hdr-buy" data-buy>Buy · ₹499</a>
+  </div></div>
+</header>
+
+<main id="top" style="overflow-x:clip">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-head">
+      <div class="label fu"><i></i>SPF 50 · PA++++ · Gel</div>
+      <h1><span class="w" style="animation-delay:.05s">Sunscreen</span> <span class="w" style="animation-delay:.15s">you'll</span> <span class="w" style="animation-delay:.25s"><span class="hl">actually</span></span> <span class="w" style="animation-delay:.35s">wear.</span></h1>
+    </div>
+
+    <div class="tstage" id="tstage" aria-hidden="true">
+      <div class="tshadow"></div>
+      <div class="tscene" id="tscene">
+        <div class="rays"></div>
+        <div class="sun"></div>
+        <span class="bub" style="--x:-150px;--y:-60px;--z:40px;--z1:42px;--c:#A9D6FF"></span>
+        <span class="bub" style="--x:110px;--y:-140px;--z:-40px;--z1:30px;--c:#BDF0D2;--dl:-2s"></span>
+        <span class="bub" style="--x:120px;--y:120px;--z:110px;--z1:26px;--c:#FFC2B4;--dl:-3s"></span>
+        <span class="bub" style="--x:-110px;--y:150px;--z:-60px;--z1:22px;--c:#D9CCFF;--dl:-1s"></span>
+        <div class="tfloat">
+          <div id="tube"><div id="cap"></div></div>
+        </div>
+        <span class="stk k1">No white cast!</span>
+        <span class="stk k2">Water-light ✦</span>
+        <span class="stk k3">Makeup-friendly</span>
+      </div>
+    </div>
+
+    <div class="hero-body">
+      <p class="sub fu" style="animation-delay:.45s">A water-light gel that melts in, leaves no white cast and feels like nothing at all — even on humid 40° days. Helps protect skin from UVA &amp; UVB rays, every single day.</p>
+      <div class="rating fu" style="animation-delay:.52s"><span class="stars">★★★★★</span><strong>4.5★</strong> from 2,300+ reviews</div>
+      <div class="price fu" style="animation-delay:.6s"><span class="now">₹499</span><span class="mrp">MRP ₹699</span><span class="save">SAVE 29%</span><span class="tax">50 g · Inclusive of all taxes</span></div>
+      <div class="cta-row fu" style="animation-delay:.68s" id="heroCta">
+        <a href="kiro-sun-gel.html#buy" class="btn btn-coral" data-buy>Buy Now <span class="arr">→</span></a>
+        <a href="kiro-sun-gel.html#uv" class="btn btn-white">Check UV ☀</a>
+      </div>
+      <div class="trust fu" style="animation-delay:.76s"><span>✓ Dermatologist tested</span><span>✓ Fragrance free</span><span>✓ Cruelty free</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="ticker" aria-hidden="true"><div class="tk">
+  <span>No white cast</span><span>SPF 50 PA++++</span><span>Water-light gel</span><span>Makeup-friendly</span><span>Zero greasy feel</span>
+  <span>No white cast</span><span>SPF 50 PA++++</span><span>Water-light gel</span><span>Makeup-friendly</span><span>Zero greasy feel</span>
+</div></div>
+
+<!-- problem -->
+<section>
+  <div class="wrap">
+    <div class="sec-head reveal"><div class="label"><i></i>Be honest</div><h2>The sunscreen struggle is <span class="hl c">real.</span></h2></div>
+    <div class="grid3">
+      <article class="card p1 reveal" style="--d:.05s"><span class="cross">Nope</span><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#1D1B3A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 20V10a6 6 0 0 1 12 0v10l-2-1.5-2 1.5-2-1.5-2 1.5-2-1.5z"/><circle cx="10" cy="10" r="1" fill="#1D1B3A"/><circle cx="14" cy="10" r="1" fill="#1D1B3A"/></svg></div><h3>Ghostly white cast</h3><p>That grey-white layer that shows up in every photo — especially on medium and deeper skin tones.</p></article>
+      <article class="card p2 reveal" style="--d:.15s"><span class="cross">Nope</span><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#1D1B3A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3c2 3 4 5 4 7.5a4 4 0 0 1-8 0C4 8 6 6 8 3z"/><path d="M16 9c1.5 2 3 3.5 3 5.3a3 3 0 0 1-6 0c0-1.8 1.5-3.3 3-5.3z"/></svg></div><h3>Greasy &amp; sticky</h3><p>Heavy creams that turn into a shiny, sweaty mess the moment you step into Indian humidity.</p></article>
+      <article class="card p3 reveal" style="--d:.25s"><span class="cross">Nope</span><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#1D1B3A" stroke-width="2" stroke-linecap="round"><circle cx="7" cy="8" r="2"/><circle cx="15" cy="7" r="1.5"/><circle cx="12" cy="13" r="2.5"/><circle cx="18" cy="15" r="1.5"/><circle cx="7" cy="17" r="1.5"/></svg></div><h3>Pills under makeup</h3><p>Rolls into little flakes as soon as foundation or compact goes on top. So you skip it. Again.</p></article>
+    </div>
+    <div class="fix reveal"><span class="arrow-d">↓</span><p>Kiro fixes all three. Pinky promise.</p></div>
+  </div>
+</section>
+
+<!-- inside -->
+<section id="inside" class="inside">
+  <div class="wrap">
+    <div class="sec-head reveal"><div class="label"><i></i>What's inside</div><h2>Small tube. <span class="hl">Big</span> formula.</h2><p>Modern UV filters plus skin-loving extras — so protection feels like skincare.</p></div>
+    <div class="igrid">
+      <article class="icard reveal" style="--d:.05s"><div class="big">SPF 50</div><h3>Broad-spectrum filters</h3><p>New-generation UV filters that help protect skin from UVA &amp; UVB rays when applied generously.</p></article>
+      <article class="icard reveal" style="--d:.12s"><div class="big">2<small>%</small></div><h3>Niacinamide</h3><p>Helps skin look more even-toned and less oily over time with daily use.</p></article>
+      <article class="icard reveal" style="--d:.19s"><div class="big">E+</div><h3>Vitamin E + Green Tea</h3><p>Antioxidant care that helps defend skin against everyday environmental stress.</p></article>
+      <article class="icard reveal" style="--d:.26s"><div class="big">HA</div><h3>Hyaluronic Acid</h3><p>Light, breathable hydration so skin feels comfortable — never tight or greasy.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- sun-o-meter -->
+<section id="uv">
+  <div class="wrap">
+    <div class="sec-head reveal"><div class="label"><i></i>Interactive</div><h2>Meet the <span class="hl s">Sun-o-meter</span></h2><p>Drag through the day and see why SPF is a daily habit, not a beach thing.</p></div>
+    <div class="uv reveal">
+      <div class="sky" id="sky">
+        <div class="arc"></div>
+        <div class="sunball" id="sunball"></div>
+        <div class="hills"></div>
+        <div class="uvread"><b id="uvNum">11</b><small>UV index</small></div>
+      </div>
+      <div class="uvctl">
+        <label for="uvRange">Time of day <b id="uvTime">1:00 PM</b></label>
+        <input type="range" class="slide" id="uvRange" min="6" max="19" step="0.25" value="13" aria-describedby="uvTip">
+        <div class="ticks"><span>6 AM</span><span>Noon</span><span>7 PM</span></div>
+        <span class="lvl" id="uvLvl">Extreme</span>
+        <p id="uvTip">Peak sun. Apply generously, reapply every 2 hours outdoors, and seek shade where you can.</p>
+        <span class="tiny">Illustrative curve for a clear summer day in India. Check your local UV forecast.</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- how -->
+<section id="how" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head reveal"><div class="label"><i></i>How to use</div><h2>Easy as <span class="hl m">1, 2, 3</span></h2></div>
+    <div class="steps">
+      <article class="step reveal" style="--d:.05s"><div class="fingers"><i></i><i></i></div><div class="sn">1</div><h3>Two-finger rule</h3><p>Squeeze two finger-lengths of gel for face and neck. Yes, really — that's the amount that counts.</p></article>
+      <article class="step reveal" style="--d:.15s"><div class="clock"></div><div class="sn">2</div><h3>15 mins before</h3><p>Apply as the last step of your morning routine, about 15 minutes before stepping out.</p></article>
+      <article class="step reveal" style="--d:.25s"><div class="again">↻</div><div class="sn">3</div><h3>Reapply</h3><p>Every 2–3 hours when outdoors, and after sweating, swimming or towel-drying.</p></article>
+    </div>
+    <p class="tiny reveal" style="margin-top:22px">Sunscreen is one part of sun care — also seek shade and wear a hat or sunglasses. Patch test before use. Results may vary.</p>
+  </div>
+</section>
+
+<!-- reviews -->
+<section id="reviews" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head reveal"><div class="label"><i></i>Reviews</div><h2>2,300+ people <span class="hl c">stopped skipping</span> SPF</h2></div>
+    <div class="rsum reveal"><b>4.5</b><span class="stars">★★★★★</span><span style="font-weight:700;color:var(--muted)">2,316 verified reviews</span></div>
+    <div class="rv">
+      <article class="rc reveal" style="--d:.05s"><span class="stars">★★★★★</span><blockquote>Zero white cast on my dusky skin. It looks like I'm wearing nothing — I've finally stopped skipping sunscreen.</blockquote><div class="who"><span class="av" style="background:var(--pink)">KP</span><div><b>Kavya P.</b><small>Chennai</small></div><span class="vb">✓ Verified</span></div></article>
+      <article class="rc reveal" style="--d:.15s"><span class="stars">★★★★★</span><blockquote>I ride a bike to work in Ahmedabad heat. It doesn't feel greasy or sting my eyes when I sweat. Big win.</blockquote><div class="who"><span class="av" style="background:var(--sky)">HS</span><div><b>Harsh S.</b><small>Ahmedabad</small></div><span class="vb">✓ Verified</span></div></article>
+      <article class="rc reveal" style="--d:.25s"><span class="stars" style="--p:80%">★★★★★</span><blockquote>Sits so well under my foundation, no pilling at all. Would love a bigger tube, honestly.</blockquote><div class="who"><span class="av" style="background:var(--mint)">NB</span><div><b>Nikita B.</b><small>Kolkata</small></div><span class="vb">✓ Verified</span></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- compare -->
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head center reveal" style="text-align:center"><div class="label"><i></i>Side by side</div><h2>Kiro vs <span class="hl s">the rest</span></h2></div>
+    <div class="cmp reveal">
+      <table>
+        <thead><tr><th>What matters</th><th class="us">Kiro</th><th>Regular sunscreens</th></tr></thead>
+        <tbody>
+          <tr><td>Protection</td><td class="us">SPF 50 · PA++++</td><td>Often SPF 30 · PA++</td></tr>
+          <tr><td>White cast</td><td class="us"><span class="y" style="--i:1">✓</span>None</td><td><span class="n">✕</span>Common</td></tr>
+          <tr><td>Finish</td><td class="us">Water-light gel</td><td>Thick, can feel greasy</td></tr>
+          <tr><td>Under makeup</td><td class="us"><span class="y" style="--i:2">✓</span>No pilling</td><td><span class="n">✕</span>Often pills</td></tr>
+          <tr><td>Fragrance free</td><td class="us"><span class="y" style="--i:3">✓</span>Yes</td><td>Varies</td></tr>
+          <tr><td>Price per gram</td><td class="us">₹10 / g</td><td>₹12–25 / g</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="tiny" style="text-align:center;margin-top:16px">Compared with typical sunscreens in the same category. For illustration.</p>
+  </div>
+</section>
+
+<!-- faq -->
+<section id="faq" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head center reveal" style="text-align:center"><div class="label"><i></i>FAQ</div><h2>Got <span class="hl">questions?</span></h2></div>
+    <div class="faq reveal">
+      <div class="qa"><button aria-expanded="false">Is it okay for oily or acne-prone skin?<span class="pl"></span></button><div class="ans"><div><p>Kiro is a lightweight, oil-free gel designed to feel comfortable on oily and combination skin. Everyone's skin is different, so patch test before first use.</p></div></div></div>
+      <div class="qa"><button aria-expanded="false">Do I need sunscreen indoors?<span class="pl"></span></button><div class="ans"><div><p>If you sit near windows or step out during the day, daily sunscreen is a good habit. UVA rays can pass through glass.</p></div></div></div>
+      <div class="qa"><button aria-expanded="false">How do I reapply over makeup?<span class="pl"></span></button><div class="ans"><div><p>Gently pat a thin layer over makeup with your fingertips or a damp sponge. Because it's a gel, it layers without pilling or disturbing your base.</p></div></div></div>
+      <div class="qa"><button aria-expanded="false">Can I use it during pregnancy?<span class="pl"></span></button><div class="ans"><div><p>Please consult your doctor before adding any new skincare product during pregnancy or while breastfeeding.</p></div></div></div>
+      <div class="qa"><button aria-expanded="false">What's the return policy?<span class="pl"></span></button><div class="ans"><div><p>Unopened products can be returned within 7 days of delivery. If it doesn't suit your skin, email hi@kiroskin.in within 15 days of your first order and we'll help with an exchange or refund.</p></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- final -->
+<section id="buy" style="padding-top:30px">
+  <div class="wrap">
+    <div class="final-card reveal">
+      <div class="label" style="margin-bottom:18px"><i></i>First-order deal</div>
+      <h2>Your daily SPF, sorted. ☀</h2>
+      <div class="offer">Free shipping + 10% off on your first order</div><br>
+      <button class="code" id="code" type="button">SUNNY10 <small>tap to copy</small></button>
+      <div class="fprice"><span class="now">₹499</span><span class="mrp">₹699</span></div>
+      <a href="kiro-sun-gel.html#buy" class="btn btn-coral" data-buy>Buy Now <span class="arr">→</span></a>
+      <p class="patch">Patch test before use. Results may vary.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="ftr">
+  <div class="wrap">
+    <div class="fgrid">
+      <div><a href="kiro-sun-gel.html#top" class="logo" style="color:#fff"><span class="dot"></span>kiro</a><p style="margin-top:14px;max-width:300px">Everyday sun care that's fun to wear. Made in India, for Indian summers (which is all of them).</p></div>
+      <div><h4>Shop</h4><ul><li><a href="kiro-sun-gel.html#top">Daily Sun Gel</a></li><li><a href="kiro-sun-gel.html#inside">What's inside</a></li><li><a href="kiro-sun-gel.html#reviews">Reviews</a></li></ul></div>
+      <div><h4>Help</h4><ul><li><a href="kiro-sun-gel.html#faq">FAQ</a></li><li><a href="kiro-sun-gel.html#faq">Shipping &amp; returns</a></li><li><a href="kiro-sun-gel.html#how">How to use</a></li></ul></div>
+      <div><h4>Say hi</h4><ul><li><a href="mailto:hi@kiroskin.in">hi@kiroskin.in</a></li><li>+91 98765 11223 (Mon–Sat, 10–7)</li><li>Kiro Skin, 3rd Floor, Baner Road, Pune 411045</li></ul></div>
+    </div>
+    <div class="fbot"><span>© 2026 Kiro. A fictional brand created for portfolio purposes.</span><span>For external use only · Patch test before use · Results may vary</span></div>
+  </div>
+</footer>
+
+<div class="sticky" id="sticky"><span class="mtube"></span><div class="sp"><b>₹499</b><s>₹699</s><small>4.5★ · Free shipping</small></div><a href="kiro-sun-gel.html#buy" class="btn btn-coral" data-buy>Buy Now</a></div>
+
+<div class="backdrop" id="backdrop"></div>
+<aside class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle" aria-hidden="true">
+  <div class="handle"></div>
+  <div class="sh"><h3 id="sheetTitle">In your bag ☀</h3><button class="x" id="sheetX" aria-label="Close">×</button></div>
+  <div class="item"><span class="mtube"></span><div><b>Daily Sun Gel SPF 50</b><small>50 g · ₹499</small></div><div class="qty"><button id="qm" aria-label="Decrease">−</button><span id="qv">1</span><button id="qp" aria-label="Increase">+</button></div></div>
+  <div class="sum"><span>Subtotal</span><span id="tot">₹499</span></div>
+  <p class="ship">✓ Free shipping · Use SUNNY10 for 10% off your first order</p>
+  <button class="btn btn-coral" id="checkout">Checkout</button>
+  <p class="tiny demo">Portfolio demo — checkout is disabled.</p>
+</aside>
+<div class="toast" id="toast"></div>
+
+<script>
+(()=>{
+const d=document;d.documentElement.classList.add('js');
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const $=s=>d.querySelector(s),$$=s=>d.querySelectorAll(s);
+
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.14,rootMargin:'0px 0px -40px 0px'});
+$$('.reveal').forEach(el=>io.observe(el));
+const hdr=$('#hdr');addEventListener('scroll',()=>hdr.classList.toggle('scrolled',scrollY>20),{passive:true});
+
+/* ===== 3D tube: extruded layers + cylinder cap ===== */
+const tube=$('#tube'),cap=$('#cap'),scene=$('#tscene'),stage=$('#tstage');
+const L=12,D=26;
+const FRONT='<div class="crimp"></div><div class="tf"><div class="tbrand">kiro</div><div class="tsun"></div><div class="tname">DAILY SUN GEL</div><div class="tspf">SPF 50<small>PA++++</small></div><div class="tsm">No white cast · 50 g</div></div><div class="tshine"></div>';
+const BACK='<div class="crimp"></div><div class="tb"><b>kiro</b>Water-light gel sunscreen with broad-spectrum UV filters, niacinamide, vitamin E and green tea.<br><br>Apply generously 15 min before sun exposure. Reapply every 2–3 hours.<br><br>Fragrance free · Dermatologist tested<br>Patch test before use.</div>';
+for(let k=0;k<L;k++){const z=-D/2+D*k/(L-1),el=d.createElement('div');el.className='layer'+(k===L-1?' front':k===0?' back':(k===1||k===L-2)?' edge':'');el.style.transform=k===0?`translateZ(${z}px) rotateY(180deg)`:`translateZ(${z}px)`;if(k===L-1)el.innerHTML=FRONT;if(k===0)el.innerHTML=BACK;tube.insertBefore(el,cap)}
+const CN=24,cr=30,ch=40,cy0=96,cfaces=[];const cw=2*Math.PI*cr/CN+1.2;
+for(let i=0;i<CN;i++){const a=i*360/CN,f=d.createElement('div');f.className='cface';f.style.cssText=`width:${cw}px;height:${ch}px;margin-left:${-cw/2}px;top:${cy0}px;transform:rotateY(${a}deg) translateZ(${cr}px)`;const s=d.createElement('i');f.appendChild(s);cap.appendChild(f);cfaces.push({s,a})}
+let tx=-6,ty=0,cx=-6,cyy=0,last=-1e5,vis=true,raf;
+addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;tx=-6+(e.clientY/innerHeight-.5)*-14;ty=(e.clientX/innerWidth-.5)*60;last=performance.now()},{passive:true});
+const shadeCap=r=>{for(const f of cfaces){const c=Math.cos((f.a+r+30)*Math.PI/180);f.s.style.opacity=(.55-.55*Math.max(0,c)).toFixed(3)}};
+function frame(t){if(!vis)return;if(t-last>2500){tx=-6+Math.sin(t/2100)*4;ty=Math.sin(t/1500)*34}cx+=(tx-cx)*.06;cyy+=(ty-cyy)*.06;scene.style.setProperty('--rx',cx.toFixed(2)+'deg');scene.style.setProperty('--ry',cyy.toFixed(2)+'deg');scene.style.setProperty('--sx',(-cyy*1.4).toFixed(1)+'px');shadeCap(cyy);raf=requestAnimationFrame(frame)}
+if(reduce)shadeCap(0);else new IntersectionObserver(([e])=>{vis=e.isIntersecting;cancelAnimationFrame(raf);if(vis)raf=requestAnimationFrame(frame)}).observe(stage);
+
+/* ===== Sun-o-meter ===== */
+const rng=$('#uvRange'),sky=$('#sky'),ball=$('#sunball');
+const skyStops=[[6,'#FFB79A','#FFE7C9'],[9,'#8EC8FF','#E3F2FF'],[13,'#4FA3FF','#CFE8FF'],[16.5,'#7FB8FF','#FFE6B8'],[18,'#FF9F6E','#FFD9A8'],[19,'#6B5BA0','#FF9E7A']];
+const hex=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)),mix=(a,b,k)=>'#'+hex(a).map((v,i)=>Math.round(v+(hex(b)[i]-v)*k).toString(16).padStart(2,'0')).join('');
+const levels=[[2,'Low','#BDF0D2','Low UV, but daily SPF is still a great habit — especially for long days out.'],[5,'Moderate','#FFE08A','Apply Kiro before stepping out and reapply every 2–3 hours if you are outdoors.'],[7,'High','#FFB067','Strong sun. Reapply every 2 hours outdoors and add sunglasses or a cap.'],[10,'Very high','#FF8A6B','Seek shade around midday, reapply often and cover up where you can.'],[99,'Extreme','#C9A2FF','Peak sun. Apply generously, reapply every 2 hours outdoors, and seek shade where you can.']];
+function uv(){const h=+rng.value;let i=0;while(i<skyStops.length-2&&h>skyStops[i+1][0])i++;const A=skyStops[i],B=skyStops[i+1],k=Math.min(Math.max((h-A[0])/(B[0]-A[0]),0),1);sky.style.setProperty('--s1',mix(A[1],B[1],k));sky.style.setProperty('--s2',mix(A[2],B[2],k));
+  const p=(h-6)/13;ball.style.setProperty('--sxp',(8+84*p)+'%');ball.style.setProperty('--syp',(78-62*Math.sin(Math.PI*p))+'%');
+  const v=Math.max(0,Math.round(11.5*Math.exp(-((h-12.75)**2)/(2*2.3*2.3))));$('#uvNum').textContent=v;
+  const L2=levels.find(l=>v<=l[0]);const lv=$('#uvLvl');lv.textContent=L2[1];lv.style.setProperty('--lc',L2[2]);$('#uvTip').textContent=L2[3];
+  const hh=Math.floor(h),mm=Math.round((h-hh)*60),ap=hh>=12?'PM':'AM',h12=((hh+11)%12)+1;$('#uvTime').textContent=`${h12}:${String(mm).padStart(2,'0')} ${ap}`}
+rng.addEventListener('input',uv);uv();
+
+/* FAQ */
+$$('.qa button').forEach(b=>b.addEventListener('click',()=>{const q=b.parentElement,open=!q.classList.contains('open');$$('.qa.open').forEach(o=>{o.classList.remove('open');o.querySelector('button').setAttribute('aria-expanded','false')});if(open){q.classList.add('open');b.setAttribute('aria-expanded','true')}}));
+
+/* sticky */
+const sticky=$('#sticky');let hv=true,fv=false;const up=()=>sticky.classList.toggle('show',!hv&&!fv);
+new IntersectionObserver(([e])=>{hv=e.isIntersecting||e.boundingClientRect.top>0;up()}).observe($('#heroCta'));
+new IntersectionObserver(([e])=>{fv=e.isIntersecting;up()},{threshold:.15}).observe($('#buy'));
+
+/* toast */
+const toast=$('#toast');let tt;const say=m=>{toast.textContent=m;toast.classList.add('show');clearTimeout(tt);tt=setTimeout(()=>toast.classList.remove('show'),2200)};
+$('#code').addEventListener('click',()=>{(navigator.clipboard?navigator.clipboard.writeText('SUNNY10'):Promise.reject()).then(()=>say('SUNNY10 copied ☀')).catch(()=>say('Use code SUNNY10 at checkout'))});
+
+/* bag */
+const sheet=$('#sheet'),bd=$('#backdrop');let q=1;const PR=499;
+const render=()=>{$('#qv').textContent=q;$('#tot').textContent='₹'+(PR*q).toLocaleString('en-IN')};
+const open=()=>{sheet.classList.add('open');bd.classList.add('open');sheet.setAttribute('aria-hidden','false');setTimeout(()=>$('#sheetX').focus(),300)};
+const close=()=>{sheet.classList.remove('open');bd.classList.remove('open');sheet.setAttribute('aria-hidden','true')};
+$$('[data-buy]').forEach(b=>b.addEventListener('click',e=>{e.preventDefault();open()}));
+$('#sheetX').addEventListener('click',close);bd.addEventListener('click',close);addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+$('#qm').addEventListener('click',()=>{q=Math.max(1,q-1);render()});$('#qp').addEventListener('click',()=>{q=Math.min(9,q+1);render()});
+$('#checkout').addEventListener('click',e=>{e.currentTarget.textContent='Demo only — no order ✓'});
+})();
+</script>
+</body>
+</html>
+<script async id="netlify-rum-container" src="../.netlify/scripts/rum" data-netlify-rum-site-id="7bfa7ee9-66be-45f3-b403-5e490a852608" data-netlify-deploy-branch="" data-netlify-deploy-context="deploy-preview" data-netlify-cwv-token="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzaXRlX2lkIjoiN2JmYTdlZTktNjZiZS00NWYzLWI0MDMtNWU0OTBhODUyNjA4IiwiYWNjb3VudF9pZCI6IjZiMGEwZWU4YWI1ZWY3YWE4ZTdkZWFiNiIsImRlcGxveV9pZCI6IjZiMTM1MmNhN2I4ZWVhMTBjNTU5M2I5OSIsImlzcyI6Im5ldGxpZnkifQ.eTcDOEpGP90CVZ7lVZZyJi2MJZGIOG2QH6gQRuqC1uk"></script>
+<script async src="../.netlify/scripts/hud@variant=public" data-nf-variant="public" data-netlify-site-id="7bfa7ee9-66be-45f3-b403-5e490a852608" data-app-host="app.netlify.com" data-account-tier="free"></script>

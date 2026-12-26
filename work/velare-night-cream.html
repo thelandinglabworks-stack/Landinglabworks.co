@@ -1,0 +1,615 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- This site is hosted on Netlify. Anyone can build and deploy a site
+     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=7bfa7ee9-66be-45f3-b403-5e490a852608
+     Netlify hosting facts for this site: static/SSR served via Netlify Edge. -->
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Velaré — Saffron &amp; Ceramide Overnight Cream</title>
+<meta name="description" content="Velaré Saffron & Ceramide Overnight Cream helps support your skin's moisture barrier while you sleep, for soft, rested-looking skin by morning. ₹1,149.">
+<meta name="theme-color" content="#120C16">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#120C16;--bg2:#1A1220;--bg3:#231829;--card:#1E1524;
+  --ink:#F3E9DB;--muted:#B3A496;--dim:#7E6F66;
+  --gold:#D6B16B;--gold2:#F1DDA4;--gold3:#9C7536;--rose:#D9A29A;--plum:#4A2C4F;
+  --line:rgba(214,177,107,.18);--line2:rgba(243,233,219,.08);
+  --ease:cubic-bezier(.2,.7,.2,1);
+  --r:22px;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;background:var(--bg)}
+body{font-family:'Jost',system-ui,sans-serif;font-weight:300;background:var(--bg);color:var(--ink);line-height:1.65;font-size:16px;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+a{color:inherit}button{font:inherit;color:inherit}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:300;line-height:1.02;letter-spacing:-.01em}
+h2{font-size:clamp(40px,8vw,72px)}
+h3{font-size:28px;font-weight:400;line-height:1.15}
+em{font-style:italic;color:var(--gold2)}
+.gold-text{background:linear-gradient(120deg,#F7E7B8,#D6B16B 40%,#F1DDA4 60%,#B48A45);-webkit-background-clip:text;background-clip:text;color:transparent}
+section{padding:84px 0;position:relative}
+@media(min-width:960px){section{padding:124px 0}}
+.num{display:flex;align-items:center;gap:14px;font-size:12px;letter-spacing:.32em;text-transform:uppercase;color:var(--gold);font-weight:500;margin-bottom:20px}
+.num::after{content:"";height:1px;width:56px;background:linear-gradient(90deg,var(--gold),transparent)}
+.sec-head{max-width:700px;margin-bottom:50px}
+.sec-head p{color:var(--muted);margin-top:16px;font-size:17px}
+.center{text-align:center;margin-inline:auto}
+.center .num{justify-content:center}
+.center .num::before{content:"";height:1px;width:56px;background:linear-gradient(-90deg,var(--gold),transparent)}
+.tiny{font-size:12.5px;color:var(--dim)}
+
+.btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:12px;height:58px;padding:0 34px;border-radius:999px;font-weight:500;font-size:14px;letter-spacing:.16em;text-transform:uppercase;text-decoration:none;border:0;cursor:pointer;transition:transform .35s var(--ease),box-shadow .35s;overflow:hidden;white-space:nowrap}
+.btn-gold{background:linear-gradient(135deg,#F5E3AE,#D6B16B 46%,#B08643);color:#1A1220;box-shadow:0 16px 40px -16px rgba(214,177,107,.7),inset 0 1px 0 rgba(255,255,255,.5)}
+.btn-gold::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-18deg);animation:sheen 5s ease-in-out infinite}
+@keyframes sheen{0%,62%{left:-60%}100%{left:130%}}
+.btn-gold:hover{transform:translateY(-2px);box-shadow:0 22px 46px -16px rgba(214,177,107,.85)}
+.btn-line{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.btn-line:hover{border-color:var(--gold);color:var(--gold2)}
+.btn .arr{transition:transform .3s var(--ease)}.btn:hover .arr{transform:translateX(4px)}
+
+/* header */
+.hdr{position:fixed;top:0;left:0;right:0;z-index:60}
+.announce{height:34px;display:flex;align-items:center;justify-content:center;font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold2);border-bottom:1px solid var(--line);background:#0D0810;transition:height .35s,opacity .35s;overflow:hidden;text-align:center;padding:0 10px}
+.announce .lg{display:none}@media(min-width:700px){.announce .lg{display:inline}.announce .sm{display:none}}
+.hdr.scrolled .announce{height:0;opacity:0;border:0}
+.bar{transition:background .35s,backdrop-filter .35s}
+.hdr.scrolled .bar{background:rgba(18,12,22,.78);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);box-shadow:0 1px 0 var(--line)}
+.bar-in{display:flex;align-items:center;justify-content:space-between;height:66px}
+.logo{font-family:'Cormorant Garamond',serif;font-size:25px;font-weight:500;letter-spacing:.32em;text-decoration:none;display:inline-flex;align-items:center;gap:10px}
+.logo i{width:9px;height:9px;background:var(--gold);transform:rotate(45deg);display:inline-block;box-shadow:0 0 14px rgba(214,177,107,.8)}
+.nav{display:none;gap:34px;font-size:12.5px;letter-spacing:.2em;text-transform:uppercase}
+.nav a{text-decoration:none;color:var(--muted);transition:color .25s}.nav a:hover{color:var(--gold2)}
+.hdr-buy{height:42px;padding:0 20px;font-size:11.5px}
+@media(min-width:960px){.nav{display:flex}}
+
+/* hero */
+.hero{position:relative;isolation:isolate;padding:130px 0 50px;overflow:hidden;background:radial-gradient(ellipse 80% 60% at 70% 40%,rgba(74,44,79,.55),transparent 70%),radial-gradient(ellipse 60% 50% at 10% 90%,rgba(156,117,54,.16),transparent 70%),var(--bg)}
+#dust{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+.ghost{position:absolute;z-index:-1;right:-4vw;top:52%;transform:translateY(-50%);font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:300;font-size:clamp(180px,34vw,460px);line-height:.8;color:transparent;-webkit-text-stroke:1px rgba(214,177,107,.12);pointer-events:none;user-select:none}
+.hero-grid{display:grid;grid-template-areas:"head" "visual" "body"}
+@media(min-width:960px){.hero{padding:160px 0 90px;min-height:100vh}.hero-grid{grid-template-columns:1.12fr .88fr;grid-template-areas:"head visual" "body visual";column-gap:40px;align-items:center}.hero-head{align-self:end}.hero-body{align-self:start}}
+.hero-head{grid-area:head}.hero-body{grid-area:body}.jstage{grid-area:visual}
+.kicker{display:inline-flex;align-items:center;gap:12px;font-size:11.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold2);padding:8px 16px;border:1px solid var(--line);border-radius:999px;margin-bottom:26px;background:rgba(214,177,107,.05)}
+.kicker i{width:6px;height:6px;border-radius:50%;background:var(--gold);box-shadow:0 0 10px var(--gold)}
+.hero h1{font-size:clamp(52px,12.5vw,104px)}
+@media(min-width:960px){.hero h1{font-size:clamp(64px,6.4vw,92px)}}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.08em}
+.hero h1 .ln>span{display:inline-block;transform:translateY(110%);animation:rise 1.2s var(--ease) forwards}
+.hero h1 .ln:nth-child(2)>span{animation-delay:.14s}.hero h1 .ln:nth-child(3)>span{animation-delay:.28s}
+@keyframes rise{to{transform:none}}
+.fu{opacity:0;transform:translateY(18px);animation:fu 1s var(--ease) forwards}
+@keyframes fu{to{opacity:1;transform:none}}
+.sub{font-size:17.5px;color:var(--muted);max-width:500px}
+.rating{display:flex;align-items:center;flex-wrap:wrap;gap:8px 12px;margin-top:20px;font-size:14px;color:var(--muted)}
+.rating strong{color:var(--ink);font-weight:500}
+.stars{--p:94%;letter-spacing:3px;font-size:15px;background:linear-gradient(90deg,var(--gold) var(--p),rgba(243,233,219,.18) var(--p));-webkit-background-clip:text;background-clip:text;color:transparent}
+.price{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 14px;margin:24px 0 22px}
+.now{font-family:'Cormorant Garamond',serif;font-size:50px;font-weight:400;line-height:1}
+.mrp{color:var(--dim);text-decoration:line-through;font-size:17px}
+.save{font-size:11px;letter-spacing:.16em;font-weight:500;color:var(--bg);background:var(--gold2);padding:5px 11px;border-radius:999px}
+.tax{width:100%;font-size:12.5px;color:var(--dim);letter-spacing:.04em}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px}
+.cta-row .btn-gold{flex:1 1 230px}
+@media(min-width:960px){.cta-row .btn-gold{flex:0 0 auto;min-width:250px}}
+.trust{display:flex;flex-wrap:wrap;gap:10px 18px;margin-top:26px;font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.trust span{display:inline-flex;align-items:center;gap:8px}
+.trust span::before{content:"";width:5px;height:5px;transform:rotate(45deg);background:var(--gold)}
+
+/* 3D jar */
+.jstage{position:relative;height:420px;perspective:1200px;display:grid;place-items:center;margin:4px 0 6px}
+@media(min-width:960px){.jstage{height:640px}}
+.glow{position:absolute;left:50%;top:46%;width:420px;height:420px;margin:-210px 0 0 -210px;border-radius:50%;background:radial-gradient(circle,rgba(241,221,164,.32),rgba(214,177,107,.08) 40%,transparent 68%);animation:breathe 6s ease-in-out infinite}
+@keyframes breathe{50%{transform:scale(1.1);opacity:.75}}
+.tilt{position:relative;width:0;height:0;transform-style:preserve-3d;transform:rotateX(var(--rx,-18deg)) rotateY(var(--ry,0deg))}
+.jfloat{position:absolute;left:0;top:0;transform-style:preserve-3d;animation:jfloat 7s ease-in-out infinite}
+@keyframes jfloat{0%,100%{transform:translateY(-14px)}50%{transform:translateY(6px)}}
+#jar,#ped{position:absolute;left:0;top:0;transform-style:preserve-3d}
+#jar{transform:rotateY(var(--rot,0deg))}
+.face{position:absolute;left:0;-webkit-backface-visibility:hidden;backface-visibility:hidden;overflow:hidden}
+.face>i{position:absolute;inset:0;background:#000;opacity:0;pointer-events:none}
+.face.lid{background:linear-gradient(180deg,#FBEBBE 0%,#E2BF73 18%,#C39A4E 46%,#8E6730 78%,#C9A35A 92%,#F1DDA4 100%)}
+.face.lid::after{content:"";position:absolute;left:0;right:0;top:20%;bottom:20%;background:repeating-linear-gradient(0deg,rgba(60,40,10,.1) 0 1px,transparent 1px 4px)}
+.face.body{background:linear-gradient(180deg,#5A3660 0%,#3A2341 14%,#2B1A31 55%,#22142A 100%);border-top:2px solid #E2BF73}
+.face.body::before{content:"";position:absolute;left:0;right:0;bottom:12%;height:1px;background:rgba(214,177,107,.55)}
+.face b{position:absolute;left:0;right:0;top:30%;text-align:center;font-family:'Cormorant Garamond',serif;font-weight:500;color:var(--gold2);font-size:var(--fs,18px);line-height:1}
+.face small{position:absolute;left:0;right:0;top:60%;text-align:center;font-size:var(--fss,7px);letter-spacing:0;color:rgba(241,221,164,.7);font-weight:500;line-height:1}
+.face.ped{background:linear-gradient(180deg,#E2BF73 0,#E2BF73 2px,#2A1D2E 2px,#1A111E 70%,#130C17)}
+.disc{position:absolute;border-radius:50%;transform:rotateX(90deg);-webkit-backface-visibility:hidden;backface-visibility:hidden}
+.disc.cap{background:radial-gradient(circle at 42% 38%,#FCEFC6,#E0BD70 38%,#B48A45 70%,#8E6730);box-shadow:inset 0 0 0 3px rgba(255,240,200,.6),inset 0 0 0 9px rgba(140,100,40,.35);display:grid;place-items:center}
+.disc.cap span{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:var(--mono,54px);color:rgba(110,76,26,.55);text-shadow:0 1px 0 rgba(255,240,200,.6);transform:rotate(180deg)}
+.disc.pedtop{background:radial-gradient(circle,#2E2033,#1B1220 70%);box-shadow:inset 0 0 0 2px rgba(214,177,107,.6),inset 0 0 40px rgba(0,0,0,.4)}
+.jshadow{position:absolute;border-radius:50%;background:radial-gradient(closest-side,rgba(0,0,0,.55),transparent);transform:rotateX(90deg);animation:shad 7s ease-in-out infinite}
+@keyframes shad{0%,100%{opacity:.5;scale:.85}50%{opacity:.85;scale:1}}
+.halo-ring{position:absolute;border-radius:50%;border:1px solid rgba(214,177,107,.35);transform:rotateX(90deg);box-shadow:0 0 30px rgba(214,177,107,.15)}
+.halo-ring::after{content:"";position:absolute;top:-4px;left:50%;width:8px;height:8px;margin-left:-4px;border-radius:50%;background:var(--gold2);box-shadow:0 0 14px var(--gold)}
+.spinring{position:absolute;left:0;top:0;transform-style:preserve-3d;animation:ry 14s linear infinite}
+@keyframes ry{to{transform:rotateY(360deg)}}
+.tag{position:absolute;z-index:4;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold2);display:flex;align-items:center;gap:10px;white-space:nowrap;animation:tagf 6s ease-in-out infinite}
+.tag::before{content:"";width:34px;height:1px;background:linear-gradient(90deg,transparent,var(--gold))}
+.tag.t1{left:2%;top:10%}.tag.t2{right:2%;top:86%;flex-direction:row-reverse;animation-delay:-3s}
+.tag.t2::before{background:linear-gradient(-90deg,transparent,var(--gold))}
+@keyframes tagf{50%{translate:0 -8px}}
+
+/* marquee */
+.marquee{border-block:1px solid var(--line);overflow:hidden;padding:18px 0;background:#0F0A12}
+.mq{display:flex;width:max-content;animation:mq 40s linear infinite}
+.mq span{display:inline-flex;align-items:center;gap:30px;padding-right:30px;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:24px;color:var(--muted);white-space:nowrap}
+.mq span::after{content:"";width:7px;height:7px;transform:rotate(45deg);background:var(--gold)}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* reveal */
+.js .reveal{opacity:0;transform:translateY(30px);filter:blur(4px);transition:opacity 1s var(--ease),transform 1s var(--ease),filter 1s var(--ease);transition-delay:var(--d,0s)}
+.js .reveal.in{opacity:1;transform:none;filter:none}
+
+/* problems */
+.grid3{display:grid;gap:16px}
+@media(min-width:780px){.grid3{grid-template-columns:repeat(3,1fr);gap:22px}}
+.pcard{position:relative;padding:34px 30px;border-radius:var(--r);border:1px solid var(--line2);background:linear-gradient(170deg,rgba(255,255,255,.035),rgba(255,255,255,0));overflow:hidden;transition:border-color .4s,transform .5s var(--ease)}
+.pcard:hover{border-color:var(--line);transform:translateY(-6px)}
+.pcard .ix{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:64px;line-height:1;color:rgba(214,177,107,.22);position:absolute;right:24px;top:16px}
+.pcard .ico{width:54px;height:54px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;margin-bottom:26px;color:var(--gold)}
+.pcard .ico svg{width:24px;height:24px}
+.pcard p{color:var(--muted);margin-top:12px}
+
+/* ingredients */
+.ing{background:linear-gradient(180deg,var(--bg),var(--bg2) 30%,var(--bg2) 70%,var(--bg))}
+.igrid{display:grid;gap:16px}
+@media(min-width:700px){.igrid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1080px){.igrid{grid-template-columns:repeat(4,1fr)}}
+.icard{--mx:50%;--my:30%;position:relative;padding:32px 26px 30px;border-radius:var(--r);background:var(--card);border:1px solid var(--line2);overflow:hidden;transform-style:preserve-3d;transition:transform .5s var(--ease),border-color .4s}
+.icard::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at var(--mx) var(--my),rgba(241,221,164,.12),transparent 50%);opacity:0;transition:opacity .4s;pointer-events:none}
+.icard:hover{border-color:var(--line)}.icard:hover::before{opacity:1}
+.orb{width:70px;height:70px;border-radius:50%;margin-bottom:26px;box-shadow:0 18px 30px -12px rgba(0,0,0,.6);animation:orb 8s ease-in-out infinite}
+@keyframes orb{50%{transform:translateY(-6px) rotate(8deg)}}
+.o1{background:radial-gradient(circle at 32% 28%,#fff,#EDE0D0 30%,#B9A08A 75%,#8C735F)}
+.o2{background:radial-gradient(circle at 32% 28%,#FFE2A4,#F0A042 30%,#C2541C 70%,#7A2A0C)}
+.o3{background:radial-gradient(circle at 32% 28%,#FFF8E0,#F1DDA4 35%,#C9A35A 75%,#8E6730);opacity:.95}
+.o4{background:radial-gradient(circle at 32% 28%,#FFE9E4,#E7B3AA 35%,#B5726A 75%,#6E3A36)}
+.icard .roman{font-size:11.5px;letter-spacing:.3em;color:var(--gold);text-transform:uppercase}
+.icard h3{margin:8px 0 10px}
+.icard p{color:var(--muted);font-size:15.5px}
+
+/* overnight timeline */
+.night{display:grid;gap:18px}
+@media(min-width:860px){.night{grid-template-columns:repeat(3,1fr);gap:24px}}
+.ncard{position:relative;padding:34px 30px;border-radius:var(--r);background:linear-gradient(165deg,#22172A,#17101C);border:1px solid var(--line2);overflow:hidden}
+.ncard::after{content:"";position:absolute;inset:auto -40% -60% auto;width:240px;height:240px;border-radius:50%;background:radial-gradient(circle,rgba(214,177,107,.12),transparent 70%)}
+.mph{width:52px;height:52px;border-radius:50%;background:#2B1E30;box-shadow:inset var(--o) 0 0 0 var(--gold2),0 0 30px rgba(241,221,164,calc(var(--g) * 1));margin-bottom:24px;border:1px solid var(--line)}
+.mph.full{background:radial-gradient(circle at 38% 35%,#FFF4D2,#F1DDA4 50%,#D6B16B)}
+.when{font-size:11.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold)}
+.ncard h3{margin:8px 0 10px}
+.ncard p{color:var(--muted)}
+.line-prog{height:1px;background:var(--line2);margin-top:22px;position:relative;overflow:hidden}
+.line-prog::after{content:"";position:absolute;inset:0;width:0;background:linear-gradient(90deg,var(--gold3),var(--gold2));transition:width 1.8s var(--ease) .4s}
+.ncard.in .line-prog::after{width:var(--w)}
+
+/* texture */
+.tex{display:grid;gap:40px;align-items:center}
+@media(min-width:900px){.tex{grid-template-columns:1fr 1fr;gap:80px}}
+.swirl-wrap{position:relative;aspect-ratio:1;max-width:460px;width:100%;margin:0 auto;display:grid;place-items:center}
+.swirl-wrap::before{content:"";position:absolute;inset:4%;border-radius:50%;border:1px solid var(--line);animation:spinz 60s linear infinite;border-style:dashed}
+@keyframes spinz{to{transform:rotate(360deg)}}
+.swirl{width:72%;aspect-ratio:1;border-radius:42% 58% 63% 37%/41% 44% 56% 59%;background:radial-gradient(circle at 34% 28%,rgba(255,255,255,.95),transparent 34%),radial-gradient(circle at 70% 75%,rgba(160,110,60,.25),transparent 45%),radial-gradient(ellipse 30% 22% at 58% 56%,rgba(255,250,240,.9),transparent 70%),radial-gradient(ellipse 46% 30% at 46% 64%,rgba(214,186,146,.35),transparent 70%),conic-gradient(from 20deg at 52% 52%,#F6E8D2,#E7CFAC,#F8EDDC,#E3C8A2,#F4E4CB,#E9D3B3,#F6E8D2);box-shadow:0 40px 80px -30px rgba(0,0,0,.8),inset -20px -30px 60px rgba(150,100,50,.25),inset 10px 14px 30px rgba(255,255,255,.6);animation:morph 12s ease-in-out infinite}
+@keyframes morph{0%,100%{border-radius:42% 58% 63% 37%/41% 44% 56% 59%;transform:rotate(0)}50%{border-radius:56% 44% 40% 60%/55% 38% 62% 45%;transform:rotate(30deg)}}
+.saffron{position:absolute;width:3px;height:34px;border-radius:3px;background:linear-gradient(#E9662A,#B83A12);box-shadow:0 0 10px rgba(233,102,42,.5);animation:thread 9s ease-in-out infinite}
+.saffron.s1{top:16%;left:22%;rotate:-30deg}.saffron.s2{top:24%;right:18%;rotate:40deg;animation-delay:-3s}.saffron.s3{bottom:18%;left:30%;rotate:70deg;animation-delay:-6s}
+@keyframes thread{50%{translate:0 -12px}}
+.specs{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:34px}
+.specs div{padding:18px 12px;border:1px solid var(--line2);border-radius:16px;text-align:center}
+.specs b{display:block;font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:400;color:var(--gold2);line-height:1.1}
+.specs small{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+
+/* ritual */
+.ritual{display:grid;gap:14px;counter-reset:s}
+@media(min-width:900px){.ritual{grid-template-columns:repeat(4,1fr);gap:0;border:1px solid var(--line2);border-radius:var(--r);overflow:hidden}}
+.rstep{position:relative;padding:30px 26px;border:1px solid var(--line2);border-radius:var(--r);background:rgba(255,255,255,.02);transition:background .4s}
+@media(min-width:900px){.rstep{border:0;border-radius:0;border-right:1px solid var(--line2)}.rstep:last-child{border-right:0}}
+.rstep:hover{background:rgba(214,177,107,.05)}
+.rstep .n{font-family:'Cormorant Garamond',serif;font-size:56px;font-style:italic;line-height:1;color:var(--gold)}
+.rstep h3{font-size:25px;margin:14px 0 8px}
+.rstep p{color:var(--muted);font-size:15px}
+.rstep .t{display:inline-block;margin-top:16px;font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold2);border:1px solid var(--line);border-radius:999px;padding:4px 12px}
+.rstep.opt .t{color:var(--muted)}
+
+/* reviews */
+.rv{display:grid;gap:16px}
+@media(min-width:900px){.rv{grid-template-columns:repeat(3,1fr);gap:22px}}
+.rcard{position:relative;padding:36px 30px 28px;border-radius:var(--r);background:var(--card);border:1px solid var(--line2);display:flex;flex-direction:column;gap:18px}
+.rcard::before{content:"“";position:absolute;top:-6px;right:24px;font-family:'Cormorant Garamond',serif;font-size:120px;line-height:1;color:rgba(214,177,107,.16)}
+.rcard blockquote{font-family:'Cormorant Garamond',serif;font-size:23px;line-height:1.35;font-weight:400;flex:1}
+.who{display:flex;align-items:center;gap:14px;padding-top:18px;border-top:1px solid var(--line2)}
+.av{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-family:'Cormorant Garamond',serif;font-size:18px;color:var(--bg);background:linear-gradient(135deg,var(--gold2),var(--gold))}
+.who b{display:block;font-weight:500;font-size:15px}.who small{color:var(--muted);font-size:12.5px;letter-spacing:.04em}
+.vb{margin-left:auto;font-size:10px;letter-spacing:.18em;color:var(--gold);text-transform:uppercase;white-space:nowrap}
+.rsum{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin-bottom:34px;color:var(--muted)}
+.rsum .big{font-family:'Cormorant Garamond',serif;font-size:64px;line-height:1;color:var(--ink)}
+
+/* compare */
+.cmp{max-width:920px;margin:0 auto;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:var(--card)}
+.cmp table{width:100%;border-collapse:collapse;font-size:14px}
+.cmp th,.cmp td{padding:17px 14px;text-align:left;border-bottom:1px solid var(--line2)}
+.cmp tr:last-child td{border-bottom:0}
+.cmp thead th{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--dim);font-weight:500}
+.cmp thead th.us{color:var(--gold2);font-family:'Cormorant Garamond',serif;font-size:22px;letter-spacing:.2em;text-transform:uppercase}
+.cmp .us{background:linear-gradient(180deg,rgba(214,177,107,.1),rgba(214,177,107,.04))}
+.cmp td{color:var(--muted)}
+.cmp td:first-child{color:var(--ink);font-weight:400;width:36%}
+.cmp td.us{color:var(--gold2);font-weight:500}
+.ok{display:inline-flex;align-items:center;gap:8px}
+.ok::before{content:"";width:18px;height:18px;border-radius:50%;flex:none;background:var(--gold) url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231A1220' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'><path d='M6 12.5l4 4 8-9'/></svg>") center/11px no-repeat}
+.no{display:inline-flex;align-items:center;gap:8px}
+.no::before{content:"";width:18px;height:18px;border-radius:50%;flex:none;border:1px solid var(--dim);background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%237E6F66' stroke-width='3' stroke-linecap='round'><path d='M8 8l8 8M16 8l-8 8'/></svg>") center/10px no-repeat}
+@media(max-width:759px){.cmp table{font-size:13px}.cmp th,.cmp td{padding:14px 9px}.cmp thead th{font-size:9.5px;letter-spacing:.12em}.cmp thead th.us{font-size:15px;letter-spacing:.12em}}
+@media(min-width:760px){.cmp th,.cmp td{padding:20px 28px;font-size:15px}}
+
+/* faq */
+.faq{max-width:820px;margin:0 auto}
+.qa{border-bottom:1px solid var(--line2)}
+.qa:first-child{border-top:1px solid var(--line2)}
+.qa button{width:100%;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:26px 0;background:none;border:0;text-align:left;cursor:pointer;font-family:'Cormorant Garamond',serif;font-size:24px;font-weight:400;line-height:1.25;transition:color .3s}
+.qa button:hover{color:var(--gold2)}
+.pl{flex:none;width:36px;height:36px;border-radius:50%;border:1px solid var(--line);position:relative;transition:transform .5s var(--ease),background .3s}
+.pl::before,.pl::after{content:"";position:absolute;left:50%;top:50%;width:12px;height:1px;margin-left:-6px;background:var(--gold2);transition:transform .4s var(--ease)}
+.pl::after{transform:rotate(90deg)}
+.qa.open .pl{transform:rotate(135deg);background:rgba(214,177,107,.12)}
+.ans{display:grid;grid-template-rows:0fr;transition:grid-template-rows .5s var(--ease)}
+.qa.open .ans{grid-template-rows:1fr}
+.ans>div{overflow:hidden}
+.ans p{padding:0 56px 26px 0;color:var(--muted)}
+
+/* final */
+.final-card{position:relative;isolation:isolate;overflow:hidden;border-radius:32px;padding:70px 22px 56px;text-align:center;border:1px solid var(--line);background:radial-gradient(ellipse 70% 60% at 50% 0%,rgba(214,177,107,.22),transparent 70%),linear-gradient(180deg,#24182A,#140D18)}
+.final-card h2{font-size:clamp(42px,8vw,80px)}
+.offer{margin:22px auto 8px;font-size:15px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold2)}
+.code{display:inline-flex;gap:10px;align-items:center;margin:14px 0 28px;padding:11px 20px;border:1px dashed var(--gold);border-radius:12px;background:rgba(214,177,107,.06);cursor:pointer;font-weight:500;letter-spacing:.3em;color:var(--ink);transition:background .3s}
+.code:hover{background:rgba(214,177,107,.14)}
+.code small{letter-spacing:.06em;color:var(--muted)}
+.fprice{display:flex;justify-content:center;align-items:baseline;gap:14px;margin-bottom:24px}
+.final-card .btn{min-width:min(320px,100%)}
+.patch{margin-top:22px;font-size:12.5px;color:var(--muted);letter-spacing:.06em}
+.star-field{position:absolute;inset:0;z-index:-1;background-image:radial-gradient(1px 1px at 20% 30%,rgba(241,221,164,.7),transparent),radial-gradient(1px 1px at 80% 20%,rgba(241,221,164,.6),transparent),radial-gradient(1.5px 1.5px at 65% 70%,rgba(241,221,164,.6),transparent),radial-gradient(1px 1px at 35% 80%,rgba(241,221,164,.5),transparent),radial-gradient(1px 1px at 90% 85%,rgba(241,221,164,.6),transparent),radial-gradient(1.5px 1.5px at 10% 60%,rgba(241,221,164,.5),transparent);animation:twinkle 5s ease-in-out infinite alternate}
+@keyframes twinkle{to{opacity:.4}}
+
+/* footer */
+.ftr{border-top:1px solid var(--line);padding:64px 0 120px;font-size:14.5px;background:#0D0810}
+@media(min-width:960px){.ftr{padding-bottom:40px}}
+.fgrid{display:grid;gap:34px}
+@media(min-width:780px){.fgrid{grid-template-columns:1.4fr 1fr 1fr 1.3fr}}
+.ftr h4{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);font-weight:500;margin-bottom:16px}
+.ftr ul{list-style:none;display:grid;gap:10px}
+.ftr a{text-decoration:none;color:var(--muted);transition:color .25s}.ftr a:hover{color:var(--gold2)}
+.ftr p,.ftr li{color:var(--muted)}
+.fbot{margin-top:46px;padding-top:24px;border-top:1px solid var(--line2);display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px;font-size:12px;color:var(--dim);letter-spacing:.04em}
+
+/* sticky + sheet */
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:70;display:flex;align-items:center;gap:14px;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:rgba(18,12,22,.88);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);border-top:1px solid var(--line);transform:translateY(110%);transition:transform .5s var(--ease)}
+.sticky.show{transform:none}
+.sticky .sp{line-height:1.15}
+.sticky .sp b{font-family:'Cormorant Garamond',serif;font-size:26px;font-weight:500}
+.sticky .sp s{color:var(--dim);font-size:13px;margin-left:4px}
+.sticky .sp small{display:block;font-size:11px;color:var(--muted);letter-spacing:.06em}
+.sticky .btn{flex:1;height:52px;padding:0 16px}
+@media(min-width:960px){.sticky{display:none}}
+.mjar{position:relative;width:38px;height:34px;flex:none}
+.mjar::before{content:"";position:absolute;left:0;right:0;top:0;height:12px;border-radius:4px 4px 2px 2px;background:linear-gradient(90deg,#8E6730,#F1DDA4 40%,#C39A4E 70%,#8E6730)}
+.mjar::after{content:"";position:absolute;left:1px;right:1px;top:12px;bottom:0;border-radius:2px 2px 8px 8px;background:linear-gradient(90deg,#22142A,#5A3660 40%,#2B1A31);border-top:1px solid #E2BF73}
+.backdrop{position:fixed;inset:0;background:rgba(5,2,8,.6);opacity:0;pointer-events:none;transition:opacity .35s;z-index:90}
+.backdrop.open{opacity:1;pointer-events:auto}
+.sheet{position:fixed;z-index:95;left:0;right:0;bottom:0;max-width:480px;margin:0 auto;background:#1E1524;border:1px solid var(--line);border-bottom:0;border-radius:28px 28px 0 0;padding:14px 22px calc(26px + env(safe-area-inset-bottom));transform:translateY(105%);transition:transform .5s var(--ease);box-shadow:0 -20px 60px rgba(0,0,0,.6)}
+@media(min-width:760px){.sheet{bottom:50%;border-radius:28px;border-bottom:1px solid var(--line);transform:translateY(60%) scale(.96);opacity:0;pointer-events:none;transition:transform .45s var(--ease),opacity .3s}.sheet.open{transform:translateY(50%);opacity:1;pointer-events:auto}}
+.sheet.open{transform:none}
+@media(min-width:760px){.sheet.open{transform:translateY(50%)}}
+.handle{width:42px;height:4px;border-radius:4px;background:var(--line);margin:0 auto 18px}
+.sh{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}
+.sh h3{font-size:30px}
+.x{width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:none;cursor:pointer;font-size:18px;color:var(--ink)}
+.item{display:flex;gap:16px;align-items:center;padding:16px;border-radius:18px;background:rgba(255,255,255,.04);border:1px solid var(--line2)}
+.item b{display:block;font-weight:500;font-size:15px}.item small{color:var(--muted);font-size:12.5px}
+.qty{margin-left:auto;display:flex;align-items:center;border:1px solid var(--line);border-radius:999px}
+.qty button{width:34px;height:34px;border:0;background:none;cursor:pointer;font-size:18px;color:var(--ink)}
+.qty span{min-width:22px;text-align:center;font-weight:500}
+.sum{display:flex;justify-content:space-between;align-items:baseline;margin:20px 4px 6px}
+.sum span:last-child{font-family:'Cormorant Garamond',serif;font-size:30px}
+.ship{font-size:13px;color:var(--gold2);margin:0 4px 18px}
+.sheet .btn{width:100%}
+.demo{text-align:center;margin-top:12px}
+.toast{position:fixed;left:50%;bottom:96px;z-index:120;transform:translate(-50%,20px);opacity:0;background:var(--gold2);color:var(--bg);padding:12px 22px;border-radius:999px;font-size:14px;font-weight:500;transition:all .35s var(--ease);pointer-events:none;white-space:nowrap}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+  .hero h1 .ln>span{transform:none}.fu{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<header class="hdr" id="hdr">
+  <div class="announce"><span class="lg">Complimentary shipping + 10% off your first order · Code NUIT10</span><span class="sm">Free shipping + 10% off · NUIT10</span></div>
+  <div class="bar"><div class="wrap bar-in">
+    <a href="velare-night-cream.html#top" class="logo" aria-label="Velaré home"><i></i>VELARÉ</a>
+    <nav class="nav" aria-label="Main"><a href="velare-night-cream.html#ritual-ing">Ingredients</a><a href="velare-night-cream.html#overnight">Results</a><a href="velare-night-cream.html#reviews">Reviews</a><a href="velare-night-cream.html#faq">FAQ</a></nav>
+    <a href="velare-night-cream.html#buy" class="btn btn-gold hdr-buy" data-buy>Shop · ₹1,149</a>
+  </div></div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <canvas id="dust" aria-hidden="true"></canvas>
+  <div class="ghost" aria-hidden="true">Nuit</div>
+  <div class="wrap hero-grid">
+    <div class="hero-head">
+      <div class="kicker fu" style="animation-delay:.05s"><i></i>The Overnight Ritual</div>
+      <h1><span class="ln"><span>Wake up to</span></span><span class="ln"><span>skin that looks</span></span><span class="ln"><span><em class="gold-text">rested.</em></span></span></h1>
+    </div>
+
+    <div class="jstage" id="jstage" aria-hidden="true">
+      <div class="glow"></div>
+      <div class="tilt" id="tilt">
+        <div class="spinring" id="ringHost"></div>
+        <div id="ped"></div>
+        <div class="jfloat"><div id="jar"></div></div>
+      </div>
+      <div class="tag t1">Ceramide complex</div>
+      <div class="tag t2">Kashmiri saffron</div>
+    </div>
+
+    <div class="hero-body">
+      <p class="sub fu" style="animation-delay:.4s">A rich-but-breathable overnight cream with a triple-ceramide complex, saffron extract and squalane. Helps support your skin's moisture barrier while you sleep — so mornings start soft, smooth and radiant-looking.</p>
+      <div class="rating fu" style="animation-delay:.5s"><span class="stars">★★★★★</span><strong>4.7★</strong> from 860+ reviews</div>
+      <div class="price fu" style="animation-delay:.58s"><span class="now">₹1,149</span><span class="mrp">MRP ₹1,499</span><span class="save">SAVE 23%</span><span class="tax">50 g · Inclusive of all taxes</span></div>
+      <div class="cta-row fu" style="animation-delay:.66s" id="heroCta">
+        <a href="velare-night-cream.html#buy" class="btn btn-gold" data-buy>Buy Now <span class="arr">→</span></a>
+        <a href="velare-night-cream.html#ritual-ing" class="btn btn-line">The formula</a>
+      </div>
+      <div class="trust fu" style="animation-delay:.74s"><span>Dermatologist tested</span><span>No added fragrance</span><span>Cruelty free</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="mq">
+  <span>Barrier-loving ceramides</span><span>Saffron radiance</span><span>Cushion-soft texture</span><span>No added fragrance</span><span>Wake up glowing</span>
+  <span>Barrier-loving ceramides</span><span>Saffron radiance</span><span>Cushion-soft texture</span><span>No added fragrance</span><span>Wake up glowing</span>
+</div></div>
+
+<!-- problems -->
+<section>
+  <div class="wrap">
+    <div class="sec-head reveal"><div class="num">I — After dark</div><h2>Long days show up <em>on your skin.</em></h2></div>
+    <div class="grid3">
+      <article class="pcard reveal" style="--d:.05s"><span class="ix">i</span><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><path d="M12 3c3 4 6 7.5 6 11a6 6 0 0 1-12 0c0-3.5 3-7 6-11z"/><path d="M4 4l16 16"/></svg></div><h3>Tight, thirsty mornings</h3><p>Air-conditioning and long screen days leave skin feeling dry and tight by the time you wake up.</p></article>
+      <article class="pcard reveal" style="--d:.15s"><span class="ix">ii</span><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg></div><h3>A tired-looking glow</h3><p>Late nights and stress show up as dullness — skin looks flat when it should look lit from within.</p></article>
+      <article class="pcard reveal" style="--d:.25s"><span class="ix">iii</span><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><path d="M3 12c2-3 4-3 6 0s4 3 6 0 4-3 6 0"/><path d="M3 17c2-3 4-3 6 0s4 3 6 0 4-3 6 0"/></svg></div><h3>Rough, uneven texture</h3><p>Dry patches make makeup cling and skin feel less smooth than you'd like it to.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ingredients -->
+<section id="ritual-ing" class="ing">
+  <div class="wrap">
+    <div class="sec-head center reveal" style="text-align:center"><div class="num">II — The formula</div><h2>Four ingredients, <em>one quiet ritual</em></h2><p>Thoughtfully chosen actives that work while you rest.</p></div>
+    <div class="igrid">
+      <article class="icard tcard reveal" style="--d:.05s"><div class="orb o1"></div><span class="roman">I · Barrier</span><h3>Ceramide Complex</h3><p>Three skin-identical ceramides that help support the moisture barrier and lock in hydration overnight.</p></article>
+      <article class="icard tcard reveal" style="--d:.12s"><div class="orb o2"></div><span class="roman">II · Radiance</span><h3>Saffron Extract</h3><p>An antioxidant-rich botanical that helps skin look more radiant and refreshed by morning.</p></article>
+      <article class="icard tcard reveal" style="--d:.19s"><div class="orb o3"></div><span class="roman">III · Comfort</span><h3>Squalane</h3><p>A weightless, plant-derived emollient that leaves skin feeling supple and cushioned — never greasy.</p></article>
+      <article class="icard tcard reveal" style="--d:.26s"><div class="orb o4"></div><span class="roman">IV · Smoothness</span><h3>Peptides</h3><p>Helps skin look smoother and feel more bouncy with consistent nightly use.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- overnight timeline -->
+<section id="overnight">
+  <div class="wrap">
+    <div class="sec-head reveal"><div class="num">III — The overnight story</div><h2>Night after night, <em>a softer you.</em></h2></div>
+    <div class="night">
+      <article class="ncard reveal" style="--o:12px;--g:.05;--w:30%"><div class="mph"></div><div class="when">Night 1</div><h3>Comfort by morning</h3><p>Skin feels soft, comfortable and well-hydrated when you wake up.</p><div class="line-prog"></div></article>
+      <article class="ncard reveal" style="--o:26px;--g:.12;--w:64%;--d:.12s"><div class="mph"></div><div class="when">Week 2</div><h3>Smoother to the touch</h3><p>Texture may feel smoother, with fewer visible dry patches and makeup that sits better.</p><div class="line-prog"></div></article>
+      <article class="ncard reveal" style="--o:0;--g:.35;--w:96%;--d:.24s"><div class="mph full"></div><div class="when">Week 6</div><h3>A rested-looking glow</h3><p>Many users notice skin that looks more radiant, plump and well-rested.</p><div class="line-prog"></div></article>
+    </div>
+    <p class="tiny reveal" style="margin-top:20px">What users may notice with nightly use. Results may vary.</p>
+  </div>
+</section>
+
+<!-- texture -->
+<section style="padding-top:0">
+  <div class="wrap tex">
+    <div class="swirl-wrap reveal"><div class="swirl"></div><span class="saffron s1"></span><span class="saffron s2"></span><span class="saffron s3"></span></div>
+    <div class="reveal" style="--d:.1s">
+      <div class="num">IV — The texture</div>
+      <h2>Whipped like cream. <em>Melts like balm.</em></h2>
+      <p style="color:var(--muted);margin-top:18px;font-size:17px;max-width:480px">A cushiony cream that warms between your fingertips and sinks in quietly, leaving a soft, satin finish — not a greasy film on your pillow.</p>
+      <div class="specs"><div><b>~60s</b><small>Absorbs</small></div><div><b>Satin</b><small>Finish</small></div><div><b>50 g</b><small>Glass jar</small></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ritual / how to -->
+<section class="ing" id="how">
+  <div class="wrap">
+    <div class="sec-head reveal"><div class="num">V — How to use</div><h2>Your two-minute <em>night ritual</em></h2></div>
+    <div class="ritual">
+      <article class="rstep reveal" style="--d:.05s"><div class="n">01</div><h3>Cleanse</h3><p>Remove the day with a gentle cleanser. Pat skin dry.</p><span class="t">Night</span></article>
+      <article class="rstep opt reveal" style="--d:.12s"><div class="n">02</div><h3>Treat</h3><p>Apply your serum if you use one, and let it absorb.</p><span class="t">Optional</span></article>
+      <article class="rstep reveal" style="--d:.19s"><div class="n">03</div><h3>Press in</h3><p>Warm a pea-sized amount between fingertips. Press over face and neck.</p><span class="t">Night</span></article>
+      <article class="rstep reveal" style="--d:.26s"><div class="n">04</div><h3>Morning SPF</h3><p>Rinse in the morning and always follow with sunscreen in the day.</p><span class="t">Morning</span></article>
+    </div>
+    <p class="tiny reveal" style="margin-top:18px">Patch test before use. Results may vary.</p>
+  </div>
+</section>
+
+<!-- reviews -->
+<section id="reviews">
+  <div class="wrap">
+    <div class="sec-head reveal"><div class="num">VI — Kind words</div><h2>Loved after <em>lights out</em></h2></div>
+    <div class="rsum reveal"><span class="big">4.7</span><div><span class="stars">★★★★★</span><br>Based on 862 verified reviews</div></div>
+    <div class="rv">
+      <article class="rcard reveal" style="--d:.05s"><span class="stars" style="--p:100%">★★★★★</span><blockquote>My skin used to feel tight every morning because of the AC. Now it feels soft and looks so fresh when I wake up.</blockquote><div class="who"><span class="av">MK</span><div><b>Meera K.</b><small>Mumbai · Dry skin</small></div><span class="vb">Verified</span></div></article>
+      <article class="rcard reveal" style="--d:.15s"><span class="stars" style="--p:100%">★★★★★</span><blockquote>Rich but not heavy — it doesn't leave my pillow greasy. My makeup goes on so much smoother now.</blockquote><div class="who"><span class="av">SN</span><div><b>Sanya N.</b><small>Jaipur · Combination</small></div><span class="vb">Verified</span></div></article>
+      <article class="rcard reveal" style="--d:.25s"><span class="stars" style="--p:80%">★★★★★</span><blockquote>The jar feels like a little luxury. After a few weeks my skin looks more rested, even after late shifts.</blockquote><div class="who"><span class="av">AV</span><div><b>Arjun V.</b><small>Hyderabad · Normal–dry</small></div><span class="vb">Verified</span></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- compare -->
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head center reveal" style="text-align:center"><div class="num">VII — The difference</div><h2>Not just another <em>night cream</em></h2></div>
+    <div class="cmp reveal">
+      <table>
+        <thead><tr><th>What matters</th><th class="us">Velaré</th><th>Regular night creams</th></tr></thead>
+        <tbody>
+          <tr><td>Ceramides</td><td class="us">3-ceramide complex</td><td>Often none or one</td></tr>
+          <tr><td>No added fragrance</td><td class="us"><span class="ok">Yes</span></td><td><span class="no">Often perfumed</span></td></tr>
+          <tr><td>Texture</td><td class="us">Cushiony, satin finish</td><td>Can feel heavy or greasy</td></tr>
+          <tr><td>Dermatologist tested</td><td class="us"><span class="ok">Yes</span></td><td>Varies</td></tr>
+          <tr><td>Packaging</td><td class="us">Glass jar + spatula</td><td>Usually plastic</td></tr>
+          <tr><td>Price per gram</td><td class="us">₹23 / g</td><td>₹30–80 / g</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="tiny" style="text-align:center;margin-top:14px">Compared with typical night creams in the same category. For illustration.</p>
+  </div>
+</section>
+
+<!-- faq -->
+<section id="faq" class="ing">
+  <div class="wrap">
+    <div class="sec-head center reveal" style="text-align:center"><div class="num">VIII — Questions</div><h2>Before you <em>begin</em></h2></div>
+    <div class="faq reveal">
+      <div class="qa"><button aria-expanded="false">Will it suit oily or combination skin?<span class="pl"></span></button><div class="ans"><div><p>Yes — the texture is rich but breathable. If your skin is oily, use a thinner layer, or apply only on drier areas like cheeks. Patch test before first use.</p></div></div></div>
+      <div class="qa"><button aria-expanded="false">Can I use it with retinol or exfoliating acids?<span class="pl"></span></button><div class="ans"><div><p>Yes. Apply your active first, let it absorb, then press Velaré on top. Many people find a cushioning cream makes their routine feel more comfortable. Introduce new actives slowly.</p></div></div></div>
+      <div class="qa"><button aria-expanded="false">When will I notice a difference?<span class="pl"></span></button><div class="ans"><div><p>Most people feel softer, more comfortable skin from the very first morning. Changes in how smooth and radiant skin looks usually build over 2–6 weeks of nightly use. Results may vary.</p></div></div></div>
+      <div class="qa"><button aria-expanded="false">Is it safe to use during pregnancy?<span class="pl"></span></button><div class="ans"><div><p>Please consult your doctor before starting any new skincare product during pregnancy or while breastfeeding.</p></div></div></div>
+      <div class="qa"><button aria-expanded="false">What is your return policy?<span class="pl"></span></button><div class="ans"><div><p>Unopened products can be returned within 7 days of delivery. If the cream doesn't suit your skin, write to care@velare.in within 15 days of your first order and we'll help with an exchange or refund.</p></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- final -->
+<section id="buy" style="padding-top:90px">
+  <div class="wrap">
+    <div class="final-card reveal">
+      <div class="star-field"></div>
+      <div class="num" style="justify-content:center">First-order privilege</div>
+      <h2>Tonight, let your skin <em class="gold-text">rest.</em></h2>
+      <p class="offer">Free shipping + 10% off on your first order</p>
+      <button class="code" id="code" type="button">NUIT10 <small>· tap to copy</small></button>
+      <div class="fprice"><span class="now">₹1,149</span><span class="mrp">₹1,499</span></div>
+      <a href="velare-night-cream.html#buy" class="btn btn-gold" data-buy>Buy Now <span class="arr">→</span></a>
+      <p class="patch">Patch test before use. Results may vary.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="ftr">
+  <div class="wrap">
+    <div class="fgrid">
+      <div><a href="velare-night-cream.html#top" class="logo"><i></i>VELARÉ</a><p style="margin-top:16px;max-width:300px">Slow, sensorial skincare rooted in Indian botanicals and modern skin science.</p></div>
+      <div><h4>Shop</h4><ul><li><a href="velare-night-cream.html#top">Overnight Cream</a></li><li><a href="velare-night-cream.html#ritual-ing">The formula</a></li><li><a href="velare-night-cream.html#reviews">Reviews</a></li></ul></div>
+      <div><h4>Care</h4><ul><li><a href="velare-night-cream.html#faq">FAQ</a></li><li><a href="velare-night-cream.html#faq">Shipping &amp; returns</a></li><li><a href="velare-night-cream.html#how">The ritual</a></li></ul></div>
+      <div><h4>Contact</h4><ul><li><a href="mailto:care@velare.in">care@velare.in</a></li><li>+91 98765 01234 (Mon–Sat, 10–7)</li><li>Velaré Beauty, 14 Lodhi Colony Market, New Delhi 110003</li></ul></div>
+    </div>
+    <div class="fbot"><span>© 2026 Velaré. A fictional brand created for portfolio purposes.</span><span>For external use only · Patch test before use · Results may vary</span></div>
+  </div>
+</footer>
+
+<div class="sticky" id="sticky"><span class="mjar"></span><div class="sp"><b>₹1,149</b><s>₹1,499</s><small>4.7★ · Free shipping</small></div><a href="velare-night-cream.html#buy" class="btn btn-gold" data-buy>Buy Now</a></div>
+
+<div class="backdrop" id="backdrop"></div>
+<aside class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle" aria-hidden="true">
+  <div class="handle"></div>
+  <div class="sh"><h3 id="sheetTitle">Added to your bag</h3><button class="x" id="sheetX" aria-label="Close">×</button></div>
+  <div class="item"><span class="mjar"></span><div><b>Saffron &amp; Ceramide Overnight Cream</b><small>50 g · ₹1,149</small></div><div class="qty"><button id="qm" aria-label="Decrease">−</button><span id="qv">1</span><button id="qp" aria-label="Increase">+</button></div></div>
+  <div class="sum"><span>Subtotal</span><span id="tot">₹1,149</span></div>
+  <p class="ship">✦ Free shipping · Use NUIT10 for 10% off your first order</p>
+  <button class="btn btn-gold" id="checkout">Proceed to checkout</button>
+  <p class="tiny demo">Portfolio demo — checkout is disabled.</p>
+</aside>
+<div class="toast" id="toast"></div>
+
+<script>
+(()=>{
+const d=document;d.documentElement.classList.add('js');
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const $=s=>d.querySelector(s),$$=s=>d.querySelectorAll(s);
+
+/* reveal */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.14,rootMargin:'0px 0px -40px 0px'});
+$$('.reveal').forEach(el=>io.observe(el));
+const hdr=$('#hdr');addEventListener('scroll',()=>hdr.classList.toggle('scrolled',scrollY>20),{passive:true});
+
+/* ===== 3D jar ===== */
+const jar=$('#jar'),ped=$('#ped'),ringHost=$('#ringHost'),tilt=$('#tilt'),stage=$('#jstage');
+let faces=[],N=40;
+function cyl(host,{r,h,y,cls,label,small}){const out=[],w=2*Math.PI*r/N+1.2;for(let i=0;i<N;i++){const a=i*360/N,f=d.createElement('div');f.className='face '+cls;f.style.cssText=`width:${w}px;height:${h}px;margin-left:${-w/2}px;top:${y}px;transform:rotateY(${a}deg) translateZ(${r}px)`;if(label&&label[i]&&label[i]!==' ')f.insertAdjacentHTML('beforeend','<b>'+label[i]+'</b>');if(small&&small[i]&&small[i]!==' ')f.insertAdjacentHTML('beforeend','<small>'+small[i]+'</small>');const s=d.createElement('i');f.appendChild(s);host.appendChild(f);out.push({s,a})}return out}
+function disc(host,{r,y,cls,html=''}){const c=d.createElement('div');c.className='disc '+cls;c.style.cssText=`width:${2*r}px;height:${2*r}px;left:${-r}px;top:${y-r}px`;c.innerHTML=html;host.appendChild(c);return c}
+function place(arr,word,center){word=[...word];const st=center-Math.floor(word.length/2);word.forEach((ch,k)=>arr[(st+k+N*4)%N]=ch);return arr}
+let built=-1;
+function build(){
+  const big=innerWidth>=960?1:0;if(big===built)return;built=big;
+  jar.innerHTML=ped.innerHTML=ringHost.innerHTML='';
+  const R=big?96:78,lidR=R+5,lidH=Math.round(R*.56),bodyH=Math.round(R*1.18),H=lidH+bodyH,top=-H/2;
+  jar.style.setProperty('--fs',(big?19:14)+'px');jar.style.setProperty('--fss',(big?7.5:5.5)+'px');
+  const lab=place(place(Array(N).fill(' '),'VELARÉ',0),'NUIT',N/2);
+  const sm=place(Array(N).fill(' '),'SAFFRON·CERAMIDE',0);
+  faces=[...cyl(jar,{r:lidR,h:lidH,y:top,cls:'lid'}),...cyl(jar,{r:R,h:bodyH,y:top+lidH,cls:'body',label:lab,small:sm})];
+  disc(jar,{r:lidR,y:top,cls:'cap',html:'<span>V</span>'}).style.setProperty('--mono',(big?64:46)+'px');
+  // pedestal
+  const pR=Math.round(R*1.65),pH=big?26:20,pY=H/2+(big?34:26);
+  const pf=cyl(ped,{r:pR,h:pH,y:pY,cls:'ped'});
+  pf.forEach(f=>{const c=Math.cos((f.a+40)*Math.PI/180);f.s.style.opacity=(.55-.5*Math.max(0,c)).toFixed(2)});
+  disc(ped,{r:pR,y:pY,cls:'pedtop'});
+  const sh=disc(ped,{r:R*1.1,y:pY-1,cls:''});sh.className='jshadow';
+  const ring=disc(ringHost,{r:pR+30,y:pY+pH/2,cls:''});ring.className='halo-ring';
+}
+build();addEventListener('resize',build);
+let rot=-12,tx=-18,ty=0,cx=-18,cy=0,last=-1e5,vis=true,raf,prev=0;
+addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;tx=-18+(e.clientY/innerHeight-.5)*-12;ty=(e.clientX/innerWidth-.5)*22;last=performance.now()},{passive:true});
+function shade(r){for(const f of faces){const c=Math.cos((f.a+r+38)*Math.PI/180);f.s.style.opacity=(.6-.58*Math.max(0,c)).toFixed(3)}}
+function frame(t){if(!vis)return;const dt=Math.min(t-(prev||t),50);prev=t;rot+=dt*.018;
+  const target=rot+scrollY*.12;if(t-last>2500){tx=-18+Math.sin(t/2600)*4;ty=Math.sin(t/3200)*8}
+  cx+=(tx-cx)*.05;cy+=(ty-cy)*.05;jar.style.setProperty('--rot',target.toFixed(2)+'deg');tilt.style.setProperty('--rx',cx.toFixed(2)+'deg');tilt.style.setProperty('--ry',cy.toFixed(2)+'deg');shade(target);raf=requestAnimationFrame(frame)}
+if(reduce){shade(-12)}else new IntersectionObserver(([e])=>{vis=e.isIntersecting;cancelAnimationFrame(raf);prev=0;if(vis)raf=requestAnimationFrame(frame)}).observe(stage);
+
+/* gold dust canvas */
+const cv=$('#dust'),ctx=cv.getContext('2d');let W,Hh,P=[],dvis=true,draf;
+function size(){const dpr=Math.min(devicePixelRatio||1,2);W=cv.offsetWidth;Hh=cv.offsetHeight;cv.width=W*dpr;cv.height=Hh*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);const n=Math.round(Math.min(90,W*Hh/12000));P=Array.from({length:n},()=>({x:Math.random()*W,y:Math.random()*Hh,r:Math.random()*1.6+.3,vy:-(Math.random()*.25+.05),vx:(Math.random()-.5)*.12,ph:Math.random()*6.28,b:Math.random()<.12}))}
+function dust(t){if(!dvis)return;ctx.clearRect(0,0,W,Hh);for(const p of P){p.x+=p.vx;p.y+=p.vy;if(p.y<-10){p.y=Hh+10;p.x=Math.random()*W}const a=.35+.45*Math.sin(t/900+p.ph);if(p.b){const g=ctx.createRadialGradient(p.x,p.y,0,p.x,p.y,p.r*9);g.addColorStop(0,`rgba(241,221,164,${a*.25})`);g.addColorStop(1,'rgba(241,221,164,0)');ctx.fillStyle=g;ctx.beginPath();ctx.arc(p.x,p.y,p.r*9,0,7);ctx.fill()}ctx.fillStyle=`rgba(241,221,164,${a})`;ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,7);ctx.fill()}draf=requestAnimationFrame(dust)}
+size();addEventListener('resize',size);
+if(!reduce)new IntersectionObserver(([e])=>{dvis=e.isIntersecting;cancelAnimationFrame(draf);if(dvis)draf=requestAnimationFrame(dust)}).observe(cv);
+
+/* card tilt */
+if(matchMedia('(hover:hover)').matches&&!reduce)$$('.tcard').forEach(c=>{c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;c.style.transform=`perspective(900px) rotateX(${(y-.5)*-9}deg) rotateY(${(x-.5)*11}deg) translateY(-4px)`;c.style.setProperty('--mx',x*100+'%');c.style.setProperty('--my',y*100+'%')});c.addEventListener('pointerleave',()=>c.style.transform='')});
+
+/* FAQ */
+$$('.qa button').forEach(b=>b.addEventListener('click',()=>{const q=b.parentElement,open=!q.classList.contains('open');$$('.qa.open').forEach(o=>{o.classList.remove('open');o.querySelector('button').setAttribute('aria-expanded','false')});if(open){q.classList.add('open');b.setAttribute('aria-expanded','true')}}));
+
+/* sticky */
+const sticky=$('#sticky');let hv=true,fv=false;const up=()=>sticky.classList.toggle('show',!hv&&!fv);
+new IntersectionObserver(([e])=>{hv=e.isIntersecting||e.boundingClientRect.top>0;up()}).observe($('#heroCta'));
+new IntersectionObserver(([e])=>{fv=e.isIntersecting;up()},{threshold:.15}).observe($('#buy'));
+
+/* toast + code */
+const toast=$('#toast');let tt;const say=m=>{toast.textContent=m;toast.classList.add('show');clearTimeout(tt);tt=setTimeout(()=>toast.classList.remove('show'),2200)};
+$('#code').addEventListener('click',()=>{(navigator.clipboard?navigator.clipboard.writeText('NUIT10'):Promise.reject()).then(()=>say('Code NUIT10 copied ✦')).catch(()=>say('Use code NUIT10 at checkout'))});
+
+/* bag */
+const sheet=$('#sheet'),bd=$('#backdrop');let q=1;const PR=1149;
+const render=()=>{$('#qv').textContent=q;$('#tot').textContent='₹'+(PR*q).toLocaleString('en-IN')};
+const open=()=>{sheet.classList.add('open');bd.classList.add('open');sheet.setAttribute('aria-hidden','false');setTimeout(()=>$('#sheetX').focus(),300)};
+const close=()=>{sheet.classList.remove('open');bd.classList.remove('open');sheet.setAttribute('aria-hidden','true')};
+$$('[data-buy]').forEach(b=>b.addEventListener('click',e=>{e.preventDefault();open()}));
+$('#sheetX').addEventListener('click',close);bd.addEventListener('click',close);addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+$('#qm').addEventListener('click',()=>{q=Math.max(1,q-1);render()});$('#qp').addEventListener('click',()=>{q=Math.min(9,q+1);render()});
+$('#checkout').addEventListener('click',e=>{e.currentTarget.textContent='Demo only — no order placed ✦'});
+})();
+</script>
+</body>
+</html>
+<script async id="netlify-rum-container" src="../.netlify/scripts/rum" data-netlify-rum-site-id="7bfa7ee9-66be-45f3-b403-5e490a852608" data-netlify-deploy-branch="" data-netlify-deploy-context="deploy-preview" data-netlify-cwv-token="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzaXRlX2lkIjoiN2JmYTdlZTktNjZiZS00NWYzLWI0MDMtNWU0OTBhODUyNjA4IiwiYWNjb3VudF9pZCI6IjZiMGEwZWU4YWI1ZWY3YWE4ZTdkZWFiNiIsImRlcGxveV9pZCI6IjZiMTM1MmNhN2I4ZWVhMTBjNTU5M2I5OSIsImlzcyI6Im5ldGxpZnkifQ.eTcDOEpGP90CVZ7lVZZyJi2MJZGIOG2QH6gQRuqC1uk"></script>
+<script async src="../.netlify/scripts/hud@variant=public" data-nf-variant="public" data-netlify-site-id="7bfa7ee9-66be-45f3-b403-5e490a852608" data-app-host="app.netlify.com" data-account-tier="free"></script>

@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /thanks
+Disallow: /social/
+
+Sitemap: https://thelandinglabworks.in/sitemap.xml

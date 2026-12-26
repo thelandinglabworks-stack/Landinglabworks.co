@@ -1,0 +1,71 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lumen AI · Answers from your own business data (sample)</title><meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#020205;--b:#2563ff;--mut:#8b90a3;--line:#ffffff1f}
+*{box-sizing:border-box;margin:0}body{background:var(--bg);color:#fff;font:300 16px/1.6 Outfit,sans-serif;overflow-x:hidden}a{color:inherit;text-decoration:none}
+.w{width:min(1180px,92vw);margin:auto}
+nav{display:flex;justify-content:space-between;align-items:center;padding:22px 0;position:relative;z-index:3}
+.lg{font-weight:500;font-size:22px}.lg sup{font-size:12px}
+.nl{display:flex;gap:26px;font-size:13px;color:var(--mut)}.nl a:hover,.nl .on{color:#fff}
+header{position:relative;min-height:640px;overflow:hidden;border-bottom:1px solid #ffffff0d}
+.sweep{position:absolute;left:-20%;right:-20%;top:150px;height:380px;background:radial-gradient(60% 40% at 80% 60%,#fff 0,#9ab4ff 12%,#2563ff 30%,#0b1f80 55%,transparent 70%);filter:blur(18px);transform:rotate(-8deg);animation:sw 9s ease-in-out infinite alternate}
+@keyframes sw{to{transform:rotate(-4deg) translateX(-6%)}}
+h1{position:relative;z-index:2;font-weight:300;font-size:clamp(50px,7vw,96px);line-height:1.02;letter-spacing:-.03em;margin-top:120px}
+.person{position:relative;z-index:2;display:flex;gap:14px;align-items:center;margin-top:120px}.av{width:50px;height:50px;border-radius:50%;background:linear-gradient(135deg,#9ab4ff,#2563ff);display:grid;place-items:center;font-weight:500}
+.person b{font-weight:500;display:block}.person span{color:#b8bdd0;font-size:14px}
+.badge{position:absolute;right:4%;bottom:40px;z-index:2;width:120px;height:120px;animation:spin 18s linear infinite}
+.badge text{fill:#fff;font-size:11px;letter-spacing:4px}@keyframes spin{to{transform:rotate(360deg)}}
+.star{position:absolute;right:calc(4% + 48px);bottom:88px;z-index:3;font-size:22px}
+section{padding:120px 0}
+h2{font-weight:300;font-size:clamp(38px,5vw,66px);line-height:1.05;letter-spacing:-.02em}
+.caps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:50px}
+.cap{border:1px solid var(--line);border-radius:22px;padding:24px;min-height:250px;position:relative;transition:.4s;cursor:pointer;background:#07070c}
+.cap .n{font-size:44px;font-weight:200}.cap h3{font-weight:500;font-size:19px;margin:18px 0 8px}.cap p{color:#b8bdd0;font-size:14.5px}
+.cap:after{content:"✦";position:absolute;right:20px;bottom:18px;color:#cfd6ee}
+.cap:hover,.cap.on{background:linear-gradient(160deg,#2563ff,#0b1f80 60%,#07070c);border-color:#2563ff}
+.chat{margin-top:50px;border:1px solid var(--line);border-radius:22px;background:#07070c;padding:26px;max-width:760px}
+.msg{padding:12px 16px;border-radius:16px;margin:10px 0;max-width:80%;font-size:15px}.me{background:#16182a;margin-left:auto}.ai{background:linear-gradient(135deg,#1b2b8a,#0e1330);border:1px solid #2563ff55}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}.chips button{background:transparent;border:1px solid var(--line);color:#cfd6ee;border-radius:999px;padding:8px 14px;font:400 13px Outfit;cursor:pointer}.chips button:hover{border-color:#2563ff;color:#fff}
+.team{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:50px}
+.tm{border:1px solid var(--line);border-radius:22px;overflow:hidden;background:#07070c;transition:.4s}
+.tm .ph{height:240px;display:grid;place-items:center;font-size:56px;font-weight:200;color:#ffffffcc;filter:grayscale(1);transition:.4s}.tm:hover .ph{filter:none}
+.tm .in{padding:16px 18px;display:flex;justify-content:space-between;align-items:center}.tm b{font-weight:500;display:block}.tm span{color:var(--mut);font-size:13px}
+.tm:hover .in{background:linear-gradient(90deg,#2563ff,#0b1f80)}
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:50px}
+.pl{border:1px solid var(--line);border-radius:22px;padding:28px;background:#07070c;display:flex;flex-direction:column;gap:12px}.pl .pr{font-size:44px;font-weight:200}.pl ul{list-style:none;padding:0;color:#b8bdd0;font-size:14.5px;display:grid;gap:6px}.pl li:before{content:"✦ ";color:#9ab4ff}
+.pl.hl{border-color:#2563ff;box-shadow:0 30px 80px -30px #2563ff}
+.btn{display:inline-block;text-align:center;border-radius:999px;padding:12px 22px;font:500 14px Outfit;border:1px solid #ffffff44;transition:.25s}.btn:hover,.btn.f{background:#fff;color:#000}
+footer{border-top:1px solid #ffffff0d;padding:40px 0 60px;display:flex;justify-content:space-between;color:var(--mut);font-size:13px;flex-wrap:wrap;gap:10px}
+@media(max-width:900px){.nl{display:none}.caps,.team,.plans{grid-template-columns:1fr 1fr}h1{margin-top:80px}}
+@media(max-width:560px){.caps,.team,.plans{grid-template-columns:1fr}.badge{width:90px;height:90px}.star{right:calc(4% + 34px);bottom:74px}}
+</style></head><body>
+<!--LLW-BANNER--><div style="position:relative;z-index:9999;background:#111;color:#eee;font:500 12.5px/1.4 system-ui,sans-serif;text-align:center;padding:8px 12px">Sample website by <b>The Landing Lab Works</b> · fake brand, made to show this style · <a style="color:#ffd27a;font-weight:700" href="https://wa.me/919344771089?text=Hi%20Priya%2C%20I%20saw%20your%20sample%20website%20and%20want%20one%20like%20it." target="_blank" rel="noopener">Want one like this? →</a></div>
+<header><div class="sweep"></div><div class="w"><nav><a class="lg" href="#">lumen<sup>*</sup></a><div class="nl"><a class="on" href="#">About</a><a href="#caps">Capabilities</a><a href="#demo">Demo</a><a href="#team">Team</a><a href="#plans">Plans</a></div><a class="btn" href="#plans" style="padding:8px 16px;font-size:13px">Book a demo</a></nav>
+<h1>Ask your business<br>anything.</h1>
+<div class="person"><div class="av">AR</div><div><b>Ananya Rao</b><span>Founder, Lumen (example)</span></div></div></div>
+<svg class="badge" viewBox="0 0 120 120"><defs><path id="c" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0"/></defs><text><textPath href="#c">lumen · lumen · lumen · lumen ·</textPath></text></svg><span class="star">✦</span></header>
+<section id="caps"><div class="w"><h2 class="rv">What Lumen does<br>for your team</h2>
+<div class="caps"><div class="cap on rv"><div class="n">01</div><h3>Connects your data</h3><p>Sheets, Shopify, Tally and WhatsApp orders in one place.</p></div><div class="cap rv"><div class="n">02</div><h3>Answers in seconds</h3><p>Ask "Which product sold best in Chennai?" and get a clear chart.</p></div><div class="cap rv"><div class="n">03</div><h3>Weekly briefing</h3><p>A short summary every Monday of what changed and why.</p></div><div class="cap rv"><div class="n">04</div><h3>Private by design</h3><p>Your data stays yours. Nothing is used to train public models.</p></div></div></div></section>
+<section id="demo" style="padding-top:0"><div class="w"><h2 class="rv">Try a question</h2>
+<div class="chat rv"><div class="msg ai">Hi! I'm Lumen. Tap a question below to see how I answer (sample data).</div><div id="log"></div><div class="chips" id="chips"></div></div></div></section>
+<section id="team" style="padding-top:0"><div class="w"><h2 class="rv">Our founding team</h2><p style="color:var(--mut);margin-top:8px">Example team. Real sites use real photos only.</p>
+<div class="team"><div class="tm rv"><div class="ph" style="background:linear-gradient(160deg,#3a3f55,#0e1020)">AR</div><div class="in"><div><b>Ananya Rao</b><span>Chief Executive</span></div>✦</div></div><div class="tm rv"><div class="ph" style="background:linear-gradient(160deg,#4a4f66,#11131f)">VK</div><div class="in"><div><b>Vikram K.</b><span>Chief Technology</span></div>✦</div></div><div class="tm rv"><div class="ph" style="background:linear-gradient(160deg,#55586a,#141622)">MS</div><div class="in"><div><b>Meera S.</b><span>Head of Product</span></div>✦</div></div><div class="tm rv"><div class="ph" style="background:linear-gradient(160deg,#3d4256,#0c0e18)">JD</div><div class="in"><div><b>Joel D.</b><span>Head of Data</span></div>✦</div></div></div></div></section>
+<section id="plans" style="padding-top:0"><div class="w"><h2 class="rv">Plans</h2><div class="plans">
+<div class="pl rv"><b>Starter</b><div class="pr">₹1,999<small style="font-size:14px">/mo</small></div><ul><li>2 data sources</li><li>100 questions a month</li></ul><a class="btn" href="#" data-wa="Hi, Lumen Starter plan (sample).">Start trial</a></div>
+<div class="pl hl rv"><b>Growth</b><div class="pr">₹4,999<small style="font-size:14px">/mo</small></div><ul><li>10 data sources</li><li>Unlimited questions</li><li>Monday briefing</li></ul><a class="btn f" href="#" data-wa="Hi, Lumen Growth plan (sample).">Book a demo</a></div>
+<div class="pl rv"><b>Enterprise</b><div class="pr">Custom</div><ul><li>On-premise option</li><li>Dedicated support</li></ul><a class="btn" href="#" data-wa="Hi, Lumen Enterprise (sample).">Talk to us</a></div></div><p style="color:var(--mut);font-size:13px;margin-top:14px">Example prices.</p></div></section>
+<div class="w"><footer><span>© 2026 Lumen AI (example brand)</span><span>About · Plans · Privacy</span></footer></div>
+<script>
+const Q=[['Which product sold best last month?','<b>Rose Gold Kit</b> sold 412 units, up 18% from the month before. Most orders came from Instagram on weekends. (sample data)'],['Why did sales drop on Tuesday?','Your Meta ads paused at 11 AM because the daily budget ran out. Orders came back once it reset. (sample data)'],['Who are my top 5 repeat buyers?','5 customers ordered 3+ times. Want me to draft a thank-you WhatsApp for them? (sample data)']];
+const chips=document.getElementById('chips'),log=document.getElementById('log');
+chips.innerHTML=Q.map((q,i)=>`<button data-i="${i}">${q[0]}</button>`).join('');
+chips.onclick=e=>{const b=e.target.closest('button');if(!b)return;const q=Q[b.dataset.i];log.innerHTML+=`<div class="msg me">${q[0]}</div><div class="msg ai">Thinking…</div>`;setTimeout(()=>{log.lastElementChild.innerHTML=q[1]},700)};
+document.querySelectorAll('.cap').forEach(c=>c.onmouseenter=()=>document.querySelectorAll('.cap').forEach(x=>x.classList.toggle('on',x===c)));
+</script>
+<style>html,body{overflow-x:clip}.rv{opacity:0;transform:translateY(28px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}.rv.in{opacity:1;transform:none}</style>
+<script>
+document.querySelectorAll('[data-wa]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();window.open('https://wa.me/919344771089?text='+encodeURIComponent('[Sample site test] '+a.dataset.wa),'_blank','noopener')}));
+(()=>{const els=document.querySelectorAll('.rv');if(!('IntersectionObserver' in window)){els.forEach(e=>e.classList.add('in'));return}const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.1});els.forEach(el=>io.observe(el))})();
+</script></body></html>

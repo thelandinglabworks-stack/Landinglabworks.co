@@ -1,0 +1,532 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- This site is hosted on Netlify. Anyone can build and deploy a site
+     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=7bfa7ee9-66be-45f3-b403-5e490a852608
+     Netlify hosting facts for this site: static/SSR served via Netlify Edge. -->
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AURIK Pods Pro — Hybrid ANC Wireless Earbuds</title>
+<meta name="description" content="AURIK Pods Pro: hybrid active noise cancellation, 50-hour battery and low-latency game mode. ₹2,999.">
+<meta name="theme-color" content="#07080D">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#07080D;--bg2:#0D0F17;--card:#11131D;--ink:#EEF1FF;--muted:#9BA1BD;--dim:#626885;
+  --cy:#5CF2FF;--vi:#8B5CFF;--pk:#FF5CD6;--line:rgba(160,170,255,.14);
+  --c1:#1B1E2B;--c2:#4A5178;--c3:#10121A;
+  --r:24px;--ease:cubic-bezier(.2,.8,.2,1);
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;background:var(--bg)}
+body{font-family:'Space Grotesk',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;font-size:16px;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+a{color:inherit}button{font:inherit;color:inherit}
+.wrap{width:min(1160px,100% - 36px);margin-inline:auto}
+h1,h2,h3{font-weight:600;line-height:1;letter-spacing:-.04em}
+h2{font-size:clamp(36px,7.6vw,64px)}
+h3{font-size:21px;letter-spacing:-.02em;line-height:1.15}
+.grad{background:linear-gradient(100deg,var(--cy),var(--vi) 55%,var(--pk));-webkit-background-clip:text;background-clip:text;color:transparent}
+section{padding:84px 0;position:relative}
+@media(min-width:960px){section{padding:120px 0}}
+.kick{display:inline-flex;align-items:center;gap:10px;font-size:12px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--cy);margin-bottom:16px}
+.kick::before{content:"";width:8px;height:8px;border-radius:2px;background:var(--cy);box-shadow:0 0 12px var(--cy)}
+.sec-head{max-width:680px;margin-bottom:46px}
+.sec-head p{color:var(--muted);margin-top:16px;font-size:17px}
+.center{text-align:center;margin-inline:auto}
+.tiny{font-size:12.5px;color:var(--dim)}
+
+.btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:10px;height:58px;padding:0 30px;border-radius:16px;font-weight:600;font-size:16px;text-decoration:none;border:0;cursor:pointer;transition:transform .25s var(--ease),box-shadow .25s;white-space:nowrap;isolation:isolate}
+.btn-glow{color:#06070C;background:linear-gradient(100deg,var(--cy),#9EF7FF 40%,var(--vi));box-shadow:0 0 0 1px rgba(255,255,255,.2) inset,0 14px 40px -10px rgba(92,242,255,.55)}
+.btn-glow:hover{transform:translateY(-2px);box-shadow:0 0 0 1px rgba(255,255,255,.3) inset,0 18px 50px -10px rgba(139,92,255,.7)}
+.btn-line{background:rgba(255,255,255,.04);border:1px solid var(--line);color:var(--ink)}
+.btn-line:hover{border-color:rgba(92,242,255,.5)}
+.btn .arr{transition:transform .3s var(--ease)}.btn:hover .arr{transform:translateX(4px)}
+
+.hdr{position:fixed;top:0;left:0;right:0;z-index:60}
+.announce{height:34px;display:flex;align-items:center;justify-content:center;font-size:12.5px;font-weight:500;letter-spacing:.04em;background:linear-gradient(90deg,#1A1440,#0B2A3A);color:#CFEFFF;overflow:hidden;transition:height .3s,opacity .3s;text-align:center;padding:0 10px}
+.announce b{color:var(--cy)}
+.announce .lg{display:none}@media(min-width:700px){.announce .lg{display:inline}.announce .sm{display:none}}
+.hdr.scrolled .announce{height:0;opacity:0}
+.bar{transition:background .3s,backdrop-filter .3s}
+.hdr.scrolled .bar{background:rgba(7,8,13,.75);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);box-shadow:0 1px 0 var(--line)}
+.bar-in{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:22px;letter-spacing:.2em;text-decoration:none}
+.logo i{width:22px;height:22px;border-radius:7px;background:conic-gradient(from 200deg,var(--cy),var(--vi),var(--pk),var(--cy));box-shadow:0 0 16px rgba(92,242,255,.5);position:relative}
+.logo i::after{content:"";position:absolute;inset:6px;border-radius:50%;background:var(--bg)}
+.nav{display:none;gap:30px;font-size:14.5px;color:var(--muted)}
+.nav a{text-decoration:none}.nav a:hover{color:var(--ink)}
+.hdr-buy{height:42px;padding:0 18px;font-size:14px;border-radius:12px}
+@media(min-width:960px){.nav{display:flex}}
+
+/* hero */
+.hero{position:relative;isolation:isolate;overflow:hidden;padding:118px 0 40px;background:radial-gradient(ellipse 60% 45% at 75% 35%,rgba(139,92,255,.25),transparent 70%),radial-gradient(ellipse 50% 40% at 20% 80%,rgba(92,242,255,.12),transparent 70%),var(--bg)}
+.floor{position:absolute;left:-50%;right:-50%;bottom:-10%;height:60%;z-index:-1;background-image:linear-gradient(rgba(92,242,255,.22) 1px,transparent 1px),linear-gradient(90deg,rgba(92,242,255,.22) 1px,transparent 1px);background-size:60px 60px;transform:perspective(500px) rotateX(70deg);transform-origin:50% 100%;-webkit-mask:linear-gradient(0deg,#000 10%,transparent 85%);mask:linear-gradient(0deg,#000 10%,transparent 85%);animation:floor 3s linear infinite}
+@keyframes floor{to{background-position:0 60px,0 0}}
+.hero-grid{display:grid;grid-template-areas:"head" "visual" "body"}
+@media(min-width:960px){.hero{padding:150px 0 90px}.hero-grid{grid-template-columns:1fr 1fr;grid-template-areas:"head visual" "body visual";column-gap:40px;align-items:center}.hero-head{align-self:end}.hero-body{align-self:start}}
+.hero-head{grid-area:head}.hero-body{grid-area:body}.stage{grid-area:visual}
+.pill{display:inline-flex;align-items:center;gap:10px;padding:6px 14px 6px 6px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.03);font-size:13px;color:var(--muted);margin-bottom:22px}
+.pill b{color:#06070C;background:var(--cy);border-radius:999px;padding:2px 10px;font-size:11px;letter-spacing:.08em}
+.hero h1{font-size:clamp(50px,12.6vw,104px)}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.06em}
+.hero h1 .ln>span{display:inline-block;transform:translateY(105%);animation:rise 1s var(--ease) forwards}
+.hero h1 .ln:nth-child(2)>span{animation-delay:.12s}
+@keyframes rise{to{transform:none}}
+.fu{opacity:0;transform:translateY(16px);animation:fu .8s var(--ease) forwards}
+@keyframes fu{to{opacity:1;transform:none}}
+.sub{font-size:17.5px;color:var(--muted);max-width:500px}
+.rating{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin-top:18px;font-size:14px;color:var(--muted)}
+.rating strong{color:var(--ink)}
+.stars{color:#FFD15C;letter-spacing:2px}
+.price{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 12px;margin:22px 0 18px}
+.now{font-size:46px;font-weight:600;letter-spacing:-.04em;line-height:1}
+.mrp{color:var(--dim);text-decoration:line-through}
+.save{font-size:12px;font-weight:700;color:#06070C;background:var(--cy);padding:4px 10px;border-radius:8px}
+.tax{width:100%;font-size:12.5px;color:var(--dim)}
+.swatches{display:flex;align-items:center;gap:12px;margin:0 0 20px;flex-wrap:wrap}
+.swatches span{font-size:13px;color:var(--muted);min-width:110px}
+.sw{width:34px;height:34px;border-radius:50%;border:2px solid transparent;cursor:pointer;padding:3px;background-clip:content-box;transition:transform .2s var(--ease),border-color .2s}
+.sw[aria-pressed="true"]{border-color:var(--cy);transform:scale(1.1)}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px}
+.cta-row .btn-glow{flex:1 1 220px}
+@media(min-width:960px){.cta-row .btn-glow{flex:0 0 auto;min-width:230px}}
+.trust{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:22px;font-size:13px;color:var(--muted)}
+.trust span{display:inline-flex;align-items:center;gap:7px}
+.trust span::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--cy);box-shadow:0 0 8px var(--cy)}
+
+/* 3D case */
+.stage{position:relative;height:440px;perspective:1100px;display:grid;place-items:center;margin:4px 0}
+@media(min-width:960px){.stage{height:620px}}
+.halo{position:absolute;left:50%;top:50%;width:360px;height:360px;margin:-180px 0 0 -180px;border-radius:50%;background:conic-gradient(from 0deg,rgba(92,242,255,.0),rgba(92,242,255,.5),rgba(139,92,255,.5),rgba(255,92,214,.4),rgba(92,242,255,0));filter:blur(40px);opacity:.6;animation:spin 10s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.ring3{position:absolute;left:50%;top:50%;width:300px;height:300px;margin:-150px 0 0 -150px;border-radius:50%;border:1px solid rgba(92,242,255,.25);transform:rotateX(74deg);box-shadow:0 0 40px rgba(92,242,255,.2),inset 0 0 40px rgba(92,242,255,.15)}
+.ring3::after{content:"";position:absolute;inset:30px;border-radius:50%;border:1px dashed rgba(139,92,255,.35)}
+@media(min-width:960px){.ring3{width:440px;height:440px;margin:-220px 0 0 -220px;top:58%}.halo{width:520px;height:520px;margin:-260px 0 0 -260px}}
+.tilt{position:relative;width:0;height:0;transform-style:preserve-3d;transform:rotateX(var(--rx,-14deg)) rotateY(var(--ry,0deg))}
+.flt{position:absolute;left:0;top:0;transform-style:preserve-3d;animation:flt 5s ease-in-out infinite}
+@keyframes flt{0%,100%{transform:translateY(-10px)}50%{transform:translateY(10px)}}
+#case{position:absolute;left:0;top:0;transform-style:preserve-3d}
+.grp{position:absolute;left:0;top:0;transform-style:preserve-3d}
+.ly{position:absolute;background:linear-gradient(90deg,var(--c3),color-mix(in srgb,var(--c1) 70%,var(--c3)) 50%,var(--c3))}
+.ly.body{border-radius:0 0 56px 56px/0 0 50px 50px}
+.ly.lid{border-radius:56px 56px 0 0/50px 50px 0 0}
+.ly.front.body{background:radial-gradient(ellipse 60% 50% at 30% 20%,rgba(255,255,255,.25),transparent 60%),linear-gradient(165deg,var(--c2),var(--c1) 65%);box-shadow:inset 0 -6px 14px rgba(0,0,0,.25)}
+.ly.front.lid{background:radial-gradient(ellipse 70% 80% at 30% 30%,rgba(255,255,255,.35),transparent 60%),linear-gradient(165deg,var(--c2),var(--c1) 80%);box-shadow:inset 0 -2px 0 rgba(0,0,0,.35)}
+.ly.back{background:linear-gradient(195deg,var(--c2),var(--c1))}
+.led{position:absolute;left:50%;top:26px;width:7px;height:7px;margin-left:-3.5px;border-radius:50%;background:var(--cy);box-shadow:0 0 10px var(--cy),0 0 20px var(--cy);animation:led 2s ease-in-out infinite}
+@keyframes led{50%{opacity:.35}}
+.brand{position:absolute;left:0;right:0;bottom:16px;text-align:center;font-size:9px;letter-spacing:.42em;padding-left:.42em;font-weight:600;color:color-mix(in srgb,var(--c2) 60%,#fff 40%);opacity:.7}
+.plane{position:absolute;-webkit-backface-visibility:hidden;backface-visibility:hidden}
+.wells{background:radial-gradient(ellipse 18% 30% at 30% 50%,#000 70%,#222 100%),radial-gradient(ellipse 18% 30% at 70% 50%,#000 70%,#222 100%),linear-gradient(#2A2D3D,#16182A);border-radius:30px}
+.under{background:radial-gradient(ellipse 60% 50% at 50% 50%,#2C3048,#14161F);border-radius:30px}
+.bud{position:absolute;width:40px;height:92px;left:-20px;top:-46px;transform-style:preserve-3d}
+.bud::before{content:"";position:absolute;left:0;top:0;width:40px;height:40px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff,color-mix(in srgb,var(--c2) 70%,#fff) 30%,var(--c1) 80%);box-shadow:0 0 0 3px rgba(0,0,0,.25) inset}
+.bud::after{content:"";position:absolute;left:13px;top:30px;width:16px;height:60px;border-radius:9px;background:linear-gradient(90deg,var(--c1),var(--c2) 45%,var(--c1))}
+.bud i{position:absolute;left:12px;top:12px;width:16px;height:16px;border-radius:50%;background:radial-gradient(circle,#333 30%,#111);z-index:1}
+.glowpop{position:absolute;left:-60px;top:-60px;width:120px;height:120px;border-radius:50%;background:radial-gradient(circle,rgba(92,242,255,.55),transparent 65%);opacity:0}
+.tagc{position:absolute;z-index:4;padding:9px 14px;border-radius:12px;background:rgba(17,19,29,.75);border:1px solid var(--line);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);font-size:12.5px;color:var(--muted);white-space:nowrap;animation:tg 6s ease-in-out infinite}
+.tagc b{color:var(--ink);font-size:15px;display:block;line-height:1.1}
+.tagc.t1{left:0;top:10%}.tagc.t2{right:0;top:48%;animation-delay:-2s}.tagc.t3{left:4%;bottom:6%;animation-delay:-4s}
+@keyframes tg{50%{translate:0 -10px}}
+
+.marquee{border-block:1px solid var(--line);overflow:hidden;padding:18px 0;background:var(--bg2)}
+.mq{display:flex;width:max-content;animation:mq 30s linear infinite}
+.mq span{display:inline-flex;align-items:center;gap:26px;padding-right:26px;font-size:20px;font-weight:500;color:var(--muted);white-space:nowrap}
+.mq span::after{content:"";width:6px;height:6px;border-radius:50%;background:var(--vi);box-shadow:0 0 10px var(--vi)}
+@keyframes mq{to{transform:translateX(-50%)}}
+.js .reveal{opacity:0;transform:translateY(30px);transition:opacity .9s var(--ease),transform .9s var(--ease);transition-delay:var(--d,0s)}
+.js .reveal.in{opacity:1;transform:none}
+
+/* ANC */
+.anc{display:grid;gap:24px;border:1px solid var(--line);border-radius:30px;background:linear-gradient(180deg,#0E1020,#0A0B12);padding:22px;overflow:hidden}
+@media(min-width:900px){.anc{grid-template-columns:1.4fr 1fr;padding:30px;align-items:center}}
+.wave{position:relative;height:240px;border-radius:20px;background:radial-gradient(ellipse at 50% 50%,rgba(139,92,255,.12),transparent 70%),#06070C;border:1px solid var(--line);overflow:hidden}
+.wave canvas{width:100%;height:100%;display:block}
+.db{position:absolute;left:16px;top:14px;font-size:12px;color:var(--muted);letter-spacing:.06em}
+.db b{display:block;font-size:34px;color:var(--ink);letter-spacing:-.03em;line-height:1.1;font-variant-numeric:tabular-nums}
+.modes{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:6px;border-radius:16px;background:rgba(255,255,255,.04);border:1px solid var(--line);margin-bottom:18px}
+.mode{height:46px;border-radius:12px;border:0;background:transparent;color:var(--muted);font-weight:600;cursor:pointer;transition:all .25s var(--ease);font-size:14px}
+.mode[aria-pressed="true"]{background:linear-gradient(100deg,var(--cy),var(--vi));color:#06070C}
+.anc p{color:var(--muted)}
+.anc h3{font-size:26px;margin-bottom:10px}
+
+/* specs */
+.specs{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+@media(min-width:900px){.specs{grid-template-columns:repeat(3,1fr);gap:16px}}
+.spec{position:relative;border-radius:var(--r);padding:24px 20px;background:var(--card);border:1px solid var(--line);overflow:hidden;transition:transform .4s var(--ease),border-color .4s}
+.spec:hover{transform:translateY(-4px);border-color:rgba(92,242,255,.4)}
+.spec::after{content:"";position:absolute;right:-40px;top:-40px;width:120px;height:120px;border-radius:50%;background:radial-gradient(circle,rgba(139,92,255,.25),transparent 70%)}
+.spec b{display:block;font-size:clamp(38px,8vw,56px);font-weight:600;letter-spacing:-.05em;line-height:1}
+.spec b small{font-size:.4em;letter-spacing:0;margin-left:4px;color:var(--cy)}
+.spec>span{display:block;margin-top:10px;color:var(--muted);font-size:14.5px}
+
+/* bento */
+.bento{display:grid;gap:14px}
+@media(min-width:900px){.bento{grid-template-columns:repeat(3,1fr);grid-auto-rows:minmax(220px,auto);gap:16px}.b-big{grid-column:span 2}}
+.bc{position:relative;border-radius:var(--r);padding:26px;background:var(--card);border:1px solid var(--line);overflow:hidden;min-height:220px;display:flex;flex-direction:column;justify-content:flex-end}
+.bc p{color:var(--muted);margin-top:8px}
+.bvis{position:absolute;inset:0;pointer-events:none}
+.eq{position:absolute;right:26px;top:26px;display:flex;align-items:flex-end;gap:5px;height:80px}
+.eq i{width:8px;border-radius:4px;background:linear-gradient(var(--cy),var(--vi));animation:eq 1s ease-in-out infinite alternate}
+@keyframes eq{from{height:12%}to{height:100%}}
+.batt{position:absolute;right:26px;top:26px;width:120px;height:52px;border-radius:12px;border:2px solid var(--muted);padding:5px}
+.batt::after{content:"";position:absolute;right:-8px;top:16px;width:5px;height:16px;border-radius:0 3px 3px 0;background:var(--muted)}
+.batt i{display:block;height:100%;border-radius:6px;background:linear-gradient(90deg,#4AFFA0,var(--cy));width:0;animation:charge 3s ease-in-out infinite}
+@keyframes charge{0%{width:8%}80%,100%{width:100%}}
+.lat{position:absolute;right:26px;top:26px;font-size:46px;font-weight:600;letter-spacing:-.04em;color:var(--pk)}
+.drop{position:absolute;right:30px;top:24px;width:46px;height:60px;border-radius:0 50% 50% 50%;transform:rotate(45deg);background:linear-gradient(135deg,var(--cy),rgba(92,242,255,.2));animation:dr 2.4s ease-in-out infinite}
+@keyframes dr{50%{transform:rotate(45deg) translate(-6px,-6px)}}
+.bt{position:absolute;right:26px;top:22px;width:80px;height:80px}
+.bt i{position:absolute;inset:0;border-radius:50%;border:2px solid var(--vi);animation:ping 2.4s ease-out infinite;opacity:0}
+.bt i:nth-child(2){animation-delay:.8s}.bt i:nth-child(3){animation-delay:1.6s}
+@keyframes ping{from{transform:scale(.2);opacity:1}to{transform:scale(1);opacity:0}}
+
+/* compare */
+.cmp{max-width:900px;margin:0 auto;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:var(--card)}
+.cmp table{width:100%;border-collapse:collapse;font-size:14px}
+.cmp th,.cmp td{padding:16px 12px;text-align:left;border-bottom:1px solid var(--line)}
+.cmp tr:last-child td{border-bottom:0}
+.cmp thead th{font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim);font-weight:600}
+.cmp thead th.us{color:var(--cy)}
+.cmp .us{background:linear-gradient(180deg,rgba(92,242,255,.08),rgba(139,92,255,.06))}
+.cmp td{color:var(--muted)}.cmp td:first-child{color:var(--ink);width:36%}
+.cmp td.us{color:var(--ink);font-weight:600}
+@media(min-width:760px){.cmp th,.cmp td{padding:18px 26px;font-size:15px}}
+
+/* reviews */
+.rv{display:grid;gap:16px}
+@media(min-width:900px){.rv{grid-template-columns:repeat(3,1fr);gap:20px}}
+.rc{border-radius:var(--r);padding:26px;background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column;gap:14px}
+.rc blockquote{font-size:17px;line-height:1.5;flex:1}
+.who{display:flex;align-items:center;gap:12px;padding-top:14px;border-top:1px solid var(--line)}
+.av{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;font-weight:700;color:#06070C;background:linear-gradient(135deg,var(--cy),var(--vi))}
+.who b{display:block;font-size:15px}.who small{color:var(--muted);font-size:12.5px}
+.vb{margin-left:auto;font-size:11px;color:var(--cy);white-space:nowrap}
+
+/* faq */
+.faq{max-width:800px;margin:0 auto}
+.qa{border-bottom:1px solid var(--line)}
+.qa button{width:100%;display:flex;justify-content:space-between;align-items:center;gap:18px;padding:22px 0;background:none;border:0;text-align:left;font-weight:600;font-size:17px;cursor:pointer}
+.pl{flex:none;width:32px;height:32px;border-radius:10px;border:1px solid var(--line);position:relative;transition:transform .4s var(--ease),background .3s}
+.pl::before,.pl::after{content:"";position:absolute;left:50%;top:50%;width:12px;height:1.6px;margin:-.8px 0 0 -6px;background:var(--ink)}
+.pl::after{transform:rotate(90deg)}
+.qa.open .pl{transform:rotate(135deg);background:rgba(92,242,255,.15);border-color:var(--cy)}
+.ans{display:grid;grid-template-rows:0fr;transition:grid-template-rows .4s var(--ease)}
+.qa.open .ans{grid-template-rows:1fr}
+.ans>div{overflow:hidden}
+.ans p{padding:0 50px 22px 0;color:var(--muted)}
+
+/* final */
+.final{position:relative;isolation:isolate;overflow:hidden;border-radius:36px;padding:64px 22px 54px;text-align:center;border:1px solid var(--line);background:radial-gradient(ellipse 70% 60% at 50% 0%,rgba(92,242,255,.18),transparent 70%),radial-gradient(ellipse 60% 60% at 50% 110%,rgba(139,92,255,.3),transparent 70%),#0B0C14}
+.final h2{font-size:clamp(40px,8vw,76px)}
+.final p{color:var(--muted);margin:16px auto 6px;font-size:17px;max-width:520px}
+.code{display:inline-flex;gap:10px;align-items:center;margin:16px 0 26px;padding:11px 18px;border-radius:12px;border:1px dashed var(--cy);background:rgba(92,242,255,.06);font-weight:600;letter-spacing:.16em;cursor:pointer;color:var(--ink)}
+.code small{letter-spacing:0;color:var(--muted)}
+.final .btn{min-width:min(320px,100%)}
+
+.ftr{border-top:1px solid var(--line);margin-top:80px;padding:56px 0 120px;font-size:14.5px;background:#05060A}
+@media(min-width:960px){.ftr{padding-bottom:40px}}
+.fgrid{display:grid;gap:30px}
+@media(min-width:780px){.fgrid{grid-template-columns:1.4fr 1fr 1fr 1.3fr}}
+.ftr h4{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--cy);margin-bottom:12px;font-weight:600}
+.ftr ul{list-style:none;display:grid;gap:8px}
+.ftr a{text-decoration:none;color:var(--muted)}.ftr a:hover{color:var(--ink)}
+.ftr p,.ftr li{color:var(--muted)}
+.fbot{margin-top:40px;padding-top:20px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;font-size:12.5px;color:var(--dim)}
+
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:70;display:flex;align-items:center;gap:12px;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:rgba(7,8,13,.85);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);border-top:1px solid var(--line);transform:translateY(110%);transition:transform .5s var(--ease)}
+.sticky.show{transform:none}
+.sticky .sp{line-height:1.15}
+.sticky .sp b{font-size:21px;letter-spacing:-.03em}
+.sticky .sp s{color:var(--dim);font-size:13px;margin-left:4px}
+.sticky .sp small{display:block;font-size:11.5px;color:var(--muted)}
+.sticky .btn{flex:1;height:50px}
+.mini{width:30px;height:30px;border-radius:9px 9px 12px 12px;background:linear-gradient(165deg,var(--c2),var(--c1));flex:none;box-shadow:inset 0 -10px 0 -8px rgba(0,0,0,.4)}
+@media(min-width:960px){.sticky{display:none}}
+.backdrop{position:fixed;inset:0;background:rgba(0,0,0,.6);opacity:0;pointer-events:none;transition:opacity .3s;z-index:90}
+.backdrop.open{opacity:1;pointer-events:auto}
+.sheet{position:fixed;z-index:95;left:0;right:0;bottom:0;max-width:480px;margin:0 auto;background:#10121B;border:1px solid var(--line);border-bottom:0;border-radius:26px 26px 0 0;padding:14px 20px calc(24px + env(safe-area-inset-bottom));transform:translateY(105%);transition:transform .5s var(--ease)}
+@media(min-width:760px){.sheet{bottom:50%;border-radius:26px;border-bottom:1px solid var(--line);transform:translateY(60%) scale(.95);opacity:0;pointer-events:none;transition:transform .45s var(--ease),opacity .25s}.sheet.open{transform:translateY(50%);opacity:1;pointer-events:auto}}
+.sheet.open{transform:none}
+@media(min-width:760px){.sheet.open{transform:translateY(50%)}}
+.handle{width:42px;height:4px;border-radius:4px;background:var(--line);margin:0 auto 16px}
+.sh{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px}
+.sh h3{font-size:24px}
+.x{width:38px;height:38px;border-radius:12px;border:1px solid var(--line);background:none;cursor:pointer;font-size:18px;color:var(--ink)}
+.item{display:flex;gap:14px;align-items:center;padding:14px;border-radius:16px;background:rgba(255,255,255,.03);border:1px solid var(--line)}
+.item b{display:block;font-size:15px}.item small{color:var(--muted);font-size:12.5px}
+.qty{margin-left:auto;display:flex;align-items:center;border:1px solid var(--line);border-radius:12px}
+.qty button{width:34px;height:34px;border:0;background:none;cursor:pointer;font-size:17px;color:var(--ink)}
+.qty span{min-width:22px;text-align:center;font-weight:600}
+.sum{display:flex;justify-content:space-between;align-items:baseline;margin:18px 4px 6px}
+.sum span:last-child{font-size:26px;font-weight:600}
+.ship{font-size:13px;color:var(--cy);margin:0 4px 18px}
+.sheet .btn{width:100%}
+.demo{text-align:center;margin-top:12px}
+.toast{position:fixed;left:50%;bottom:96px;z-index:120;transform:translate(-50%,20px);opacity:0;background:var(--cy);color:#06070C;padding:12px 20px;border-radius:12px;font-weight:600;font-size:14px;transition:all .35s var(--ease);pointer-events:none;white-space:nowrap}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}.hero h1 .ln>span{transform:none}.fu{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header class="hdr" id="hdr">
+  <div class="announce"><span class="lg">⚡ Launch offer: <b>₹2,999</b> (50% off) + free shipping · Code <b>AURIK10</b> for extra 10% off</span><span class="sm">⚡ Launch price <b>₹2,999</b> · Code <b>AURIK10</b></span></div>
+  <div class="bar"><div class="wrap bar-in">
+    <a href="aurik-earbuds.html#top" class="logo" aria-label="AURIK home"><i></i>AURIK</a>
+    <nav class="nav" aria-label="Main"><a href="aurik-earbuds.html#anc">Noise cancelling</a><a href="aurik-earbuds.html#specs">Specs</a><a href="aurik-earbuds.html#reviews">Reviews</a><a href="aurik-earbuds.html#faq">FAQ</a></nav>
+    <a href="aurik-earbuds.html#buy" class="btn btn-glow hdr-buy" data-buy>Buy · ₹2,999</a>
+  </div></div>
+</header>
+
+<main id="top" style="overflow-x:clip">
+<section class="hero">
+  <div class="floor" aria-hidden="true"></div>
+  <div class="wrap hero-grid">
+    <div class="hero-head">
+      <div class="pill fu"><b>NEW</b>AURIK Pods Pro · Hybrid ANC</div>
+      <h1><span class="ln"><span>Silence the</span></span><span class="ln"><span class="grad">city.</span></span></h1>
+    </div>
+    <div class="stage" id="stage" aria-hidden="true">
+      <div class="halo"></div><div class="ring3"></div>
+      <div class="tilt" id="tilt"><div class="flt"><div id="case"></div></div></div>
+      <div class="tagc t1"><b>45 dB</b>Hybrid ANC*</div>
+      <div class="tagc t2"><b>50 hrs</b>with case</div>
+      <div class="tagc t3"><b>40 ms</b>Game mode</div>
+    </div>
+    <div class="hero-body">
+      <p class="sub fu" style="animation-delay:.3s">Hybrid active noise cancellation that turns traffic, metro and office chatter into a whisper. Rich 13 mm bass, crystal calls and a battery that lasts the whole week.</p>
+      <div class="rating fu" style="animation-delay:.38s"><span class="stars">★★★★★</span><strong>4.5★</strong> from 6,800+ reviews</div>
+      <div class="price fu" style="animation-delay:.46s"><span class="now">₹2,999</span><span class="mrp">MRP ₹5,999</span><span class="save">50% OFF</span><span class="tax">Inclusive of all taxes · 1-year warranty</span></div>
+      <div class="swatches fu" style="animation-delay:.52s" role="group" aria-label="Choose colour"><span id="swName">Colour: Midnight</span>
+        <button class="sw" aria-pressed="true" aria-label="Midnight" data-c="#1B1E2B,#4A5178,#10121A" data-n="Midnight" style="background-color:#2A2F45"></button>
+        <button class="sw" aria-pressed="false" aria-label="Glacier" data-c="#D8E0EA,#FFFFFF,#A7B2C1" data-n="Glacier" style="background-color:#E8EEF5"></button>
+        <button class="sw" aria-pressed="false" aria-label="Sunset" data-c="#F2643F,#FFB199,#B4401F" data-n="Sunset" style="background-color:#FF7A59"></button>
+      </div>
+      <div class="cta-row fu" style="animation-delay:.58s" id="heroCta">
+        <a href="aurik-earbuds.html#buy" class="btn btn-glow" data-buy>Buy Now <span class="arr">→</span></a>
+        <a href="aurik-earbuds.html#anc" class="btn btn-line">Hear the silence</a>
+      </div>
+      <div class="trust fu" style="animation-delay:.66s"><span>1-year warranty</span><span>7-day replacement</span><span>Free shipping · COD</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="mq"><span>Hybrid ANC up to 45 dB*</span><span>50-hour battery</span><span>13 mm bass drivers</span><span>40 ms game mode</span><span>IPX5 sweat-proof</span><span>Hybrid ANC up to 45 dB*</span><span>50-hour battery</span><span>13 mm bass drivers</span><span>40 ms game mode</span><span>IPX5 sweat-proof</span></div></div>
+
+<section id="anc">
+  <div class="wrap">
+    <div class="sec-head reveal"><div class="kick">Hybrid ANC</div><h2>Tap once. <span class="grad">Hear nothing.</span></h2><p>Six mics listen to the world around you and cancel it out in real time. Try the modes below.</p></div>
+    <div class="anc reveal">
+      <div class="wave"><canvas id="wave"></canvas><div class="db">NOISE YOU HEAR<b id="dbv">72 dB</b></div></div>
+      <div>
+        <div class="modes" role="group" aria-label="Sound mode">
+          <button class="mode" data-m="off" aria-pressed="false">Off</button>
+          <button class="mode" data-m="anc" aria-pressed="true">ANC</button>
+          <button class="mode" data-m="tr" aria-pressed="false">Ambient</button>
+        </div>
+        <h3 id="mTitle">Noise cancelling</h3>
+        <p id="mText">Traffic, engines and chatter fade into the background, so you can focus or just enjoy your music at a lower volume.</p>
+        <p class="tiny" style="margin-top:14px">*Up to 45 dB noise reduction measured in lab conditions. Real-world results may vary.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="specs" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head reveal"><div class="kick">By the numbers</div><h2>Small buds. <span class="grad">Big specs.</span></h2></div>
+    <div class="specs">
+      <div class="spec reveal" style="--d:.03s"><b><span data-count="50">50</span><small>hrs</small></b><span>Total playback with case</span></div>
+      <div class="spec reveal" style="--d:.08s"><b><span data-count="45">45</span><small>dB</small></b><span>Hybrid noise cancelling*</span></div>
+      <div class="spec reveal" style="--d:.13s"><b><span data-count="13">13</span><small>mm</small></b><span>Dynamic bass drivers</span></div>
+      <div class="spec reveal" style="--d:.18s"><b><span data-count="40">40</span><small>ms</small></b><span>Low-latency game mode</span></div>
+      <div class="spec reveal" style="--d:.23s"><b><span data-count="10">10</span><small>min</small></b><span>Charge for 3 hours of music</span></div>
+      <div class="spec reveal" style="--d:.28s"><b>IPX<span data-count="5">5</span></b><span>Sweat &amp; splash resistant</span></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head reveal"><div class="kick">Built for your day</div><h2>From metro to <span class="grad">matchmaking.</span></h2></div>
+    <div class="bento">
+      <article class="bc b-big reveal"><div class="eq"><i style="animation-delay:-.1s"></i><i style="animation-delay:-.5s"></i><i style="animation-delay:-.3s"></i><i style="animation-delay:-.8s"></i><i style="animation-delay:-.2s"></i><i style="animation-delay:-.6s"></i><i style="animation-delay:-.4s"></i></div><h3>Deep, punchy bass</h3><p>Large 13 mm drivers and a custom EQ in the AURIK app. Pick Bass Boost, Vocal or make your own.</p></article>
+      <article class="bc reveal" style="--d:.1s"><div class="batt"><i></i></div><h3>Lasts all week</h3><p>8 hours per charge, 50 hours with the case. USB-C fast charging.</p></article>
+      <article class="bc reveal"><div class="lat">40ms</div><h3>Game mode</h3><p>Low-latency mode keeps footsteps and gunshots in sync with the screen.</p></article>
+      <article class="bc reveal" style="--d:.1s"><div class="drop"></div><h3>Gym-ready</h3><p>IPX5 resistant to sweat and light rain, with secure-fit ear tips in 3 sizes.</p></article>
+      <article class="bc reveal" style="--d:.2s"><div class="bt"><i></i><i></i><i></i></div><h3>Instant pairing</h3><p>Bluetooth 5.4 with dual-device connection — laptop and phone, at once.</p></article>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head center reveal" style="text-align:center"><div class="kick">Compare</div><h2>Why pay more <span class="grad">for less?</span></h2></div>
+    <div class="cmp reveal"><table>
+      <thead><tr><th>Feature</th><th class="us">AURIK Pods Pro</th><th>Typical ₹3k earbuds</th></tr></thead>
+      <tbody>
+        <tr><td>Noise cancelling</td><td class="us">Hybrid ANC, up to 45 dB*</td><td>Basic or none</td></tr>
+        <tr><td>Battery with case</td><td class="us">50 hours</td><td>24–30 hours</td></tr>
+        <tr><td>Game latency</td><td class="us">40 ms</td><td>80–120 ms</td></tr>
+        <tr><td>Dual-device connection</td><td class="us">✓ Yes</td><td>Rarely</td></tr>
+        <tr><td>Water resistance</td><td class="us">IPX5</td><td>IPX4</td></tr>
+        <tr><td>Warranty</td><td class="us">1 year + 7-day replacement</td><td>6 months – 1 year</td></tr>
+      </tbody></table></div>
+    <p class="tiny" style="text-align:center;margin-top:14px">Comparison with typical earbuds in the same price band. For illustration.</p>
+  </div>
+</section>
+
+<section id="reviews" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head reveal"><div class="kick">Reviews</div><h2>4.5★ from <span class="grad">6,800+</span> listeners</h2></div>
+    <div class="rv">
+      <article class="rc reveal" style="--d:.05s"><span class="stars">★★★★★</span><blockquote>“My daily metro ride in Delhi went from chaos to calm. ANC at this price honestly shocked me.”</blockquote><div class="who"><span class="av">KR</span><div><b>Karan R.</b><small>New Delhi</small></div><span class="vb">✓ Verified</span></div></article>
+      <article class="rc reveal" style="--d:.15s"><span class="stars">★★★★★</span><blockquote>“Game mode actually works in BGMI — no delay on footsteps. Battery lasts me almost a week.”</blockquote><div class="who"><span class="av">SP</span><div><b>Sneha P.</b><small>Pune</small></div><span class="vb">✓ Verified</span></div></article>
+      <article class="rc reveal" style="--d:.25s"><span class="stars">★★★★☆</span><blockquote>“Great bass and the Glacier colour looks premium. Calls are good, slightly less clear on very windy days.”</blockquote><div class="who"><span class="av">VA</span><div><b>Vikram A.</b><small>Bengaluru</small></div><span class="vb">✓ Verified</span></div></article>
+    </div>
+  </div>
+</section>
+
+<section id="faq" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head center reveal" style="text-align:center"><div class="kick">FAQ</div><h2>Questions, <span class="grad">answered.</span></h2></div>
+    <div class="faq reveal">
+      <div class="qa"><button aria-expanded="false">Does it work with iPhone and Android?<span class="pl"></span></button><div class="ans"><div><p>Yes. AURIK Pods Pro connect to any Bluetooth device. The free AURIK app (iOS and Android) unlocks the custom EQ, touch controls and firmware updates.</p></div></div></div>
+      <div class="qa"><button aria-expanded="false">Is it safe to wear them for long hours?<span class="pl"></span></button><div class="ans"><div><p>They're designed for all-day comfort, but we recommend keeping the volume moderate and taking short breaks. ANC helps you listen at lower volumes in noisy places.</p></div></div></div>
+      <div class="qa"><button aria-expanded="false">What does the warranty cover?<span class="pl"></span></button><div class="ans"><div><p>A 1-year manufacturer warranty covers defects, plus a 7-day no-questions replacement if anything feels off. Just email support@aurik.in.</p></div></div></div>
+      <div class="qa"><button aria-expanded="false">Do you offer cash on delivery?<span class="pl"></span></button><div class="ans"><div><p>Yes, COD is available across India. Prepaid orders get an extra 5% off and dispatch on the same day.</p></div></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="buy" style="padding-top:0;padding-bottom:0">
+  <div class="wrap">
+    <div class="final reveal">
+      <div class="kick">Launch offer</div>
+      <h2>Your city, <span class="grad">on mute.</span></h2>
+      <p>Free shipping + an extra 10% off your first order. Launch price ends soon.</p>
+      <button class="code" id="code" type="button">AURIK10 <small>· tap to copy</small></button><br>
+      <a href="aurik-earbuds.html#buy" class="btn btn-glow" data-buy>Buy Now — ₹2,999 <span class="arr">→</span></a>
+      <p class="tiny" style="margin-top:18px">Inclusive of all taxes · 1-year warranty · COD available</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="ftr">
+  <div class="wrap">
+    <div class="fgrid">
+      <div><a href="aurik-earbuds.html#top" class="logo"><i></i>AURIK</a><p style="margin-top:12px;max-width:300px">Premium audio, designed in India, priced for everyone.</p></div>
+      <div><h4>Shop</h4><ul><li><a href="aurik-earbuds.html#top">Pods Pro</a></li><li><a href="aurik-earbuds.html#specs">Specs</a></li><li><a href="aurik-earbuds.html#reviews">Reviews</a></li></ul></div>
+      <div><h4>Support</h4><ul><li><a href="aurik-earbuds.html#faq">FAQ</a></li><li><a href="aurik-earbuds.html#faq">Warranty</a></li><li><a href="aurik-earbuds.html#faq">Track order</a></li></ul></div>
+      <div><h4>Contact</h4><ul><li><a href="mailto:support@aurik.in">support@aurik.in</a></li><li>+91 98765 33445 (Mon–Sat, 10–7)</li><li>AURIK Audio, Plot 21, Sector 63, Noida 201301</li></ul></div>
+    </div>
+    <div class="fbot"><span>© 2026 AURIK. A fictional brand created for portfolio purposes.</span><span>Specifications are illustrative · Results may vary</span></div>
+  </div>
+</footer>
+
+<div class="sticky" id="sticky"><span class="mini"></span><div class="sp"><b>₹2,999</b><s>₹5,999</s><small>4.5★ · Free shipping · COD</small></div><a href="aurik-earbuds.html#buy" class="btn btn-glow" data-buy>Buy Now</a></div>
+<div class="backdrop" id="backdrop"></div>
+<aside class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle" aria-hidden="true">
+  <div class="handle"></div>
+  <div class="sh"><h3 id="sheetTitle">Added to cart</h3><button class="x" id="sheetX" aria-label="Close">×</button></div>
+  <div class="item"><span class="mini"></span><div><b>AURIK Pods Pro</b><small id="sheetColour">Midnight · ₹2,999</small></div><div class="qty"><button id="qm" aria-label="Decrease">−</button><span id="qv">1</span><button id="qp" aria-label="Increase">+</button></div></div>
+  <div class="sum"><span>Subtotal</span><span id="tot">₹2,999</span></div>
+  <p class="ship">✓ Free shipping · Use AURIK10 for 10% off</p>
+  <button class="btn btn-glow" id="checkout">Checkout</button>
+  <p class="tiny demo">Portfolio demo — checkout is disabled.</p>
+</aside>
+<div class="toast" id="toast"></div>
+
+<script>
+(()=>{
+const d=document;d.documentElement.classList.add('js');
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const $=s=>d.querySelector(s),$$=s=>d.querySelectorAll(s);
+const clamp=(v,a,b)=>Math.min(Math.max(v,a),b);
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.14,rootMargin:'0px 0px -40px 0px'});
+$$('.reveal').forEach(el=>io.observe(el));
+const hdr=$('#hdr');addEventListener('scroll',()=>hdr.classList.toggle('scrolled',scrollY>20),{passive:true});
+
+/* ===== 3D case ===== */
+const cs=$('#case'),tilt=$('#tilt'),stage=$('#stage');
+const W=172,H=124,D=64,HL=46,seam=-H/2+HL,N=22;
+const mk=(t,c)=>{const e=d.createElement(t);if(c)e.className=c;return e};
+const body=mk('div','grp'),lid=mk('div','grp'),buds=mk('div','grp');
+for(let i=0;i<N;i++){const z=-D/2+D*i/(N-1),cls=i===N-1?' front':i===0?' back':'';
+  const b=mk('div','ly body'+cls);b.style.cssText=`width:${W}px;height:${H-HL}px;left:${-W/2}px;top:${seam}px;transform:translateZ(${z}px)${i===0?' rotateY(180deg)':''}`;
+  if(i===N-1)b.innerHTML='<span class="led"></span><span class="brand">AURIK</span>';body.append(b);
+  const l=mk('div','ly lid'+cls);l.style.cssText=`width:${W}px;height:${HL}px;left:${-W/2}px;top:${-H/2}px;transform:translateZ(${z}px)${i===0?' rotateY(180deg)':''}`;lid.append(l)}
+const top=mk('div','plane wells');top.style.cssText=`width:${W-8}px;height:${D-6}px;left:${-(W-8)/2}px;top:${seam-(D-6)/2}px;transform:rotateX(90deg)`;body.append(top);
+const und=mk('div','plane under');und.style.cssText=`width:${W-8}px;height:${D-6}px;left:${-(W-8)/2}px;top:${seam-(D-6)/2}px;transform:rotateX(-90deg)`;lid.append(und);
+lid.style.transformOrigin=`0px ${seam}px ${-D/2}px`;
+const bl=mk('div','bud'),br=mk('div','bud');bl.innerHTML=br.innerHTML='<i></i>';
+const glow=mk('div','glowpop');buds.append(glow,bl,br);
+cs.append(body,buds,lid);
+let S=1;const scale=()=>{S=innerWidth>=960?1.35:1};scale();addEventListener('resize',scale);
+let tx=-14,ty=0,cx=-14,cy=0,last=-1e5,vis=true,raf,t0=performance.now();
+addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;tx=-14+(e.clientY/innerHeight-.5)*-16;ty=(e.clientX/innerWidth-.5)*40;last=performance.now()},{passive:true});
+const ease=k=>k<.5?4*k*k*k:1-Math.pow(-2*k+2,3)/2;
+function openAmt(t){const c=((t-t0)/1000)%7;if(c<1.2)return 0;if(c<2.4)return ease((c-1.2)/1.2);if(c<5.6)return 1;if(c<6.8)return 1-ease((c-5.6)/1.2);return 0}
+function frame(t){if(!vis)return;
+  const o=Math.max(openAmt(t),clamp(scrollY/250,0,1));
+  lid.style.transform=`rotateX(${o*108}deg)`;
+  const pop=clamp((o-.35)/.65,0,1),pe=ease(pop);
+  bl.style.transform=`translate3d(-38px,${18-pe*96}px,0) rotateZ(${-pe*14}deg)`;
+  br.style.transform=`translate3d(38px,${18-pe*104}px,0) rotateZ(${pe*14}deg)`;
+  glow.style.opacity=pe*.9;glow.style.transform=`translateY(${-pe*60}px)`;
+  if(t-last>2500){tx=-14+Math.sin(t/2600)*6;ty=Math.sin(t/2200)*32}
+  cx+=(tx-cx)*.06;cy+=(ty-cy)*.06;
+  tilt.style.setProperty('--rx',cx.toFixed(2)+'deg');tilt.style.setProperty('--ry',cy.toFixed(2)+'deg');
+  cs.style.transform=`scale(${S})`;
+  raf=requestAnimationFrame(frame)}
+if(reduce){t0=-2000;frame(performance.now());vis=false}else new IntersectionObserver(([e])=>{vis=e.isIntersecting;cancelAnimationFrame(raf);if(vis)raf=requestAnimationFrame(frame)}).observe(stage);
+
+/* swatches */
+let colour='Midnight';
+$$('.sw').forEach(s=>s.addEventListener('click',()=>{$$('.sw').forEach(x=>x.setAttribute('aria-pressed','false'));s.setAttribute('aria-pressed','true');const [a,b,c]=s.dataset.c.split(',');const r=d.documentElement.style;r.setProperty('--c1',a);r.setProperty('--c2',b);r.setProperty('--c3',c);colour=s.dataset.n;$('#swName').textContent='Colour: '+colour;$('#sheetColour').textContent=colour+' · ₹2,999'}));
+
+/* ANC canvas */
+const cv=$('#wave'),ctx=cv.getContext('2d');let amp=.25,target=.12,mode='anc',W2,H2,wvis=false,wraf;
+const TXT={off:['Noise cancelling off','Everything comes through — horns, engines and chatter. This is what your commute sounds like without AURIK.',.95,72],anc:['Noise cancelling','Traffic, engines and chatter fade into the background, so you can focus or just enjoy your music at a lower volume.',.12,27],tr:['Ambient mode','Lets voices and announcements through so you can hear your stop or chat without taking the buds out.',.5,54]};
+let dbNow=27,dbT=27;
+function size(){const dpr=Math.min(devicePixelRatio||1,2);W2=cv.offsetWidth;H2=cv.offsetHeight;cv.width=W2*dpr;cv.height=H2*dpr;ctx.setTransform(dpr,0,0,dpr,0,0)}
+size();addEventListener('resize',size);
+function draw(t){if(!wvis)return;amp+=(target-amp)*.05;dbNow+=(dbT-dbNow)*.06;$('#dbv').textContent=Math.round(dbNow)+' dB';ctx.clearRect(0,0,W2,H2);
+  const cols=['rgba(92,242,255,.9)','rgba(139,92,255,.75)','rgba(255,92,214,.55)'];
+  for(let k=0;k<3;k++){ctx.beginPath();ctx.lineWidth=k?1.5:2.4;ctx.strokeStyle=cols[k];
+    for(let x=0;x<=W2;x+=3){const n=Math.sin(x*.02+t*.004*(k+1))*.5+Math.sin(x*.067-t*.006)*.3*(1-k*.2)+Math.sin(x*.19+t*.011+k)*.25;const y=H2/2+n*amp*H2*.42*(1-k*.18);x?ctx.lineTo(x,y):ctx.moveTo(x,y)}ctx.stroke()}
+  wraf=requestAnimationFrame(draw)}
+new IntersectionObserver(([e])=>{wvis=e.isIntersecting&&!reduce;cancelAnimationFrame(wraf);if(wvis)wraf=requestAnimationFrame(draw);else{amp=target;draw(0)}}).observe(cv);
+$$('.mode').forEach(b=>b.addEventListener('click',()=>{$$('.mode').forEach(x=>x.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed','true');const m=TXT[b.dataset.m];$('#mTitle').textContent=m[0];$('#mText').textContent=m[1];target=m[2];dbT=m[3];if(!wvis){amp=target;dbNow=dbT;$('#dbv').textContent=dbT+' dB'}}));
+
+/* count up */
+const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target,to=+el.dataset.count;cio.unobserve(el);if(reduce)return;let s;const f=t=>{s??=t;const p=Math.min((t-s)/1200,1);el.textContent=Math.round(to*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)};el.textContent='0';requestAnimationFrame(f)}),{threshold:.6});
+$$('[data-count]').forEach(el=>cio.observe(el));
+
+/* FAQ */
+$$('.qa button').forEach(b=>b.addEventListener('click',()=>{const q=b.parentElement,open=!q.classList.contains('open');$$('.qa.open').forEach(o=>{o.classList.remove('open');o.querySelector('button').setAttribute('aria-expanded','false')});if(open){q.classList.add('open');b.setAttribute('aria-expanded','true')}}));
+
+/* sticky */
+const sticky=$('#sticky');let hv=true,fv=false;const up=()=>sticky.classList.toggle('show',!hv&&!fv);
+new IntersectionObserver(([e])=>{hv=e.isIntersecting||e.boundingClientRect.top>0;up()}).observe($('#heroCta'));
+new IntersectionObserver(([e])=>{fv=e.isIntersecting;up()},{threshold:.15}).observe($('#buy'));
+const toast=$('#toast');let tt;const say=m=>{toast.textContent=m;toast.classList.add('show');clearTimeout(tt);tt=setTimeout(()=>toast.classList.remove('show'),2000)};
+$('#code').addEventListener('click',()=>{(navigator.clipboard?navigator.clipboard.writeText('AURIK10'):Promise.reject()).then(()=>say('AURIK10 copied ⚡')).catch(()=>say('Use code AURIK10 at checkout'))});
+/* sheet */
+const sheet=$('#sheet'),bd=$('#backdrop');let q=1;
+const render=()=>{$('#qv').textContent=q;$('#tot').textContent='₹'+(2999*q).toLocaleString('en-IN')};
+const open=()=>{sheet.classList.add('open');bd.classList.add('open');sheet.setAttribute('aria-hidden','false');setTimeout(()=>$('#sheetX').focus(),300)};
+const close=()=>{sheet.classList.remove('open');bd.classList.remove('open');sheet.setAttribute('aria-hidden','true')};
+$$('[data-buy]').forEach(b=>b.addEventListener('click',e=>{e.preventDefault();open()}));
+$('#sheetX').addEventListener('click',close);bd.addEventListener('click',close);addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+$('#qm').addEventListener('click',()=>{q=Math.max(1,q-1);render()});$('#qp').addEventListener('click',()=>{q=Math.min(5,q+1);render()});
+$('#checkout').addEventListener('click',e=>{e.currentTarget.textContent='Demo only — no order placed ✓'});
+})();
+</script>
+</body>
+</html>
+<script async id="netlify-rum-container" src="../.netlify/scripts/rum" data-netlify-rum-site-id="7bfa7ee9-66be-45f3-b403-5e490a852608" data-netlify-deploy-branch="" data-netlify-deploy-context="deploy-preview" data-netlify-cwv-token="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzaXRlX2lkIjoiN2JmYTdlZTktNjZiZS00NWYzLWI0MDMtNWU0OTBhODUyNjA4IiwiYWNjb3VudF9pZCI6IjZiMGEwZWU4YWI1ZWY3YWE4ZTdkZWFiNiIsImRlcGxveV9pZCI6IjZiMTM1MmNhN2I4ZWVhMTBjNTU5M2I5OSIsImlzcyI6Im5ldGxpZnkifQ.eTcDOEpGP90CVZ7lVZZyJi2MJZGIOG2QH6gQRuqC1uk"></script>
+<script async src="../.netlify/scripts/hud@variant=public" data-nf-variant="public" data-netlify-site-id="7bfa7ee9-66be-45f3-b403-5e490a852608" data-app-host="app.netlify.com" data-account-tier="free"></script>
