@@ -1,6 +1,7 @@
 User-agent: *
 Allow: /
 Disallow: /thanks
-Disallow: /social/
+Disallow: /gbp/
+Disallow: /gbp-posts/
 
 Sitemap: https://thelandinglabworks.in/sitemap.xml
