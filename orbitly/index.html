@@ -1,0 +1,71 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Orbitly · Run your whole business from one screen (sample)</title><meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--p:#8b5cf6;--ink:#0b0b12;--mut:#6b6b7b}
+*{box-sizing:border-box;margin:0}body{background:#fff;color:var(--ink);font:16px/1.6 Urbanist,sans-serif;overflow-x:hidden}a{color:inherit;text-decoration:none}
+.w{width:min(1160px,92vw);margin:auto}
+header{background:#000;color:#fff;position:relative;overflow:hidden;padding-bottom:40px}
+header:after{content:"";position:absolute;left:-10%;right:-10%;bottom:-160px;height:420px;background:radial-gradient(50% 60% at 50% 40%,#a855f7,#7c3aed 30%,#4c1d95 55%,transparent 72%);filter:blur(20px)}
+header:before{content:"";position:absolute;left:0;right:0;bottom:0;height:120px;background:linear-gradient(transparent,#fff);z-index:1}
+nav{position:relative;z-index:3;display:flex;justify-content:space-between;align-items:center;padding:20px 0}
+.lg{display:flex;gap:10px;align-items:center;font-weight:700;font-size:20px}.lg i{width:30px;height:30px;border-radius:50%;border:6px solid var(--p);border-right-color:transparent;transform:rotate(-30deg)}
+.nl{display:flex;gap:28px;font-size:14px;color:#d4d4d8}
+.btn{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:12px 22px;font:600 15px Urbanist;border:0;cursor:pointer;transition:.25s}
+.btn.wh{background:#fff;color:#000}.btn.ol{border:1px solid #ffffff55;color:#fff}.btn.dk{background:#000;color:#fff}.btn:hover{transform:translateY(-2px)}
+.hero{position:relative;z-index:2;display:grid;grid-template-columns:1.3fr 1fr;gap:30px;padding-top:50px}
+.tag{font-size:12px;color:#c4b5fd}
+h1{font-weight:700;font-size:clamp(44px,6vw,76px);line-height:1.02;letter-spacing:-.03em;margin-top:10px}h1 em{font-style:normal;color:#c4b5fd}
+.hr p{color:#d4d4d8;font-size:15px}
+.hb{position:relative;z-index:2;display:flex;justify-content:space-between;align-items:center;margin-top:70px;gap:20px;flex-wrap:wrap}
+.tiles{display:flex;gap:10px}.tiles span{width:76px;height:76px;border-radius:16px;display:grid;place-items:center;font-size:32px;box-shadow:inset 0 -6px 14px #0002,0 14px 24px -10px #0006;animation:fl 5s ease-in-out infinite}
+.tiles span:nth-child(1){background:linear-gradient(145deg,#ddd6fe,#a78bfa)}.tiles span:nth-child(2){background:linear-gradient(145deg,#fbcfe8,#f472b6);animation-delay:-1.5s}.tiles span:nth-child(3){background:linear-gradient(145deg,#c7d2fe,#818cf8);animation-delay:-3s}
+@keyframes fl{50%{transform:translateY(-8px)}}
+.users{display:flex;align-items:center;gap:12px;font-size:13px;color:#e4e4e7}.users span{display:flex}.users i{width:34px;height:34px;border-radius:50%;border:2px solid #000;margin-left:-10px;background:linear-gradient(135deg,#c4b5fd,#7c3aed)}.users i:first-child{margin-left:0}
+.lbl{display:inline-flex;gap:6px;align-items:center;border:1px solid #e4e4e7;border-radius:999px;padding:6px 12px;font-size:11px;font-weight:700;letter-spacing:.06em}
+section{padding:100px 0}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+h2{font-weight:700;font-size:clamp(34px,4.2vw,52px);line-height:1.05;letter-spacing:-.03em;margin-top:16px}h2 em{font-style:normal;color:var(--p)}
+.dots{display:grid;grid-template-columns:repeat(10,10px);gap:10px;margin-top:30px}.dots i{width:8px;height:8px;border-radius:50%;background:#ede9fe}
+.why p{color:var(--mut)}
+.gray{background:#f7f7f9;border-radius:30px}
+.tools{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:40px}
+.tl .im{height:280px;border-radius:24px;display:grid;place-items:center;position:relative;overflow:hidden;transition:.4s}.tl:hover .im{transform:translateY(-6px)}
+.tl .im b{position:absolute;bottom:24px;color:#fff;font-size:24px;font-weight:700;text-shadow:0 4px 14px #0003}
+.tl small{display:block;margin-top:12px;color:var(--mut)}
+.cloud{width:140px;height:70px;background:#fff;border-radius:50px;position:relative;box-shadow:inset 0 -10px 20px #c4b5fd88;margin-top:-40px}.cloud:before{content:"";position:absolute;width:70px;height:70px;border-radius:50%;background:#fff;left:24px;top:-34px;box-shadow:inset 0 -10px 20px #c4b5fd66}
+.bars{display:flex;gap:12px;align-items:flex-end;margin-top:-40px}.bars i{width:30px;border-radius:8px;background:linear-gradient(#fff,#fbcfe8);box-shadow:0 10px 20px -6px #be185d55}
+.ppl{display:flex;gap:6px;align-items:flex-end;margin-top:-40px}.ppl i{width:50px;height:50px;border-radius:50%;background:#fff;box-shadow:inset 0 -8px 14px #a5b4fc}.ppl i:nth-child(2){width:64px;height:64px}
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:40px}
+.st{border:1px solid #e4e4e7;border-radius:20px;padding:22px;cursor:pointer;transition:.3s}.st.on{background:#0b0b12;color:#fff;border-color:#0b0b12}.st b{font-size:13px;color:var(--p)}.st h4{font-size:19px;margin:6px 0}.st p{font-size:14px;color:var(--mut)}.st.on p{color:#c4c4cc}
+.price{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
+.pp{border:1px solid #e4e4e7;border-radius:24px;padding:28px}.pp.hl{background:linear-gradient(160deg,#7c3aed,#4c1d95);color:#fff;border:0}.pp .pr{font-size:42px;font-weight:800;letter-spacing:-.03em}.pp ul{list-style:none;padding:0;margin:14px 0 20px;display:grid;gap:6px;font-size:15px}.pp li:before{content:"✓ ";color:var(--p)}.pp.hl li:before{color:#fff}
+footer{border-top:1px solid #eee;padding:40px 0 60px;display:flex;justify-content:space-between;color:var(--mut);font-size:14px;flex-wrap:wrap;gap:10px}
+@media(max-width:900px){.nl{display:none}.hero,.two,.tools,.flow,.price{grid-template-columns:1fr}.gray{border-radius:0}}
+</style></head><body>
+<!--LLW-BANNER--><div style="position:relative;z-index:9999;background:#111;color:#eee;font:500 12.5px/1.4 system-ui,sans-serif;text-align:center;padding:8px 12px">Sample website by <b>The Landing Lab Works</b> · fake brand, made to show this style · <a style="color:#ffd27a;font-weight:700" href="https://wa.me/919344771089?text=Hi%20Priya%2C%20I%20saw%20your%20sample%20website%20and%20want%20one%20like%20it." target="_blank" rel="noopener">Want one like this? →</a></div>
+<header><div class="w"><nav><a class="lg" href="#"><i></i>Orbitly</a><div class="nl"><a href="#about">Product</a><a href="#tools">Tools</a><a href="#how">How it works</a><a href="#price">Pricing</a></div><a class="btn ol" href="#" data-wa="Hi, I want to try Orbitly (sample).">Get started</a></nav>
+<div class="hero"><div><div class="tag">✦ All-in-one business app</div><h1>Bookings.<br>Billing.<br><em>Your whole business.</em><br>One app.</h1></div>
+<div class="hr" style="align-self:center"><p>Orbitly gives salons, clinics and studios one simple app for bookings, payments, reminders and reports, so you spend less time on admin.</p><div style="display:flex;gap:12px;margin-top:20px;flex-wrap:wrap"><a class="btn wh" href="#" data-wa="Start Orbitly free trial (sample).">Start free trial</a><a class="btn ol" href="#how">Watch how ▶</a></div></div></div>
+<div class="hb"><div class="users"><span><i></i><i></i><i></i></span>Early access open · example</div><a href="#tools" style="font-size:14px;text-decoration:underline">Explore the app →</a><div class="tiles"><span>☁</span><span>▦</span><span>◔</span></div></div></div></header>
+<section id="about"><div class="w two"><div><span class="lbl">▦ ABOUT</span><h2>Simple tools that<br><em>give you time back.</em></h2><div class="dots" id="dots"></div></div>
+<div class="why"><h3 style="font-size:22px">Built for busy owners</h3><p style="margin-top:8px">Most small businesses juggle a booking app, a billing app, a notebook and WhatsApp. Orbitly puts all of it on one screen. Customers book online, get reminders on WhatsApp and pay by UPI.</p><div style="display:flex;gap:14px;align-items:center;margin-top:30px"><span style="width:52px;height:52px;border-radius:50%;background:linear-gradient(135deg,#c4b5fd,#7c3aed);flex:none"></span><small style="color:var(--mut)">"Everything you need to run and grow your business in one place." (example quote)</small></div></div></div></section>
+<div class="w gray"><section id="tools" style="padding:70px 40px"><div class="two"><div><span class="lbl">▦ TOOLS</span><h2>Powerful tools<br>built for <em>your business</em></h2></div><div style="align-self:end"><p style="color:var(--mut)">Three tools that work together, so you never type the same thing twice.</p></div></div>
+<div class="tools"><div class="tl rv"><div class="im" style="background:linear-gradient(160deg,#c4b5fd,#8b5cf6)"><div class="cloud"></div><b>BookFlow</b></div><small>01 —— Online bookings</small></div>
+<div class="tl rv"><div class="im" style="background:linear-gradient(160deg,#fbcfe8,#f472b6)"><div class="bars"><i style="height:50px"></i><i style="height:90px"></i><i style="height:130px"></i></div><b>PayDesk</b></div><small>02 —— Billing & UPI</small></div>
+<div class="tl rv"><div class="im" style="background:linear-gradient(160deg,#c7d2fe,#818cf8)"><div class="ppl"><i></i><i></i><i></i></div><b>TeamSync</b></div><small>03 —— Staff & shifts</small></div></div></section></div>
+<section id="how"><div class="w"><span class="lbl">▦ HOW IT WORKS</span><h2>From booking to <em>repeat visit</em></h2>
+<div class="flow"><div class="st on"><b>STEP 1</b><h4>Customer books</h4><p>From your Instagram link or website, 24/7.</p></div><div class="st"><b>STEP 2</b><h4>WhatsApp reminder</h4><p>Sent automatically the day before.</p></div><div class="st"><b>STEP 3</b><h4>Pay by UPI</h4><p>Bill and payment link in one tap.</p></div><div class="st"><b>STEP 4</b><h4>Come back</h4><p>A "time for your next visit" message after 30 days.</p></div></div></div></section>
+<section id="price" style="padding-top:0"><div class="w"><span class="lbl">▦ PRICING</span><h2>Plans that <em>grow with you</em></h2>
+<div class="price"><div class="pp"><b>Starter</b><div class="pr">₹0</div><ul><li>50 bookings / month</li><li>UPI billing</li></ul><a class="btn dk" href="#" data-wa="Orbitly Starter (sample).">Start free</a></div><div class="pp hl"><b>Pro</b><div class="pr">₹699<small style="font-size:15px;font-weight:500">/mo</small></div><ul><li>Unlimited bookings</li><li>WhatsApp reminders</li><li>Reports</li></ul><a class="btn wh" href="#" data-wa="Orbitly Pro (sample).">Try Pro</a></div><div class="pp"><b>Chain</b><div class="pr">₹1,999<small style="font-size:15px;font-weight:500">/mo</small></div><ul><li>Up to 5 branches</li><li>Staff app</li></ul><a class="btn dk" href="#" data-wa="Orbitly Chain (sample).">Talk to us</a></div></div><p style="color:var(--mut);font-size:13px;margin-top:12px">Example prices.</p></div></section>
+<div class="w"><footer><span>© 2026 Orbitly (example brand)</span><span>Product · Pricing · Privacy</span></footer></div>
+<script>
+document.getElementById('dots').innerHTML='<i></i>'.repeat(30);
+document.querySelectorAll('.st').forEach(s=>s.onclick=s.onmouseenter=()=>document.querySelectorAll('.st').forEach(x=>x.classList.toggle('on',x===s)));
+</script>
+<style>html,body{overflow-x:clip}.rv{opacity:0;transform:translateY(28px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}.rv.in{opacity:1;transform:none}</style>
+<script>
+document.querySelectorAll('[data-wa]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();window.open('https://wa.me/919344771089?text='+encodeURIComponent('[Sample site test] '+a.dataset.wa),'_blank','noopener')}));
+(()=>{const els=document.querySelectorAll('.rv');if(!('IntersectionObserver' in window)){els.forEach(e=>e.classList.add('in'));return}const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.1});els.forEach(el=>io.observe(el))})();
+</script></body></html>
