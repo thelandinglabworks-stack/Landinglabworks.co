@@ -45,7 +45,7 @@ $$('.chips button').forEach(b=>b.onclick=()=>{
   $$('.chips button').forEach(x=>x.setAttribute('aria-pressed',x===b));
   const c=b.dataset.pick;$$('[data-cat]').forEach(s=>s.style.display=(c==='all'||s.dataset.cat===c)?'':'none')});
 
-/* quiz form: tap answers → save (Netlify Forms → Google Sheet) → thank-you screen */
+/* quiz form: tap answers → opens WhatsApp with the answers typed → thank-you screen */
 $$('form.quiz').forEach(f=>{
   const qs=[...f.querySelectorAll('.q')],bar=f.querySelector('.qbar i'),stepN=f.querySelector('.qstep b'),back=f.querySelector('.qback');let i=0;
   const show=n=>{i=n;qs.forEach((q,k)=>q.classList.toggle('on',k===n));const done=qs[n].dataset.q==='done';
@@ -54,9 +54,11 @@ $$('form.quiz').forEach(f=>{
   f.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{const nm=b.dataset.name;f.querySelectorAll(`.opt[data-name="${nm}"]`).forEach(x=>x.classList.toggle('sel',x===b));
     f.elements[nm].value=b.dataset.val;setTimeout(()=>show(i+1),220)});
   back.onclick=()=>i>0&&show(i-1);show(0);
-  f.addEventListener('submit',async e=>{e.preventDefault();if(f.querySelector('.hp input')?.value)return;
+  f.addEventListener('submit',e=>{e.preventDefault();if(f.querySelector('.hp input')?.value)return;
     const btn=f.querySelector('button[type=submit]');btn.disabled=true;btn.textContent='Sending…';
-    try{await fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(f)).toString()})}catch(_){}
+    const g=n=>(f.elements[n]?.value||'').trim();
+    const msg=`Hi Priya, I filled the form on your website.\nNeed: ${g('need')}\nBusiness: ${g('business_type')}${g('business')?' ('+g('business')+')':''}\nStart: ${g('timeline')}\nLocation: ${g('location')}\nName: ${g('name')}\nWhatsApp: ${g('whatsapp')}${g('email')?'\nEmail: '+g('email'):''}`;
+    window.open(wa(msg),'_blank','noopener');
     show(qs.length-1)});
 });
 })();
@@ -119,7 +121,7 @@ const pg=d.createElement('div');pg.className='progress';d.body.append(pg);const 
 const onS=()=>{const h=d.documentElement.scrollHeight-innerHeight;pg.style.transform=`scaleX(${h>0?scrollY/h:0})`;if(mbar)mbar.classList.toggle('show',scrollY>innerHeight*.6)};
 addEventListener('scroll',onS,{passive:true});onS();
 /* post to the site's form service when it exists; WhatsApp always works */
-const post=f=>Promise.race([fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(f)).toString()}).catch(()=>{}),new Promise(r=>setTimeout(r,2500))]);
+const post=()=>Promise.resolve();
 $$('form.audit-form').forEach(f=>f.addEventListener('submit',async e=>{e.preventDefault();if(f.querySelector('.hp input')?.value)return;
  const v=n=>f.elements[n].value.trim(),btn=f.querySelector('button[type=submit]');btn.disabled=true;btn.textContent='Sending…';
  f.querySelector('.af-wa').href=waLink(`Hi Priya, I'd like a free brand audit.\nName: ${v('name')}\nMy page/website: ${v('link')}\nWhatsApp: ${v('whatsapp')}`);
