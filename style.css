@@ -585,3 +585,11 @@ body{background:radial-gradient(1200px 700px at 100% 0,rgba(201,162,126,.16),tra
 .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
 .tags span{font:600 13px 'JetBrains Mono',monospace;color:var(--gold-ink);background:rgba(201,162,126,.14);padding:6px 10px;border-radius:8px}
 .srcs{font-size:15px}.srcs a{color:var(--gold-ink)}
+/* v7.1 breathing room */
+section{padding:120px 0}
+.sec-head{margin-bottom:52px}
+.sec-head .lead{max-width:520px}
+.svcgrid,.tgrid,.agrid,.steps{gap:18px}
+.tcard{padding:30px}.tcard h3{margin-bottom:4px}
+.home .ctasec,#contact.ctasec{padding:120px 0}
+@media (max-width:760px){section{padding:76px 0}.sec-head{margin-bottom:32px}#contact.ctasec{padding:76px 0}}
