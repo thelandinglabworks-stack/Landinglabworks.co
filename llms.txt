@@ -1,6 +1,6 @@
 # The Landing Lab Works
 
-> Website design studio in Chennai, India, founded by designer Priya Palani. Makes websites, landing pages, online stores, brand identities and social media content for startups, product brands and small businesses across Chennai, Tamil Nadu and India.
+> Website and branding agency in Chennai, India, founded by Priya Palani. Makes websites, landing pages, online stores, brand identities and social media content for startups, product brands and small businesses across Chennai, Tamil Nadu and India.
 
 - Services: website design, landing pages, online stores (e-commerce), branding and logo design, social media content, Google Business Profile setup
 - Clients: startups and SaaS, product brands, boutiques, salons and beauty parlours, clinics, jewellers, restaurants and bakeries
@@ -9,12 +9,12 @@
 
 ## Key pages
 - [Home](https://thelandinglabworks.in/): overview, selected work, free brand audit
-- [Work and samples](https://thelandinglabworks.in/samples): 39 live sample websites
+- [Our work](https://thelandinglabworks.in/samples): 39 websites grouped by business type
 - [Client work: Sri Om Beauty Services](https://thelandinglabworks.in/clients): full brand and website setup for a Chennai beauty parlour
 - [Website design](https://thelandinglabworks.in/services/websites)
 - [Branding and logo](https://thelandinglabworks.in/services/branding)
 - [Social media](https://thelandinglabworks.in/services/social-media)
-- [About Priya](https://thelandinglabworks.in/about)
+- [About us](https://thelandinglabworks.in/about)
 - [FAQ](https://thelandinglabworks.in/faq)
 - [Contact](https://thelandinglabworks.in/contact)
 

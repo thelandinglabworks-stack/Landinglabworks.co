@@ -1,7 +1,7 @@
 /* The Landing Lab Works · site v3 · cream / logo gold / charcoal */
 :root{--cream:#F4EDE4;--paper:#FBF7F1;--gold:#C9A27E;--gold-ink:#8A6A4B;--char:#1E1B19;--ink:#2b2623;--muted:#5b534d;--soft:#8a8078;--line:rgba(30,27,25,.12);--rose:#C9A27E;--r:26px;--ease:cubic-bezier(.2,.8,.2,1)}
 *{box-sizing:border-box;margin:0;padding:0}
-html{-webkit-text-size-adjust:100%}
+html{-webkit-text-size-adjust:100%;color-scheme:only light;background:#F4EDE4}
 body{background:var(--cream);color:var(--char);font-family:Manrope,system-ui,sans-serif;font-size:18px;line-height:1.6;overflow-x:clip;-webkit-font-smoothing:antialiased}
 body::before{content:"";position:fixed;inset:0;background-image:radial-gradient(rgba(30,27,25,.08) 1px,transparent 1px);background-size:22px 22px;pointer-events:none;z-index:-1}
 img,video{max-width:100%;height:auto;display:block}
@@ -406,3 +406,15 @@ section,footer,.marq{overflow-x:clip}
 .facts dd{margin-top:8px;font-size:16px;color:var(--ink);line-height:1.5}
 @media (max-width:980px){.facts{grid-template-columns:1fr 1fr}}
 @media (max-width:640px){.entity-card{padding:28px 22px;border-radius:26px}.facts{grid-template-columns:1fr}}
+
+/* v6 · work grouped by topic */
+.jump{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px}
+.jump a{font:600 12px/1 'JetBrains Mono',monospace;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;padding:12px 16px;border:1px solid var(--line);border-radius:999px;background:var(--paper);color:var(--char)}
+.jump a:hover{background:var(--char);color:var(--cream)}
+.topic{padding:70px 0 30px;scroll-margin-top:90px}
+.topic+.topic{border-top:1px solid var(--line)}
+.topic-head{display:flex;flex-direction:column;gap:10px;margin-bottom:34px}
+.topic-head h2{font-size:clamp(34px,4.6vw,64px)}
+@media(max-width:700px){.topic{padding:48px 0 20px}.jump a{padding:10px 12px;font-size:11px}}
+.about .did li,.card .did li{color:var(--char);border-color:var(--line);background:var(--paper)}
+.about .did li::before,.card .did li::before{color:var(--gold-ink)}
