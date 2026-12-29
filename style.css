@@ -1,7 +1,7 @@
 /* The Landing Lab Works · site v3 · cream / logo gold / charcoal */
 :root{--cream:#F4EDE4;--paper:#FBF7F1;--gold:#C9A27E;--gold-ink:#8A6A4B;--char:#1E1B19;--ink:#2b2623;--muted:#5b534d;--soft:#8a8078;--line:rgba(30,27,25,.12);--rose:#C9A27E;--r:26px;--ease:cubic-bezier(.2,.8,.2,1)}
 *{box-sizing:border-box;margin:0;padding:0}
-html{-webkit-text-size-adjust:100%;color-scheme:only light;background:#F4EDE4}
+html{-webkit-text-size-adjust:100%;color-scheme:light dark;background:#F4EDE4}
 body{background:var(--cream);color:var(--char);font-family:Manrope,system-ui,sans-serif;font-size:18px;line-height:1.6;overflow-x:clip;-webkit-font-smoothing:antialiased}
 body::before{content:"";position:fixed;inset:0;background-image:radial-gradient(rgba(30,27,25,.08) 1px,transparent 1px);background-size:22px 22px;pointer-events:none;z-index:-1}
 img,video{max-width:100%;height:auto;display:block}
@@ -418,3 +418,48 @@ section,footer,.marq{overflow-x:clip}
 @media(max-width:700px){.topic{padding:48px 0 20px}.jump a{padding:10px 12px;font-size:11px}}
 .about .did li,.card .did li{color:var(--char);border-color:var(--line);background:var(--paper)}
 .about .did li::before,.card .did li::before{color:var(--gold-ink)}
+
+/* v7 · client case */
+.pkg{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.pkg li{font:600 12px/1 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;padding:11px 14px;border-radius:999px;background:var(--paper);border:1px solid var(--line)}
+.cs{padding:56px 0}.cs+.cs{border-top:1px solid var(--line)}
+.cs-head{display:flex;flex-wrap:wrap;align-items:flex-end;gap:14px 30px;margin-bottom:30px}.cs-head .k{width:100%}
+.cs-head h2{font-size:clamp(34px,4.4vw,60px);margin-right:auto}
+.cs-brand{display:grid;grid-template-columns:1fr 1fr;gap:20px;max-width:640px}
+.cs-brand img{border-radius:22px;width:100%;aspect-ratio:1/1;object-fit:cover;background:#0f4c42}
+.cs-phones{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;max-width:900px}
+.cs-phones img{border-radius:28px;border:6px solid var(--char);width:100%;box-shadow:0 20px 40px rgba(30,27,25,.16)}
+.cs-posts{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.cs-posts img{border-radius:16px;width:100%;aspect-ratio:4/5;object-fit:cover}
+@media(max-width:900px){.cs-posts{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:600px){.cs{padding:40px 0}.cs-phones{grid-template-columns:repeat(3,1fr);gap:10px}.cs-phones img{border-width:3px;border-radius:16px}.cs-posts{grid-template-columns:1fr 1fr;gap:10px}.cs-brand{gap:10px}}
+
+/* v7 · tighter spacing on laptops and phones */
+section{padding:88px 0}
+.sec-head{margin-bottom:40px}
+.svc3 .card{min-height:300px}
+.svc3 h3{font-size:clamp(36px,3.4vw,48px)}
+.about{gap:56px}
+.about img[alt="The Landing Lab Works logo"]{max-width:340px!important;margin:0 auto}
+.client-mini{gap:48px}
+.ctasec{margin-top:0}
+@media(max-width:900px){section{padding:60px 0}.sec-head{margin-bottom:28px}.svc3 .card{min-height:0}.svc3 .card h3{margin-top:18px}.about{gap:28px}.about img[alt="The Landing Lab Works logo"]{max-width:200px!important}}
+/* v7 · designed dark theme: phones in dark mode (incl. Samsung) get this instead of auto-inverted colours */
+@media(prefers-color-scheme:dark){
+:root{--paper:#1E1B19;--line:rgba(244,237,228,.13);--ink:#E9E0D6;--muted:#BFB3A8;--soft:#9C9087;--gold-ink:#C9A27E}
+html,body{background:#141112}
+body{color:var(--cream)}
+body::before{background-image:radial-gradient(rgba(244,237,228,.05) 1px,transparent 1px)}
+.hdr .wrap{background:rgba(30,27,25,.82)}
+.nav a{color:var(--cream)}
+.nav{background:#1E1B19}
+.menu-btn{background:var(--gold);color:var(--char)}
+.btn-ghost{border-color:rgba(244,237,228,.5);color:var(--cream)}
+.btn-main{color:#1E1B19}
+.dark,.hero3d,footer,.marq{background:#1E1B19}
+.about .did li,.card .did li{color:var(--cream)}
+.chips button[aria-pressed=true],.wchips button[aria-pressed=true],.jump a:hover{background:var(--gold);color:#1E1B19;border-color:var(--gold)}
+.jump a{color:var(--cream)}
+.cs-phones img{border-color:#000}
+.card:hover,.wk:hover{box-shadow:0 40px 80px -40px rgba(0,0,0,.8)}
+}
