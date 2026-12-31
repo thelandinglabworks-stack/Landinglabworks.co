@@ -503,3 +503,11 @@ body::before{background-image:radial-gradient(rgba(244,237,228,.05) 1px,transpar
 .hdr .brand{display:inline-flex;align-items:center;min-height:44px}
 .menu-btn{min-height:44px}
 a.more{display:inline-flex;align-items:center;min-height:44px}
+
+.reviews{padding-top:40px}
+.review-card{max-width:820px;margin:0 auto;padding:40px;border:1px solid rgba(20,17,18,.14);border-radius:28px;text-align:center}
+.review-card blockquote{margin:18px 0 12px;font:600 clamp(20px,2.6vw,26px)/1.5 Manrope;color:var(--ink)}
+.review-card .who{opacity:.7;font-size:15px}
+.review-card .btnrow{justify-content:center;margin-top:22px}
+@media (prefers-color-scheme:dark){.review-card{border-color:rgba(244,237,228,.2)}.review-card blockquote{color:var(--cream)}}
+@media(max-width:640px){.review-card{padding:26px 20px}}
